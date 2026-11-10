@@ -1,0 +1,280 @@
+# Copyright (C) 1994-2020, Concept Engineering GmbH.
+# All Rights Reserved.  Cmd=logfile.
+# Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+# License cookie [G|T|S|B|*] for HR="Xilinx Inc."
+# -----------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
+property attrfontsize 8
+property fillcolor1
+#R #441133
+property fillcolor5
+#R #651b4d
+property -colorscheme lightblue
+property shadowstyle 1
+property gatecellname 2
+property showpinname 2
+property boxminwidth 50
+property boxminheight 40
+#CMD bind stroke-1 -action {}
+#CMD bind stroke-nw-1 -action callback -echo_type line -echo_text {Zoom fit}
+#CMD bind stroke-nw-1 -action zoom_fit -echo_type line -echo_text {Zoom fit}
+#CMD bind stroke-ne-1 -action zoom_out -echo_type line -echo_text {Zoom -%z}
+#CMD bind stroke-se-1 -action zoom_in -echo_type rectangle -autoscroll -echo_text {Zoom area}
+#CMD bind stroke-sw-1 -action zoom_in2 -echo_type line -echo_text {Zoom +%z}
+module new gtmodule
+#  * Current module is gtmodule 
+load symbol QUAD_X0 v HIERBOX port a0 in port a1 in port a2 in port a3 in port QPLL0 in port QPLL1 in port RECCLK_clk0 out port RECCLK_clk1 out
+load symbol QUAD_X1 v HIERBOX port a0 out port a1 out port a2 out port a3 out port QPLL0 out port QPLL1 out port RECCLK_clk0 in port RECCLK_clk1 in
+load symbol CPLL_X0 syn BOX port A in port B out text CPLL -cc 25 0 12
+load symbol CPLL_X1 syn BOX port A out port B in text CPLL -cc 25 0 12
+load symbol QPLL0_X0 syn BOX port A in port B out text QPLL0 -cc 25 0 12
+load symbol QPLL0_X1 syn BOX port A out port B in text QPLL0 -cc 25 0 12
+load symbol QPLL1_X0 syn BOX port A in port B out text QPLL1 -cc 25 0 12
+load symbol QPLL1_X1 syn BOX port A out port B in text QPLL1 -cc 25 0 12
+load inst QuadX0Y1 QUAD_X0 v -pg 1 -y 1 -x 2000 -autohide -attr @cell QuadX0Y1 -attr @name {} -attr @fillcolor #d9d9d9
+attribute {pin QuadX0Y1 QPLL0 } -attr @name {}
+attribute {hierPin QuadX0Y1 QPLL0 } -attr @name {}
+attribute {pin QuadX0Y1 QPLL1 } -attr @name {}
+attribute {hierPin QuadX0Y1 QPLL1 } -attr @name {}
+attribute {pin QuadX0Y1 a0 } -attr @name {}
+attribute {hierPin QuadX0Y1 a0 } -attr @name {}
+attribute {pin QuadX0Y1 a1 } -attr @name {}
+attribute {hierPin QuadX0Y1 a1 } -attr @name {}
+attribute {pin QuadX0Y1 a2 } -attr @name {}
+attribute {hierPin QuadX0Y1 a2 } -attr @name {}
+attribute {pin QuadX0Y1 a3 } -attr @name {}
+attribute {hierPin QuadX0Y1 a3 } -attr @name {}
+attribute {pin QuadX0Y1 RECCLK_clk0 } -attr @name {}
+attribute {hierPin QuadX0Y1 RECCLK_clk0 } -attr @name {}
+attribute {pin QuadX0Y1 RECCLK_clk1 } -attr @name {}
+attribute {hierPin QuadX0Y1 RECCLK_clk1 } -attr @name {}
+load inst cpll.X0Y7 CPLL_X0 syn -hier QuadX0Y1 -pg 1 -y 2 -x 1 -autohide -attr @name {} -attr @cell {}
+attribute {pin cpll.X0Y7 A} -attr @name {}
+attribute {pin cpll.X0Y7 B} -attr @name {}
+attribute {inst cpll.X0Y7} -attr @fillcolor #00868b
+load symbol X0Y7 syn HIERGEN port TX in port RX in port RXRECCLK out
+load inst GT.X0Y7 X0Y7 syn -hier QuadX0Y1 -pg 1 -y 2 -x 2000 -autohide -attr @name {}
+attribute {inst GT.X0Y7} -attr @fillcolor #7a7a7a
+load inst cpll.X0Y6 CPLL_X0 syn -hier QuadX0Y1 -pg 1 -y 87 -x 1 -autohide -attr @name {} -attr @cell {}
+attribute {pin cpll.X0Y6 A} -attr @name {}
+attribute {pin cpll.X0Y6 B} -attr @name {}
+attribute {inst cpll.X0Y6} -attr @fillcolor #00868b
+load symbol X0Y6 syn HIERGEN port TX in port RX in port RXRECCLK out
+load inst GT.X0Y6 X0Y6 syn -hier QuadX0Y1 -pg 1 -y 87 -x 2000 -autohide -attr @name {}
+attribute {inst GT.X0Y6} -attr @fillcolor #7a7a7a
+load inst QPLL0.QuadX0Y1 QPLL0_X0 syn -hier QuadX0Y1 -pg 1 -y 172 -x 1 -autohide -attr @name {} -attr @cell {}
+attribute {pin QPLL0.QuadX0Y1 A} -attr @name {}
+attribute {pin QPLL0.QuadX0Y1 B} -attr @name {}
+attribute {inst QPLL0.QuadX0Y1} -attr @fillcolor #00868b
+load inst QPLL1.QuadX0Y1 QPLL1_X0 syn -hier QuadX0Y1 -pg 1 -y 257 -x 1 -autohide -attr @name {} -attr @cell {}
+attribute {pin QPLL1.QuadX0Y1 A} -attr @name {}
+attribute {pin QPLL1.QuadX0Y1 B} -attr @name {}
+attribute {inst QPLL1.QuadX0Y1} -attr @fillcolor #00868b
+load inst cpll.X0Y5 CPLL_X0 syn -hier QuadX0Y1 -pg 1 -y 342 -x 1 -autohide -attr @name {} -attr @cell {}
+attribute {pin cpll.X0Y5 A} -attr @name {}
+attribute {pin cpll.X0Y5 B} -attr @name {}
+attribute {inst cpll.X0Y5} -attr @fillcolor #00868b
+load symbol X0Y5 syn HIERGEN port TX in port RX in port RXRECCLK out
+load inst GT.X0Y5 X0Y5 syn -hier QuadX0Y1 -pg 1 -y 342 -x 2000 -autohide -attr @name {}
+attribute {inst GT.X0Y5} -attr @fillcolor #7a7a7a
+load inst cpll.X0Y4 CPLL_X0 syn -hier QuadX0Y1 -pg 1 -y 427 -x 1 -autohide -attr @name {} -attr @cell {}
+attribute {pin cpll.X0Y4 A} -attr @name {}
+attribute {pin cpll.X0Y4 B} -attr @name {}
+attribute {inst cpll.X0Y4} -attr @fillcolor #00868b
+load symbol X0Y4 syn HIERGEN port TX in port RX in port RXRECCLK out
+load inst GT.X0Y4 X0Y4 syn -hier QuadX0Y1 -pg 1 -y 427 -x 2000 -autohide -attr @name {}
+attribute {inst GT.X0Y4} -attr @fillcolor #7a7a7a
+load port QuadX0Y1_clk0 in -pg 1 -y 141 -x 1 -attr @fillcolor #3a5fcd
+load port QuadX0Y1_clk1 in -pg 1 -y 311 -x 1 -attr @fillcolor #3a5fcd
+attribute {inst GT.X0Y7} -attr @fillcolor #7a7a7a
+attribute {inst cpll.X0Y7} -attr @fillcolor #00868b
+attribute {inst QPLL0.QuadX0Y1} -attr @fillcolor #00868b
+attribute {inst QPLL1.QuadX0Y1} -attr @fillcolor #00868b
+attribute {inst GT.X0Y6} -attr @fillcolor #7a7a7a
+attribute {inst cpll.X0Y6} -attr @fillcolor #00868b
+attribute {inst GT.X0Y5} -attr @fillcolor #7a7a7a
+attribute {inst cpll.X0Y5} -attr @fillcolor #00868b
+attribute {inst GT.X0Y4} -attr @fillcolor #7a7a7a
+attribute {inst cpll.X0Y4} -attr @fillcolor #00868b
+increment -const
+load net net.clk.QuadX0Y1_clk0 -port QuadX0Y1_clk0 -pin QuadX0Y1 QPLL0
+load net net.quad.QPLL0.QuadX0Y1 -hierPin QuadX0Y1 QPLL0 -pin QPLL0.QuadX0Y1 A
+load net net.chan.QPLL0.QuadX0Y1 -pin QPLL0.QuadX0Y1 B -pin GT.X0Y6 TX
+attribute {inst QPLL0.QuadX0Y1} -attr @fillcolor #cccc00
+attribute {inst GT.X0Y6} -attr @fillcolor #cccc00
+load net net.chan.QPLL0.QuadX0Y1 -pin QPLL0.QuadX0Y1 B -pin GT.X0Y6 RX
+attribute {inst QPLL0.QuadX0Y1} -attr @fillcolor #cccc00
+attribute {inst GT.X0Y6} -attr @fillcolor #cccc00
+show
+# Starting Split Pages                                                  241.94
+# Split Pages 13 Comps, 3 Nets 0 NetBundles 0 CGraphics                 241.94
+# KwayPart started for 13 comps, 3 nets                                 241.94
+# Init done: 1 nodes (1 locked nodes), 0 edges                          241.94
+# Startpart done: 1 parts                                               241.94
+# KwayPart done                                                         241.94
+# End of Split Pages: 1 pages                                           241.94
+# End of Split Pages                                                    241.94
+# Generating Regions for Page 1:   13 Comps,    3 Nets                  241.94
+# Analyze                                                               241.94
+# Levelize                                                              241.94
+# End of LevelAssign mode=I, 3 Levels, 11 Comps, limit=30000            241.94
+# Nets                                                                  241.94
+# Place                                                                 241.94
+# PlaceNets                                                             241.94
+# SpaceY                                                                241.94
+# Track                                                                 241.94
+# SpaceX                                                                241.94
+# Wire                                                                  241.94
+# End of Wire: 2 nets, 2 ch, wire: 10-->10 (0 with wbits)               241.94
+# End of doGenerate                                                     241.94
+# Analyze                                                               241.94
+# Levelize                                                              241.94
+# End of LevelAssign mode=I, 2 Levels, 3 Comps, limit=30000             241.94
+# Nets                                                                  241.94
+# Place                                                                 241.94
+# PlaceNets                                                             241.94
+# SpaceY                                                                241.94
+# Track                                                                 241.94
+# SpaceX                                                                241.94
+# Wire                                                                  241.94
+# End of Wire: 1 nets, 1 ch, wire: 4-->4 (0 with wbits)                 241.94
+# End of doGenerate                                                     241.94
+# End of Generating Regions for Page 1                                  241.94
+scrollpos 56 216
+zoom -x 0 -y 0 0.6
+scrollpos 42 162
+#R 0.6
+#CMD scrollpos 0 0
+scrollpos 0 0
+selection -itemized {inst GT.X0Y6}
+center_objects -itemized {inst GT.X0Y6}
+scrollpos 132 52
+module new gtmodule
+#  * Current module is gtmodule 
+load symbol QUAD_X0 v HIERBOX port a0 in port a1 in port a2 in port a3 in port QPLL0 in port QPLL1 in port RECCLK_clk0 out port RECCLK_clk1 out
+load symbol QUAD_X1 v HIERBOX port a0 out port a1 out port a2 out port a3 out port QPLL0 out port QPLL1 out port RECCLK_clk0 in port RECCLK_clk1 in
+load symbol CPLL_X0 syn BOX port A in port B out text CPLL -cc 25 0 12
+load symbol CPLL_X1 syn BOX port A out port B in text CPLL -cc 25 0 12
+load symbol QPLL0_X0 syn BOX port A in port B out text QPLL0 -cc 25 0 12
+load symbol QPLL0_X1 syn BOX port A out port B in text QPLL0 -cc 25 0 12
+load symbol QPLL1_X0 syn BOX port A in port B out text QPLL1 -cc 25 0 12
+load symbol QPLL1_X1 syn BOX port A out port B in text QPLL1 -cc 25 0 12
+load inst QuadX0Y1 QUAD_X0 v -pg 1 -y 1 -x 2000 -autohide -attr @cell QuadX0Y1 -attr @name {} -attr @fillcolor #d9d9d9
+attribute {pin QuadX0Y1 QPLL0 } -attr @name {}
+attribute {hierPin QuadX0Y1 QPLL0 } -attr @name {}
+attribute {pin QuadX0Y1 QPLL1 } -attr @name {}
+attribute {hierPin QuadX0Y1 QPLL1 } -attr @name {}
+attribute {pin QuadX0Y1 a0 } -attr @name {}
+attribute {hierPin QuadX0Y1 a0 } -attr @name {}
+attribute {pin QuadX0Y1 a1 } -attr @name {}
+attribute {hierPin QuadX0Y1 a1 } -attr @name {}
+attribute {pin QuadX0Y1 a2 } -attr @name {}
+attribute {hierPin QuadX0Y1 a2 } -attr @name {}
+attribute {pin QuadX0Y1 a3 } -attr @name {}
+attribute {hierPin QuadX0Y1 a3 } -attr @name {}
+attribute {pin QuadX0Y1 RECCLK_clk0 } -attr @name {}
+attribute {hierPin QuadX0Y1 RECCLK_clk0 } -attr @name {}
+attribute {pin QuadX0Y1 RECCLK_clk1 } -attr @name {}
+attribute {hierPin QuadX0Y1 RECCLK_clk1 } -attr @name {}
+load inst cpll.X0Y7 CPLL_X0 syn -hier QuadX0Y1 -pg 1 -y 2 -x 1 -autohide -attr @name {} -attr @cell {}
+attribute {pin cpll.X0Y7 A} -attr @name {}
+attribute {pin cpll.X0Y7 B} -attr @name {}
+attribute {inst cpll.X0Y7} -attr @fillcolor #00868b
+load symbol X0Y7 syn HIERGEN port TX in port RX in port RXRECCLK out
+load inst GT.X0Y7 X0Y7 syn -hier QuadX0Y1 -pg 1 -y 2 -x 2000 -autohide -attr @name {}
+attribute {inst GT.X0Y7} -attr @fillcolor #7a7a7a
+load inst cpll.X0Y6 CPLL_X0 syn -hier QuadX0Y1 -pg 1 -y 87 -x 1 -autohide -attr @name {} -attr @cell {}
+attribute {pin cpll.X0Y6 A} -attr @name {}
+attribute {pin cpll.X0Y6 B} -attr @name {}
+attribute {inst cpll.X0Y6} -attr @fillcolor #00868b
+load symbol X0Y6 syn HIERGEN port TX in port RX in port RXRECCLK out
+load inst GT.X0Y6 X0Y6 syn -hier QuadX0Y1 -pg 1 -y 87 -x 2000 -autohide -attr @name {}
+attribute {inst GT.X0Y6} -attr @fillcolor #7a7a7a
+load inst QPLL0.QuadX0Y1 QPLL0_X0 syn -hier QuadX0Y1 -pg 1 -y 172 -x 1 -autohide -attr @name {} -attr @cell {}
+attribute {pin QPLL0.QuadX0Y1 A} -attr @name {}
+attribute {pin QPLL0.QuadX0Y1 B} -attr @name {}
+attribute {inst QPLL0.QuadX0Y1} -attr @fillcolor #00868b
+load inst QPLL1.QuadX0Y1 QPLL1_X0 syn -hier QuadX0Y1 -pg 1 -y 257 -x 1 -autohide -attr @name {} -attr @cell {}
+attribute {pin QPLL1.QuadX0Y1 A} -attr @name {}
+attribute {pin QPLL1.QuadX0Y1 B} -attr @name {}
+attribute {inst QPLL1.QuadX0Y1} -attr @fillcolor #00868b
+load inst cpll.X0Y5 CPLL_X0 syn -hier QuadX0Y1 -pg 1 -y 342 -x 1 -autohide -attr @name {} -attr @cell {}
+attribute {pin cpll.X0Y5 A} -attr @name {}
+attribute {pin cpll.X0Y5 B} -attr @name {}
+attribute {inst cpll.X0Y5} -attr @fillcolor #00868b
+load symbol X0Y5 syn HIERGEN port TX in port RX in port RXRECCLK out
+load inst GT.X0Y5 X0Y5 syn -hier QuadX0Y1 -pg 1 -y 342 -x 2000 -autohide -attr @name {}
+attribute {inst GT.X0Y5} -attr @fillcolor #7a7a7a
+load inst cpll.X0Y4 CPLL_X0 syn -hier QuadX0Y1 -pg 1 -y 427 -x 1 -autohide -attr @name {} -attr @cell {}
+attribute {pin cpll.X0Y4 A} -attr @name {}
+attribute {pin cpll.X0Y4 B} -attr @name {}
+attribute {inst cpll.X0Y4} -attr @fillcolor #00868b
+load symbol X0Y4 syn HIERGEN port TX in port RX in port RXRECCLK out
+load inst GT.X0Y4 X0Y4 syn -hier QuadX0Y1 -pg 1 -y 427 -x 2000 -autohide -attr @name {}
+attribute {inst GT.X0Y4} -attr @fillcolor #7a7a7a
+load port QuadX0Y1_clk0 in -pg 1 -y 141 -x 1 -attr @fillcolor #3a5fcd
+load port QuadX0Y1_clk1 in -pg 1 -y 311 -x 1 -attr @fillcolor #3a5fcd
+attribute {inst GT.X0Y7} -attr @fillcolor #7a7a7a
+attribute {inst cpll.X0Y7} -attr @fillcolor #00868b
+attribute {inst QPLL0.QuadX0Y1} -attr @fillcolor #00868b
+attribute {inst QPLL1.QuadX0Y1} -attr @fillcolor #00868b
+attribute {inst GT.X0Y6} -attr @fillcolor #7a7a7a
+attribute {inst cpll.X0Y6} -attr @fillcolor #00868b
+attribute {inst GT.X0Y5} -attr @fillcolor #7a7a7a
+attribute {inst cpll.X0Y5} -attr @fillcolor #00868b
+attribute {inst GT.X0Y4} -attr @fillcolor #7a7a7a
+attribute {inst cpll.X0Y4} -attr @fillcolor #00868b
+increment -const
+load net net.clk.QuadX0Y1_clk0 -port QuadX0Y1_clk0 -pin QuadX0Y1 QPLL0
+load net net.quad.QPLL0.QuadX0Y1 -hierPin QuadX0Y1 QPLL0 -pin QPLL0.QuadX0Y1 A
+load net net.chan.QPLL0.QuadX0Y1 -pin QPLL0.QuadX0Y1 B -pin GT.X0Y6 TX
+attribute {inst QPLL0.QuadX0Y1} -attr @fillcolor #cccc00
+attribute {inst GT.X0Y6} -attr @fillcolor #cccc00
+load net net.chan.QPLL0.QuadX0Y1 -pin QPLL0.QuadX0Y1 B -pin GT.X0Y6 RX
+attribute {inst QPLL0.QuadX0Y1} -attr @fillcolor #cccc00
+attribute {inst GT.X0Y6} -attr @fillcolor #cccc00
+show
+# Starting Split Pages                                                  242.56
+# Split Pages 13 Comps, 3 Nets 0 NetBundles 0 CGraphics                 242.58
+# KwayPart started for 13 comps, 3 nets                                 242.58
+# Init done: 1 nodes (1 locked nodes), 0 edges                          242.58
+# Startpart done: 1 parts                                               242.58
+# KwayPart done                                                         242.58
+# End of Split Pages: 1 pages                                           242.58
+# End of Split Pages                                                    242.58
+# Generating Regions for Page 1:   13 Comps,    3 Nets                  242.58
+# Analyze                                                               242.58
+# Levelize                                                              242.58
+# End of LevelAssign mode=I, 3 Levels, 11 Comps, limit=30000            242.58
+# Nets                                                                  242.58
+# Place                                                                 242.58
+# PlaceNets                                                             242.58
+# SpaceY                                                                242.58
+# Track                                                                 242.58
+# SpaceX                                                                242.58
+# Wire                                                                  242.58
+# End of Wire: 2 nets, 2 ch, wire: 10-->10 (0 with wbits)               242.58
+# End of doGenerate                                                     242.58
+# Analyze                                                               242.58
+# Levelize                                                              242.58
+# End of LevelAssign mode=I, 2 Levels, 3 Comps, limit=30000             242.58
+# Nets                                                                  242.58
+# Place                                                                 242.58
+# PlaceNets                                                             242.58
+# SpaceY                                                                242.58
+# Track                                                                 242.58
+# SpaceX                                                                242.58
+# Wire                                                                  242.58
+# End of Wire: 1 nets, 1 ch, wire: 4-->4 (0 with wbits)                 242.58
+# End of doGenerate                                                     242.58
+# End of Generating Regions for Page 1                                  242.58
+scrollpos -147 -107
+zoom -x 0 -y 0 0.6
+scrollpos -110 -80
+#R 0.6
+#CMD scrollpos 0 0
+scrollpos 0 0
+selection -itemized {inst GT.X0Y6}
+center_objects -itemized {inst GT.X0Y6}
+scrollpos -67 -271
+scrollpos -67 -271

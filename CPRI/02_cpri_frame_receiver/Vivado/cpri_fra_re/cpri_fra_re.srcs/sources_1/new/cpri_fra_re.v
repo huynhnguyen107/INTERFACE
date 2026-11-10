@@ -18,12 +18,12 @@
 // Additional Comments:
 // 
 //////////////////////////////////////////////////////////////////////////////////
-
 module cpri_fra_re (
 
     input           clk,
     input           rst_n,
 
+    input           rx_valid,          // NEW
     input   [127:0] rx_word,
 
     output reg          sync_locked,
@@ -61,9 +61,11 @@ module cpri_fra_re (
     //
     // W = 0
     // X = 0
-	//rx_word
-    // [127:120] = BC
-    // [119:112] = Z
+    //
+    // rx_word[127:120] = BC
+    // rx_word[119:112] = Z
+    // ============================================================
+
     wire sync_marker;
 
     assign sync_marker =
@@ -77,108 +79,214 @@ module cpri_fra_re (
     always @(posedge clk or negedge rst_n) begin
 
         if (!rst_n) begin
+
             sync_locked       <= 1'b0;
+
             rx_w_index        <= 4'd0;
             rx_x_index        <= 8'd0;
             rx_z_index        <= 8'd0;
+
             expected_w        <= 4'd0;
             expected_x        <= 8'd0;
             expected_z        <= 8'd0;
+
             iq_valid          <= 1'b0;
+
             i0                <= 16'd0;
             q0                <= 16'd0;
+
             i1                <= 16'd0;
             q1                <= 16'd0;
+
             i2                <= 16'd0;
             q2                <= 16'd0;
+
             i3                <= 16'd0;
             q3                <= 16'd0;
+
             frame_error_count <= 32'd0;
 
         end
+
         else begin
-            // SEARCH STATE
-            if (!sync_locked) begin
-                // Search continuous word stream for the Hyperframe synchronization marker.
-                if (sync_marker) begin
-                    sync_locked <= 1'b1;
-                    // Current received word is:
-                    // Z = rx_word[119:112]
-                    // X = 0
-                    // W = 0
-                    rx_w_index <= 4'd0;
-                    rx_x_index <= 8'd0;
-                    rx_z_index <= rx_word[119:112];
-                    // Therefore NEXT incoming word must be:
-                    // W = 1
-                    // X = 0
-                    expected_w <= 4'd1;
-                    expected_x <= 8'd0;
-                    expected_z <= rx_word[119:112];
-                end
 
-            end
-            // LOCKED STATE
-            else begin
-				//Update W, X, Z
-                // Current word belongs to expected W/X/Z
-                rx_w_index <= expected_w;
-                rx_x_index <= expected_x;
-                rx_z_index <= expected_z;
-				// Advance expected W / X / Z
-                if (expected_w == 4'd15) begin
-                    expected_w <= 4'd0;
-                    // End Basic Frame
-                    if (expected_x == 8'd255) begin
+            // Default:
+            // IQ is valid only when a NEW IQ word is received
+            iq_valid <= 1'b0;
+
+
+            // ====================================================
+            // Process only when a NEW decoded CPRI word is valid
+            // ====================================================
+
+            if (rx_valid) begin
+
+
+                // =================================================
+                // SEARCH STATE
+                // =================================================
+
+                if (!sync_locked) begin
+
+                    // Search incoming valid words for
+                    // Hyperframe synchronization marker
+
+                    if (sync_marker) begin
+
+                        sync_locked <= 1'b1;
+
+                        // Current received word is:
+                        //
+                        // W = 0
+                        // X = 0
+                        // Z = rx_word[119:112]
+
+                        rx_w_index <= 4'd0;
+                        rx_x_index <= 8'd0;
+                        rx_z_index <= rx_word[119:112];
+
+
+                        // NEXT incoming word must be:
+                        //
+                        // W = 1
+                        // X = 0
+                        // Z = same hyperframe
+
+                        expected_w <= 4'd1;
                         expected_x <= 8'd0;
-                        // End Hyperframe
-                        if (expected_z == 8'd149)
-                            expected_z <= 8'd0;
-                        else
-                            expected_z <= expected_z + 8'd1;
+                        expected_z <= rx_word[119:112];
+
                     end
-                    else begin
-                        expected_x <= expected_x + 8'd1;
-                    end
+
                 end
+
+
+                // =================================================
+                // LOCKED STATE
+                // =================================================
+
                 else begin
-                    expected_w <= expected_w + 4'd1;
-                end
-				
-				
-                // check frame_error_count for CONTROL WORD and extract IQ
-                if (expected_w == 4'd0) begin
-                    iq_valid <= 1'b0;
-                    // At X=0 we expect Hyperframe Sync
-                    if (expected_x == 8'd0) begin
-                        if (!sync_marker) begin
-                            // Expected synchronization marker disappeared.
-                            sync_locked <= 1'b0;
-                            frame_error_count <= frame_error_count + 32'd1;
-                        end
-                        else if (rx_word[119:112]!= expected_z) begin
-                            // Hyperframe number mismatch
-                            sync_locked <= 1'b0;
-                            frame_error_count <= frame_error_count + 32'd1;
+
+
+                    // ------------------------------------------------
+                    // Current word belongs to expected W / X / Z
+                    // ------------------------------------------------
+
+                    rx_w_index <= expected_w;
+                    rx_x_index <= expected_x;
+                    rx_z_index <= expected_z;
+
+
+                    // ------------------------------------------------
+                    // Check control word / extract IQ data
+                    // ------------------------------------------------
+
+                    if (expected_w == 4'd0) begin
+
+                        // Control word
+
+                        // At X = 0 we expect Hyperframe Sync
+                        if (expected_x == 8'd0) begin
+
+                            if (!sync_marker) begin
+
+                                // Expected synchronization marker
+                                // disappeared
+
+                                sync_locked <= 1'b0;
+
+                                frame_error_count <=
+                                    frame_error_count + 32'd1;
+
+                            end
+
+                            else if (rx_word[119:112] != expected_z) begin
+
+                                // Hyperframe number mismatch
+
+                                sync_locked <= 1'b0;
+
+                                frame_error_count <=
+                                    frame_error_count + 32'd1;
+
+                            end
+
                         end
 
                     end
-                end
-                // IQ DATA WORD
-                else begin
-                    iq_valid <= 1'b1;
-                    // Sample 0
-                    i0 <= rx_word[15:0];
-                    q0 <= rx_word[31:16];
-                    // Sample 1
-                    i1 <= rx_word[47:32];
-                    q1 <= rx_word[63:48];
-                    // Sample 2
-                    i2 <= rx_word[79:64];
-                    q2 <= rx_word[95:80];
-                    // Sample 3
-                    i3 <= rx_word[111:96];
-                    q3 <= rx_word[127:112];
+
+
+                    // ------------------------------------------------
+                    // IQ DATA WORD
+                    // ------------------------------------------------
+
+                    else begin
+
+                        iq_valid <= 1'b1;
+
+
+                        // Sample 0
+                        i0 <= rx_word[15:0];
+                        q0 <= rx_word[31:16];
+
+
+                        // Sample 1
+                        i1 <= rx_word[47:32];
+                        q1 <= rx_word[63:48];
+
+
+                        // Sample 2
+                        i2 <= rx_word[79:64];
+                        q2 <= rx_word[95:80];
+
+
+                        // Sample 3
+                        i3 <= rx_word[111:96];
+                        q3 <= rx_word[127:112];
+
+                    end
+
+
+                    // ------------------------------------------------
+                    // Advance expected W / X / Z
+                    //
+                    // IMPORTANT:
+                    // This happens only when rx_valid = 1
+                    // ------------------------------------------------
+
+                    if (expected_w == 4'd15) begin
+
+                        expected_w <= 4'd0;
+
+
+                        // End Basic Frame
+                        if (expected_x == 8'd255) begin
+
+                            expected_x <= 8'd0;
+
+
+                            // End Hyperframe
+                            if (expected_z == 8'd149)
+                                expected_z <= 8'd0;
+
+                            else
+                                expected_z <= expected_z + 8'd1;
+
+                        end
+
+                        else begin
+
+                            expected_x <= expected_x + 8'd1;
+
+                        end
+
+                    end
+
+                    else begin
+
+                        expected_w <= expected_w + 4'd1;
+
+                    end
 
                 end
 

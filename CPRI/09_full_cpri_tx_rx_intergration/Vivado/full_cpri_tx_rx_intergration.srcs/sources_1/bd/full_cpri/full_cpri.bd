@@ -1,0 +1,684 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x0",
+      "device": "xck26-sfvc784-2LV-c",
+      "gen_directory": "../../../../full_cpri_tx_rx_intergration.gen/sources_1/bd/full_cpri",
+      "name": "full_cpri",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2022.2"
+    },
+    "design_tree": {
+      "cpri_word_8b10b_deco_0": "",
+      "cpri_word_8b10b_enco_0": "",
+      "clk_wiz_0": "",
+      "cpri_fra_gen_0": "",
+      "cpri_rd_state_0": "",
+      "util_vector_logic_0": "",
+      "cpri_rd_state_1": "",
+      "clk_wiz_1": "",
+      "cpri_fra_re_0": "",
+      "cpri_rx_80to160_0": "",
+      "cpri_tx_160to80_0": ""
+    },
+    "ports": {
+      "clk_12288_rx": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "FREQ_HZ": {
+            "value": "122880000"
+          }
+        }
+      },
+      "rst_n": {
+        "type": "rst",
+        "direction": "I"
+      },
+      "clk_12288_tx": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "FREQ_HZ": {
+            "value": "122880000"
+          }
+        }
+      }
+    },
+    "components": {
+      "cpri_word_8b10b_deco_0": {
+        "vlnv": "xilinx.com:module_ref:cpri_word_8b10b_decoder:1.0",
+        "xci_name": "full_cpri_cpri_word_8b10b_deco_0_0",
+        "xci_path": "ip\\full_cpri_cpri_word_8b10b_deco_0_0\\full_cpri_cpri_word_8b10b_deco_0_0.xci",
+        "inst_hier_path": "cpri_word_8b10b_deco_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "cpri_word_8b10b_decoder",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "code_in": {
+            "direction": "I",
+            "left": "159",
+            "right": "0"
+          },
+          "rd_in": {
+            "direction": "I"
+          },
+          "data_out": {
+            "direction": "O",
+            "left": "127",
+            "right": "0"
+          },
+          "k_char": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "rd_out": {
+            "direction": "O"
+          },
+          "code_error": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "disparity_error": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "any_code_error": {
+            "direction": "O"
+          },
+          "any_disparity_error": {
+            "direction": "O"
+          }
+        }
+      },
+      "cpri_word_8b10b_enco_0": {
+        "vlnv": "xilinx.com:module_ref:cpri_word_8b10b_encoder:1.0",
+        "xci_name": "full_cpri_cpri_word_8b10b_enco_0_0",
+        "xci_path": "ip\\full_cpri_cpri_word_8b10b_enco_0_0\\full_cpri_cpri_word_8b10b_enco_0_0.xci",
+        "inst_hier_path": "cpri_word_8b10b_enco_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "cpri_word_8b10b_encoder",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "data_in": {
+            "direction": "I",
+            "left": "127",
+            "right": "0"
+          },
+          "k_char": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "rd_in": {
+            "direction": "I"
+          },
+          "code_out": {
+            "direction": "O",
+            "left": "159",
+            "right": "0"
+          },
+          "rd_out": {
+            "direction": "O"
+          },
+          "k_error": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "any_k_error": {
+            "direction": "O"
+          }
+        }
+      },
+      "clk_wiz_0": {
+        "vlnv": "xilinx.com:ip:clk_wiz:6.0",
+        "xci_name": "full_cpri_clk_wiz_0_1",
+        "xci_path": "ip\\full_cpri_clk_wiz_0_1\\full_cpri_clk_wiz_0_1.xci",
+        "inst_hier_path": "clk_wiz_0",
+        "parameters": {
+          "CLKIN1_JITTER_PS": {
+            "value": "81.38"
+          },
+          "CLKOUT1_JITTER": {
+            "value": "123.091"
+          },
+          "CLKOUT1_PHASE_ERROR": {
+            "value": "85.536"
+          },
+          "CLKOUT1_REQUESTED_OUT_FREQ": {
+            "value": "61.44"
+          },
+          "MMCM_CLKFBOUT_MULT_F": {
+            "value": "9.750"
+          },
+          "MMCM_CLKIN1_PERIOD": {
+            "value": "8.138"
+          },
+          "MMCM_CLKOUT0_DIVIDE_F": {
+            "value": "19.500"
+          },
+          "MMCM_DIVCLK_DIVIDE": {
+            "value": "1"
+          },
+          "PRIM_IN_FREQ": {
+            "value": "122.88"
+          },
+          "USE_LOCKED": {
+            "value": "false"
+          },
+          "USE_RESET": {
+            "value": "false"
+          }
+        }
+      },
+      "cpri_fra_gen_0": {
+        "vlnv": "xilinx.com:module_ref:cpri_fra_gen:1.0",
+        "xci_name": "full_cpri_cpri_fra_gen_0_0",
+        "xci_path": "ip\\full_cpri_cpri_fra_gen_0_0\\full_cpri_cpri_fra_gen_0_0.xci",
+        "inst_hier_path": "cpri_fra_gen_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "cpri_fra_gen",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I"
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "tx_ready": {
+            "direction": "I"
+          },
+          "tx_valid": {
+            "direction": "O"
+          },
+          "tx_word": {
+            "direction": "O",
+            "left": "127",
+            "right": "0"
+          },
+          "tx_k_char": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "w_index": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "x_index": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "z_index": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "control_word": {
+            "direction": "O"
+          }
+        }
+      },
+      "cpri_rd_state_0": {
+        "vlnv": "xilinx.com:module_ref:cpri_rd_state:1.0",
+        "xci_name": "full_cpri_cpri_rd_state_0_0",
+        "xci_path": "ip\\full_cpri_cpri_rd_state_0_0\\full_cpri_cpri_rd_state_0_0.xci",
+        "inst_hier_path": "cpri_rd_state_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "cpri_rd_state",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I"
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "advance": {
+            "direction": "I"
+          },
+          "rd_next": {
+            "direction": "I"
+          },
+          "rd_state": {
+            "direction": "O"
+          }
+        }
+      },
+      "util_vector_logic_0": {
+        "vlnv": "xilinx.com:ip:util_vector_logic:2.0",
+        "xci_name": "full_cpri_util_vector_logic_0_0",
+        "xci_path": "ip\\full_cpri_util_vector_logic_0_0\\full_cpri_util_vector_logic_0_0.xci",
+        "inst_hier_path": "util_vector_logic_0",
+        "parameters": {
+          "C_SIZE": {
+            "value": "1"
+          }
+        }
+      },
+      "cpri_rd_state_1": {
+        "vlnv": "xilinx.com:module_ref:cpri_rd_state:1.0",
+        "xci_name": "full_cpri_cpri_rd_state_0_1",
+        "xci_path": "ip\\full_cpri_cpri_rd_state_0_1\\full_cpri_cpri_rd_state_0_1.xci",
+        "inst_hier_path": "cpri_rd_state_1",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "cpri_rd_state",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I"
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "advance": {
+            "direction": "I"
+          },
+          "rd_next": {
+            "direction": "I"
+          },
+          "rd_state": {
+            "direction": "O"
+          }
+        }
+      },
+      "clk_wiz_1": {
+        "vlnv": "xilinx.com:ip:clk_wiz:6.0",
+        "xci_name": "full_cpri_clk_wiz_0_2",
+        "xci_path": "ip\\full_cpri_clk_wiz_0_2\\full_cpri_clk_wiz_0_2.xci",
+        "inst_hier_path": "clk_wiz_1",
+        "parameters": {
+          "CLKIN1_JITTER_PS": {
+            "value": "81.38"
+          },
+          "CLKOUT1_JITTER": {
+            "value": "123.091"
+          },
+          "CLKOUT1_PHASE_ERROR": {
+            "value": "85.536"
+          },
+          "CLKOUT1_REQUESTED_OUT_FREQ": {
+            "value": "61.44"
+          },
+          "MMCM_CLKFBOUT_MULT_F": {
+            "value": "9.750"
+          },
+          "MMCM_CLKIN1_PERIOD": {
+            "value": "8.138"
+          },
+          "MMCM_CLKOUT0_DIVIDE_F": {
+            "value": "19.500"
+          },
+          "MMCM_DIVCLK_DIVIDE": {
+            "value": "1"
+          },
+          "PRIM_IN_FREQ": {
+            "value": "122.88"
+          },
+          "USE_LOCKED": {
+            "value": "false"
+          },
+          "USE_RESET": {
+            "value": "false"
+          }
+        }
+      },
+      "cpri_fra_re_0": {
+        "vlnv": "xilinx.com:module_ref:cpri_fra_re:1.0",
+        "xci_name": "full_cpri_cpri_fra_re_0_0",
+        "xci_path": "ip\\full_cpri_cpri_fra_re_0_0\\full_cpri_cpri_fra_re_0_0.xci",
+        "inst_hier_path": "cpri_fra_re_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "cpri_fra_re",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I"
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "rx_valid": {
+            "direction": "I"
+          },
+          "rx_word": {
+            "direction": "I",
+            "left": "127",
+            "right": "0"
+          },
+          "sync_locked": {
+            "direction": "O"
+          },
+          "rx_w_index": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "rx_x_index": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "rx_z_index": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "iq_valid": {
+            "direction": "O"
+          },
+          "i0": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "q0": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "i1": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "q1": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "i2": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "q2": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "i3": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "q3": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "frame_error_count": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          }
+        }
+      },
+      "cpri_rx_80to160_0": {
+        "vlnv": "xilinx.com:module_ref:cpri_rx_80to160:1.0",
+        "xci_name": "full_cpri_cpri_rx_80to160_0_0",
+        "xci_path": "ip\\full_cpri_cpri_rx_80to160_0_0\\full_cpri_cpri_rx_80to160_0_0.xci",
+        "inst_hier_path": "cpri_rx_80to160_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "cpri_rx_80to160",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_80": {
+            "direction": "I"
+          },
+          "clk_160": {
+            "direction": "I"
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "data_in": {
+            "direction": "I",
+            "left": "79",
+            "right": "0"
+          },
+          "data_valid_in": {
+            "direction": "I"
+          },
+          "data_out": {
+            "direction": "O",
+            "left": "159",
+            "right": "0"
+          },
+          "data_valid": {
+            "direction": "O"
+          }
+        }
+      },
+      "cpri_tx_160to80_0": {
+        "vlnv": "xilinx.com:module_ref:cpri_tx_160to80:1.0",
+        "xci_name": "full_cpri_cpri_tx_160to80_0_0",
+        "xci_path": "ip\\full_cpri_cpri_tx_160to80_0_0\\full_cpri_cpri_tx_160to80_0_0.xci",
+        "inst_hier_path": "cpri_tx_160to80_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "cpri_tx_160to80",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_160": {
+            "direction": "I"
+          },
+          "clk_80": {
+            "direction": "I"
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "data_in": {
+            "direction": "I",
+            "left": "159",
+            "right": "0"
+          },
+          "data_valid": {
+            "direction": "I"
+          },
+          "data_out": {
+            "direction": "O",
+            "left": "79",
+            "right": "0"
+          },
+          "data_valid_out": {
+            "direction": "O"
+          }
+        }
+      }
+    },
+    "nets": {
+      "Net": {
+        "ports": [
+          "cpri_fra_gen_0/tx_ready",
+          "util_vector_logic_0/Op2"
+        ]
+      },
+      "clk_12288_1": {
+        "ports": [
+          "clk_12288_rx",
+          "clk_wiz_0/clk_in1",
+          "cpri_rx_80to160_0/clk_80"
+        ]
+      },
+      "clk_12288_rx_1": {
+        "ports": [
+          "clk_12288_tx",
+          "clk_wiz_1/clk_in1",
+          "cpri_tx_160to80_0/clk_80"
+        ]
+      },
+      "clk_wiz_0_clk_out1": {
+        "ports": [
+          "clk_wiz_0/clk_out1",
+          "cpri_rd_state_0/clk",
+          "cpri_rd_state_1/clk",
+          "cpri_fra_re_0/clk",
+          "cpri_rx_80to160_0/clk_160"
+        ]
+      },
+      "clk_wiz_1_clk_out1": {
+        "ports": [
+          "clk_wiz_1/clk_out1",
+          "cpri_fra_gen_0/clk",
+          "cpri_tx_160to80_0/clk_160"
+        ]
+      },
+      "cpri_fra_gen_0_tx_k_char": {
+        "ports": [
+          "cpri_fra_gen_0/tx_k_char",
+          "cpri_word_8b10b_enco_0/k_char"
+        ]
+      },
+      "cpri_fra_gen_0_tx_valid": {
+        "ports": [
+          "cpri_fra_gen_0/tx_valid",
+          "util_vector_logic_0/Op1",
+          "cpri_tx_160to80_0/data_valid"
+        ]
+      },
+      "cpri_fra_gen_0_tx_word": {
+        "ports": [
+          "cpri_fra_gen_0/tx_word",
+          "cpri_word_8b10b_enco_0/data_in"
+        ]
+      },
+      "cpri_rd_state_0_rd_state": {
+        "ports": [
+          "cpri_rd_state_0/rd_state",
+          "cpri_word_8b10b_enco_0/rd_in"
+        ]
+      },
+      "cpri_rd_state_1_rd_state": {
+        "ports": [
+          "cpri_rd_state_1/rd_state",
+          "cpri_word_8b10b_deco_0/rd_in"
+        ]
+      },
+      "cpri_rx_80to160_0_data_out": {
+        "ports": [
+          "cpri_rx_80to160_0/data_out",
+          "cpri_word_8b10b_deco_0/code_in"
+        ]
+      },
+      "cpri_rx_80to160_0_data_valid": {
+        "ports": [
+          "cpri_rx_80to160_0/data_valid",
+          "cpri_rd_state_1/advance",
+          "cpri_fra_re_0/rx_valid"
+        ]
+      },
+      "cpri_word_8b10b_deco_0_data_out": {
+        "ports": [
+          "cpri_word_8b10b_deco_0/data_out",
+          "cpri_fra_re_0/rx_word"
+        ]
+      },
+      "cpri_word_8b10b_deco_0_rd_out": {
+        "ports": [
+          "cpri_word_8b10b_deco_0/rd_out",
+          "cpri_rd_state_1/rd_next"
+        ]
+      },
+      "cpri_word_8b10b_enco_0_code_out": {
+        "ports": [
+          "cpri_word_8b10b_enco_0/code_out",
+          "cpri_tx_160to80_0/data_in"
+        ]
+      },
+      "cpri_word_8b10b_enco_0_rd_out": {
+        "ports": [
+          "cpri_word_8b10b_enco_0/rd_out",
+          "cpri_rd_state_0/rd_next"
+        ]
+      },
+      "rst_n_1": {
+        "ports": [
+          "rst_n",
+          "cpri_fra_gen_0/rst_n",
+          "cpri_rd_state_0/rst_n",
+          "cpri_rd_state_1/rst_n",
+          "cpri_fra_re_0/rst_n",
+          "cpri_rx_80to160_0/rst_n",
+          "cpri_tx_160to80_0/rst_n"
+        ]
+      },
+      "util_vector_logic_0_Res": {
+        "ports": [
+          "util_vector_logic_0/Res",
+          "cpri_rd_state_0/advance"
+        ]
+      }
+    }
+  }
+}
