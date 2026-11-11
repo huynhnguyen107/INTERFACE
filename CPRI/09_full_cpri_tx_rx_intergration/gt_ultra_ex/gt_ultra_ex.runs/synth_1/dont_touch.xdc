@@ -6,18 +6,59 @@
 # IP: ip/gt_ultra/gt_ultra.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==gt_ultra || ORIG_REF_NAME==gt_ultra} -quiet] -quiet
 
-# IP: ip/clk_wiz_0/clk_wiz_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==clk_wiz_0 || ORIG_REF_NAME==clk_wiz_0} -quiet] -quiet
+# Block Designs: bd/full_cpri/full_cpri.bd
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==full_cpri || ORIG_REF_NAME==full_cpri} -quiet] -quiet
+
+# IP: bd/full_cpri/ip/full_cpri_clk_wiz_0_0/full_cpri_clk_wiz_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==full_cpri_clk_wiz_0_0 || ORIG_REF_NAME==full_cpri_clk_wiz_0_0} -quiet] -quiet
+
+# IP: bd/full_cpri/ip/full_cpri_clk_wiz_1_0/full_cpri_clk_wiz_1_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==full_cpri_clk_wiz_1_0 || ORIG_REF_NAME==full_cpri_clk_wiz_1_0} -quiet] -quiet
+
+# IP: bd/full_cpri/ip/full_cpri_cpri_fra_gen_0_0/full_cpri_cpri_fra_gen_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==full_cpri_cpri_fra_gen_0_0 || ORIG_REF_NAME==full_cpri_cpri_fra_gen_0_0} -quiet] -quiet
+
+# IP: bd/full_cpri/ip/full_cpri_cpri_fra_re_0_0/full_cpri_cpri_fra_re_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==full_cpri_cpri_fra_re_0_0 || ORIG_REF_NAME==full_cpri_cpri_fra_re_0_0} -quiet] -quiet
+
+# IP: bd/full_cpri/ip/full_cpri_cpri_rd_state_0_0/full_cpri_cpri_rd_state_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==full_cpri_cpri_rd_state_0_0 || ORIG_REF_NAME==full_cpri_cpri_rd_state_0_0} -quiet] -quiet
+
+# IP: bd/full_cpri/ip/full_cpri_cpri_rd_state_1_0/full_cpri_cpri_rd_state_1_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==full_cpri_cpri_rd_state_1_0 || ORIG_REF_NAME==full_cpri_cpri_rd_state_1_0} -quiet] -quiet
+
+# IP: bd/full_cpri/ip/full_cpri_cpri_rx_80to160_0_0/full_cpri_cpri_rx_80to160_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==full_cpri_cpri_rx_80to160_0_0 || ORIG_REF_NAME==full_cpri_cpri_rx_80to160_0_0} -quiet] -quiet
+
+# IP: bd/full_cpri/ip/full_cpri_cpri_tx_160to80_0_0/full_cpri_cpri_tx_160to80_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==full_cpri_cpri_tx_160to80_0_0 || ORIG_REF_NAME==full_cpri_cpri_tx_160to80_0_0} -quiet] -quiet
+
+# IP: bd/full_cpri/ip/full_cpri_cpri_word_8b10b_deco_0_0/full_cpri_cpri_word_8b10b_deco_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==full_cpri_cpri_word_8b10b_deco_0_0 || ORIG_REF_NAME==full_cpri_cpri_word_8b10b_deco_0_0} -quiet] -quiet
+
+# IP: bd/full_cpri/ip/full_cpri_cpri_word_8b10b_enco_0_0/full_cpri_cpri_word_8b10b_enco_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==full_cpri_cpri_word_8b10b_enco_0_0 || ORIG_REF_NAME==full_cpri_cpri_word_8b10b_enco_0_0} -quiet] -quiet
+
+# IP: bd/full_cpri/ip/full_cpri_system_ila_0_0/full_cpri_system_ila_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==full_cpri_system_ila_0_0 || ORIG_REF_NAME==full_cpri_system_ila_0_0} -quiet] -quiet
+
+# IP: bd/full_cpri/ip/full_cpri_util_vector_logic_0_0/full_cpri_util_vector_logic_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==full_cpri_util_vector_logic_0_0 || ORIG_REF_NAME==full_cpri_util_vector_logic_0_0} -quiet] -quiet
+
+# IP: ip/clk_wiz_100mhz/clk_wiz_100mhz.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==clk_wiz_100mhz || ORIG_REF_NAME==clk_wiz_100mhz} -quiet] -quiet
 
 # XDC: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/gt_ultra/synth/gt_ultra_ooc.xdc
 
 # XDC: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/gt_ultra/synth/gt_ultra.xdc
 set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==gt_ultra || ORIG_REF_NAME==gt_ultra} -quiet] {/inst } ]/inst ] -quiet] -quiet
 
-# XDC: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc
-set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==clk_wiz_0 || ORIG_REF_NAME==clk_wiz_0} -quiet] {/inst } ]/inst ] -quiet] -quiet
+# XDC: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/full_cpri_ooc.xdc
 
-# XDC: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc
-#dup# set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==clk_wiz_0 || ORIG_REF_NAME==clk_wiz_0} -quiet] {/inst } ]/inst ] -quiet] -quiet
+# XDC: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz_board.xdc
+set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==clk_wiz_100mhz || ORIG_REF_NAME==clk_wiz_100mhz} -quiet] {/inst } ]/inst ] -quiet] -quiet
 
-# XDC: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_ooc.xdc
+# XDC: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz.xdc
+#dup# set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==clk_wiz_100mhz || ORIG_REF_NAME==clk_wiz_100mhz} -quiet] {/inst } ]/inst ] -quiet] -quiet
+
+# XDC: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz_ooc.xdc

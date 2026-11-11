@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 -----------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
-| Date         : Fri Nov  6 10:03:08 2026
+| Date         : Wed Nov 11 14:02:37 2026
 | Host         : LAPTOP-CHCSI1R5 running 64-bit major release  (build 9200)
 | Command      : report_utilization -file gt_ultra_example_top_utilization_synth.rpt -pb gt_ultra_example_top_utilization_synth.pb
 | Design       : gt_ultra_example_top
@@ -32,13 +32,13 @@ Table of Contents
 +-------------------------+------+-------+------------+-----------+-------+
 |        Site Type        | Used | Fixed | Prohibited | Available | Util% |
 +-------------------------+------+-------+------------+-----------+-------+
-| CLB LUTs*               |  299 |     0 |          0 |    117120 |  0.26 |
-|   LUT as Logic          |  299 |     0 |          0 |    117120 |  0.26 |
+| CLB LUTs*               |  138 |     0 |          0 |    117120 |  0.12 |
+|   LUT as Logic          |  138 |     0 |          0 |    117120 |  0.12 |
 |   LUT as Memory         |    0 |     0 |          0 |     57600 |  0.00 |
-| CLB Registers           |  554 |     0 |          0 |    234240 |  0.24 |
-|   Register as Flip Flop |  554 |     0 |          0 |    234240 |  0.24 |
+| CLB Registers           |  302 |     0 |          0 |    234240 |  0.13 |
+|   Register as Flip Flop |  302 |     0 |          0 |    234240 |  0.13 |
 |   Register as Latch     |    0 |     0 |          0 |    234240 |  0.00 |
-| CARRY8                  |    9 |     0 |          0 |     14640 |  0.06 |
+| CARRY8                  |    8 |     0 |          0 |     14640 |  0.05 |
 | F7 Muxes                |    0 |     0 |          0 |     58560 |  0.00 |
 | F8 Muxes                |    0 |     0 |          0 |     29280 |  0.00 |
 | F9 Muxes                |    0 |     0 |          0 |     14640 |  0.00 |
@@ -59,10 +59,10 @@ Warning! LUT value is adjusted to account for LUT combining.
 | 0     |            _ |         Set |            - |
 | 0     |            _ |       Reset |            - |
 | 0     |          Yes |           - |            - |
-| 60    |          Yes |           - |          Set |
+| 45    |          Yes |           - |          Set |
 | 20    |          Yes |           - |        Reset |
-| 231   |          Yes |         Set |            - |
-| 243   |          Yes |       Reset |            - |
+| 8     |          Yes |         Set |            - |
+| 229   |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
 
 
@@ -96,7 +96,7 @@ Warning! LUT value is adjusted to account for LUT combining.
 +------------+------+-------+------------+-----------+-------+
 |  Site Type | Used | Fixed | Prohibited | Available | Util% |
 +------------+------+-------+------------+-----------+-------+
-| Bonded IOB |    1 |     0 |          0 |       189 |  0.53 |
+| Bonded IOB |    3 |     0 |          0 |       189 |  1.59 |
 +------------+------+-------+------------+-----------+-------+
 
 
@@ -157,18 +157,19 @@ Warning! LUT value is adjusted to account for LUT combining.
 +---------------+------+---------------------+
 |    Ref Name   | Used | Functional Category |
 +---------------+------+---------------------+
-| FDRE          |  243 |            Register |
-| FDSE          |  231 |            Register |
-| LUT3          |  153 |                 CLB |
-| LUT6          |   69 |                 CLB |
-| LUT4          |   66 |                 CLB |
-| FDPE          |   60 |            Register |
-| LUT2          |   49 |                 CLB |
-| LUT1          |   48 |                 CLB |
-| LUT5          |   31 |                 CLB |
+| FDRE          |  229 |            Register |
+| LUT6          |   58 |                 CLB |
+| FDPE          |   45 |            Register |
+| LUT3          |   28 |                 CLB |
+| LUT5          |   27 |                 CLB |
+| LUT2          |   21 |                 CLB |
 | FDCE          |   20 |            Register |
-| CARRY8        |    9 |                 CLB |
+| LUT1          |   17 |                 CLB |
+| LUT4          |   15 |                 CLB |
+| FDSE          |    8 |            Register |
+| CARRY8        |    8 |                 CLB |
 | BUFG_GT       |    4 |               Clock |
+| OBUF          |    2 |                 I/O |
 | BUFG_GT_SYNC  |    2 |               Clock |
 | BUFGCE        |    2 |               Clock |
 | MMCME4_ADV    |    1 |               Clock |
@@ -183,11 +184,23 @@ Warning! LUT value is adjusted to account for LUT combining.
 9. Black Boxes
 --------------
 
-+----------------+------+
-|    Ref Name    | Used |
-+----------------+------+
-| gt_ultra_vio_0 |    1 |
-+----------------+------+
++------------------------------------+------+
+|              Ref Name              | Used |
++------------------------------------+------+
+| gt_ultra_vio_0                     |    1 |
+| full_cpri_util_vector_logic_0_0    |    1 |
+| full_cpri_system_ila_0_0           |    1 |
+| full_cpri_cpri_word_8b10b_enco_0_0 |    1 |
+| full_cpri_cpri_word_8b10b_deco_0_0 |    1 |
+| full_cpri_cpri_tx_160to80_0_0      |    1 |
+| full_cpri_cpri_rx_80to160_0_0      |    1 |
+| full_cpri_cpri_rd_state_1_0        |    1 |
+| full_cpri_cpri_rd_state_0_0        |    1 |
+| full_cpri_cpri_fra_re_0_0          |    1 |
+| full_cpri_cpri_fra_gen_0_0         |    1 |
+| full_cpri_clk_wiz_1_0              |    1 |
+| full_cpri_clk_wiz_0_0              |    1 |
++------------------------------------+------+
 
 
 10. Instantiated Netlists

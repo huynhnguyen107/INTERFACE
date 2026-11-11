@@ -58,7 +58,7 @@
 
 module gt_ultra_example_init # (
 
-  parameter real   P_FREERUN_FREQUENCY    = 122.88,
+  parameter real   P_FREERUN_FREQUENCY    = 100,
   parameter real   P_TX_TIMER_DURATION_US = 30000,
   parameter real   P_RX_TIMER_DURATION_US = 130000
 

@@ -10,21 +10,36 @@
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 
 source gt_ultra_example_top.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/utils_1/imports/synth_1/gt_ultra_example_top.dcp}
+INFO: [Vivado 12-5825] Read reference checkpoint from d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/utils_1/imports/synth_1/gt_ultra_example_top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
 Command: synth_design -top gt_ultra_example_top -part xck26-sfvc784-2LV-c
 Starting synth_design
 Attempting to get a license for feature 'Synthesis' and/or device 'xck26'
 INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xck26'
 INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 23336
+INFO: [Synth 8-7075] Helper process launched with PID 34456
 INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [D:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+INFO: [Synth 8-11241] undeclared symbol 'hb0_gtwiz_userdata_tx_int', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v:125]
+WARNING: [Synth 8-8895] 'hb0_gtwiz_userdata_tx_int' is already implicitly declared on line 125 [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v:257]
+INFO: [Synth 8-11241] undeclared symbol 'link_down_latched_reset_vio_int', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v:597]
+WARNING: [Synth 8-6901] identifier 'hb0_gtwiz_reset_tx_done_int' is used before its declaration [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v:106]
+WARNING: [Synth 8-6901] identifier 'hb0_gtwiz_userclk_tx_usrclk2_int' is used before its declaration [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v:122]
+WARNING: [Synth 8-6901] identifier 'hb0_gtwiz_userclk_rx_usrclk2_int' is used before its declaration [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v:123]
+WARNING: [Synth 8-6901] identifier 'hb0_gtwiz_userdata_rx_int' is used before its declaration [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v:127]
+WARNING: [Synth 8-6901] identifier 'hb0_gtwiz_reset_rx_done_int' is used before its declaration [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v:129]
+WARNING: [Synth 8-6901] identifier 'hb0_gtwiz_userclk_rx_active_int' is used before its declaration [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v:129]
+WARNING: [Synth 8-6901] identifier 'hb0_gtwiz_reset_tx_done_int' is used before its declaration [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v:131]
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1769.941 ; gain = 331.293
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1807.402 ; gain = 333.387
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-6157] synthesizing module 'gt_ultra_example_top' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v:58]
-INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.v:68]
-INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0_clk_wiz' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_clk_wiz.v:68]
+INFO: [Synth 8-6157] synthesizing module 'clk_wiz_100mhz' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz.v:68]
+INFO: [Synth 8-6157] synthesizing module 'clk_wiz_100mhz_clk_wiz' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz_clk_wiz.v:68]
 INFO: [Synth 8-6157] synthesizing module 'IBUF' [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:71326]
 INFO: [Synth 8-6155] done synthesizing module 'IBUF' (0#1) [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:71326]
 INFO: [Synth 8-6157] synthesizing module 'MMCME4_ADV' [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:80245]
@@ -44,41 +59,62 @@ INFO: [Synth 8-6157] synthesizing module 'MMCME4_ADV' [D:/Xilinx/Vivado/2022.2/s
 INFO: [Synth 8-6155] done synthesizing module 'MMCME4_ADV' (0#1) [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:80245]
 INFO: [Synth 8-6157] synthesizing module 'BUFG' [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:1082]
 INFO: [Synth 8-6155] done synthesizing module 'BUFG' (0#1) [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:1082]
-INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0_clk_wiz' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_clk_wiz.v:68]
-INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.v:68]
+INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_100mhz_clk_wiz' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz_clk_wiz.v:68]
+INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_100mhz' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz.v:68]
+INFO: [Synth 8-6157] synthesizing module 'full_cpri' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/synth/full_cpri.v:12]
+INFO: [Synth 8-6157] synthesizing module 'full_cpri_clk_wiz_0_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_clk_wiz_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'full_cpri_clk_wiz_0_0' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_clk_wiz_0_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'full_cpri_clk_wiz_1_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_clk_wiz_1_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'full_cpri_clk_wiz_1_0' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_clk_wiz_1_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'full_cpri_cpri_fra_gen_0_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_cpri_fra_gen_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'full_cpri_cpri_fra_gen_0_0' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_cpri_fra_gen_0_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'w_index' of module 'full_cpri_cpri_fra_gen_0_0' is unconnected for instance 'cpri_fra_gen_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/synth/full_cpri.v:82]
+WARNING: [Synth 8-7071] port 'x_index' of module 'full_cpri_cpri_fra_gen_0_0' is unconnected for instance 'cpri_fra_gen_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/synth/full_cpri.v:82]
+WARNING: [Synth 8-7071] port 'z_index' of module 'full_cpri_cpri_fra_gen_0_0' is unconnected for instance 'cpri_fra_gen_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/synth/full_cpri.v:82]
+WARNING: [Synth 8-7071] port 'control_word' of module 'full_cpri_cpri_fra_gen_0_0' is unconnected for instance 'cpri_fra_gen_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/synth/full_cpri.v:82]
+WARNING: [Synth 8-7023] instance 'cpri_fra_gen_0' of module 'full_cpri_cpri_fra_gen_0_0' has 10 connections declared, but only 6 given [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/synth/full_cpri.v:82]
+INFO: [Synth 8-6157] synthesizing module 'full_cpri_cpri_fra_re_0_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_cpri_fra_re_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'full_cpri_cpri_fra_re_0_0' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_cpri_fra_re_0_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'full_cpri_cpri_rd_state_0_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_cpri_rd_state_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'full_cpri_cpri_rd_state_0_0' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_cpri_rd_state_0_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'full_cpri_cpri_rd_state_1_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_cpri_rd_state_1_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'full_cpri_cpri_rd_state_1_0' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_cpri_rd_state_1_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'full_cpri_cpri_rx_80to160_0_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_cpri_rx_80to160_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'full_cpri_cpri_rx_80to160_0_0' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_cpri_rx_80to160_0_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'full_cpri_cpri_tx_160to80_0_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_cpri_tx_160to80_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'full_cpri_cpri_tx_160to80_0_0' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_cpri_tx_160to80_0_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'full_cpri_cpri_word_8b10b_deco_0_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_cpri_word_8b10b_deco_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'full_cpri_cpri_word_8b10b_deco_0_0' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_cpri_word_8b10b_deco_0_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'k_char' of module 'full_cpri_cpri_word_8b10b_deco_0_0' is unconnected for instance 'cpri_word_8b10b_deco_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/synth/full_cpri.v:136]
+WARNING: [Synth 8-7071] port 'code_error' of module 'full_cpri_cpri_word_8b10b_deco_0_0' is unconnected for instance 'cpri_word_8b10b_deco_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/synth/full_cpri.v:136]
+WARNING: [Synth 8-7071] port 'disparity_error' of module 'full_cpri_cpri_word_8b10b_deco_0_0' is unconnected for instance 'cpri_word_8b10b_deco_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/synth/full_cpri.v:136]
+WARNING: [Synth 8-7071] port 'any_code_error' of module 'full_cpri_cpri_word_8b10b_deco_0_0' is unconnected for instance 'cpri_word_8b10b_deco_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/synth/full_cpri.v:136]
+WARNING: [Synth 8-7071] port 'any_disparity_error' of module 'full_cpri_cpri_word_8b10b_deco_0_0' is unconnected for instance 'cpri_word_8b10b_deco_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/synth/full_cpri.v:136]
+WARNING: [Synth 8-7023] instance 'cpri_word_8b10b_deco_0' of module 'full_cpri_cpri_word_8b10b_deco_0_0' has 9 connections declared, but only 4 given [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/synth/full_cpri.v:136]
+INFO: [Synth 8-6157] synthesizing module 'full_cpri_cpri_word_8b10b_enco_0_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_cpri_word_8b10b_enco_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'full_cpri_cpri_word_8b10b_enco_0_0' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_cpri_word_8b10b_enco_0_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'k_error' of module 'full_cpri_cpri_word_8b10b_enco_0_0' is unconnected for instance 'cpri_word_8b10b_enco_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/synth/full_cpri.v:141]
+WARNING: [Synth 8-7071] port 'any_k_error' of module 'full_cpri_cpri_word_8b10b_enco_0_0' is unconnected for instance 'cpri_word_8b10b_enco_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/synth/full_cpri.v:141]
+WARNING: [Synth 8-7023] instance 'cpri_word_8b10b_enco_0' of module 'full_cpri_cpri_word_8b10b_enco_0_0' has 7 connections declared, but only 5 given [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/synth/full_cpri.v:141]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/synth/full_cpri.v:147]
+INFO: [Synth 8-6157] synthesizing module 'full_cpri_system_ila_0_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_system_ila_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'full_cpri_system_ila_0_0' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_system_ila_0_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'full_cpri_util_vector_logic_0_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_util_vector_logic_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'full_cpri_util_vector_logic_0_0' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/full_cpri_util_vector_logic_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'full_cpri' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/synth/full_cpri.v:12]
 INFO: [Synth 8-6157] synthesizing module 'IBUFDS_GTE4' [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:71527]
 	Parameter REFCLK_EN_TX_PATH bound to: 1'b0 
 	Parameter REFCLK_HROW_CK_SEL bound to: 2'b00 
 	Parameter REFCLK_ICNTL_RX bound to: 2'b00 
 INFO: [Synth 8-6155] done synthesizing module 'IBUFDS_GTE4' (0#1) [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:71527]
-INFO: [Synth 8-6157] synthesizing module 'gt_ultra_example_stimulus_raw' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_stimulus_raw.v:58]
+INFO: [Synth 8-6157] synthesizing module 'gt_ultra_example_init' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_init.v:59]
 INFO: [Synth 8-6157] synthesizing module 'gt_ultra_example_reset_synchronizer' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_reset_sync.v:58]
 INFO: [Synth 8-6155] done synthesizing module 'gt_ultra_example_reset_synchronizer' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_reset_sync.v:58]
-INFO: [Synth 8-6157] synthesizing module 'gt_ultra_prbs_any' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_prbs_any.v:136]
-	Parameter CHK_MODE bound to: 0 - type: integer 
-	Parameter INV_PATTERN bound to: 1 - type: integer 
-	Parameter POLY_LENGHT bound to: 31 - type: integer 
-	Parameter POLY_TAP bound to: 28 - type: integer 
-	Parameter NBITS bound to: 80 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'gt_ultra_prbs_any' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_prbs_any.v:136]
-INFO: [Synth 8-6155] done synthesizing module 'gt_ultra_example_stimulus_raw' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_stimulus_raw.v:58]
-INFO: [Synth 8-6157] synthesizing module 'gt_ultra_example_checking_raw' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_checking_raw.v:58]
-INFO: [Synth 8-6157] synthesizing module 'gt_ultra_prbs_any__parameterized0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_prbs_any.v:136]
-	Parameter CHK_MODE bound to: 1 - type: integer 
-	Parameter INV_PATTERN bound to: 1 - type: integer 
-	Parameter POLY_LENGHT bound to: 31 - type: integer 
-	Parameter POLY_TAP bound to: 28 - type: integer 
-	Parameter NBITS bound to: 80 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'gt_ultra_prbs_any__parameterized0' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_prbs_any.v:136]
-INFO: [Synth 8-6155] done synthesizing module 'gt_ultra_example_checking_raw' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_checking_raw.v:58]
-WARNING: [Synth 8-589] replacing case/wildcard equality operator !== with logical equality operator != [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v:382]
-WARNING: [Synth 8-589] replacing case/wildcard equality operator !== with logical equality operator != [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v:397]
 INFO: [Synth 8-6157] synthesizing module 'gt_ultra_example_bit_synchronizer' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_bit_sync.v:58]
 INFO: [Synth 8-6155] done synthesizing module 'gt_ultra_example_bit_synchronizer' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_bit_sync.v:58]
-INFO: [Synth 8-6157] synthesizing module 'gt_ultra_example_init' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_init.v:59]
 INFO: [Synth 8-6155] done synthesizing module 'gt_ultra_example_init' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_init.v:59]
-INFO: [Synth 8-6157] synthesizing module 'gt_ultra_vio_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-3748-LAPTOP-CHCSI1R5/realtime/gt_ultra_vio_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'gt_ultra_vio_0' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-3748-LAPTOP-CHCSI1R5/realtime/gt_ultra_vio_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'gt_ultra_vio_0' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/gt_ultra_vio_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'gt_ultra_vio_0' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/.Xil/Vivado-36212-LAPTOP-CHCSI1R5/realtime/gt_ultra_vio_0_stub.v:5]
 INFO: [Synth 8-6157] synthesizing module 'gt_ultra_example_wrapper' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_wrapper.v:57]
 INFO: [Synth 8-6157] synthesizing module 'gt_ultra_example_gtwiz_userclk_tx' [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_gtwiz_userclk_tx.v:60]
 INFO: [Synth 8-6157] synthesizing module 'BUFG_GT' [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:1258]
@@ -122,8 +158,9 @@ INFO: [Synth 8-6155] done synthesizing module 'gt_ultra_gtwizard_top' (0#1) [d:/
 INFO: [Synth 8-6155] done synthesizing module 'gt_ultra' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/gt_ultra/synth/gt_ultra.v:53]
 INFO: [Synth 8-6155] done synthesizing module 'gt_ultra_example_wrapper' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_wrapper.v:57]
 INFO: [Synth 8-6155] done synthesizing module 'gt_ultra_example_top' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v:58]
-INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'gt_ultra_vio_0_inst'. This will prevent further optimization [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v:540]
-INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'example_init_inst'. This will prevent further optimization [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v:466]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'gt_ultra_vio_0_inst'. This will prevent further optimization [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v:581]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'example_init_inst'. This will prevent further optimization [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v:507]
+WARNING: [Synth 8-3917] design gt_ultra_example_top has port link_down_latched_out driven by constant 1
 WARNING: [Synth 8-7129] Port rxdata_in[127] in module gtwizard_ultrascale_v1_7_14_gtwiz_userdata_rx is either unconnected or has no load
 WARNING: [Synth 8-7129] Port rxdata_in[126] in module gtwizard_ultrascale_v1_7_14_gtwiz_userdata_rx is either unconnected or has no load
 WARNING: [Synth 8-7129] Port rxdata_in[125] in module gtwizard_ultrascale_v1_7_14_gtwiz_userdata_rx is either unconnected or has no load
@@ -226,42 +263,63 @@ WARNING: [Synth 8-7129] Port gtwiz_gthe4_cpll_cal_txoutclk_period_in[9] in modul
 WARNING: [Synth 8-7129] Port gtwiz_gthe4_cpll_cal_txoutclk_period_in[8] in module gt_ultra_gtwizard_gthe4 is either unconnected or has no load
 INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1893.801 ; gain = 455.152
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1928.227 ; gain = 454.211
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1893.801 ; gain = 455.152
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1928.227 ; gain = 454.211
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1893.801 ; gain = 455.152
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1928.227 ; gain = 454.211
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.058 . Memory (MB): peak = 1893.801 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.045 . Memory (MB): peak = 1928.227 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_clk_wiz_0_0/full_cpri_clk_wiz_0_0/full_cpri_clk_wiz_0_0_in_context.xdc] for cell 'dut_full_cpri/clk_wiz_0'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_clk_wiz_0_0/full_cpri_clk_wiz_0_0/full_cpri_clk_wiz_0_0_in_context.xdc] for cell 'dut_full_cpri/clk_wiz_0'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_clk_wiz_1_0/full_cpri_clk_wiz_1_0/full_cpri_clk_wiz_1_0_in_context.xdc] for cell 'dut_full_cpri/clk_wiz_1'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_clk_wiz_1_0/full_cpri_clk_wiz_1_0/full_cpri_clk_wiz_1_0_in_context.xdc] for cell 'dut_full_cpri/clk_wiz_1'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_cpri_fra_gen_0_0/full_cpri_cpri_fra_gen_0_0/full_cpri_cpri_fra_gen_0_0_in_context.xdc] for cell 'dut_full_cpri/cpri_fra_gen_0'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_cpri_fra_gen_0_0/full_cpri_cpri_fra_gen_0_0/full_cpri_cpri_fra_gen_0_0_in_context.xdc] for cell 'dut_full_cpri/cpri_fra_gen_0'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_cpri_fra_re_0_0/full_cpri_cpri_fra_re_0_0/full_cpri_cpri_fra_re_0_0_in_context.xdc] for cell 'dut_full_cpri/cpri_fra_re_0'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_cpri_fra_re_0_0/full_cpri_cpri_fra_re_0_0/full_cpri_cpri_fra_re_0_0_in_context.xdc] for cell 'dut_full_cpri/cpri_fra_re_0'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_cpri_rd_state_0_0/full_cpri_cpri_rd_state_0_0/full_cpri_cpri_rd_state_0_0_in_context.xdc] for cell 'dut_full_cpri/cpri_rd_state_0'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_cpri_rd_state_0_0/full_cpri_cpri_rd_state_0_0/full_cpri_cpri_rd_state_0_0_in_context.xdc] for cell 'dut_full_cpri/cpri_rd_state_0'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_cpri_rd_state_1_0/full_cpri_cpri_rd_state_1_0/full_cpri_cpri_rd_state_1_0_in_context.xdc] for cell 'dut_full_cpri/cpri_rd_state_1'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_cpri_rd_state_1_0/full_cpri_cpri_rd_state_1_0/full_cpri_cpri_rd_state_1_0_in_context.xdc] for cell 'dut_full_cpri/cpri_rd_state_1'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_cpri_rx_80to160_0_0/full_cpri_cpri_rx_80to160_0_0/full_cpri_cpri_rx_80to160_0_0_in_context.xdc] for cell 'dut_full_cpri/cpri_rx_80to160_0'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_cpri_rx_80to160_0_0/full_cpri_cpri_rx_80to160_0_0/full_cpri_cpri_rx_80to160_0_0_in_context.xdc] for cell 'dut_full_cpri/cpri_rx_80to160_0'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_cpri_tx_160to80_0_0/full_cpri_cpri_tx_160to80_0_0/full_cpri_cpri_tx_160to80_0_0_in_context.xdc] for cell 'dut_full_cpri/cpri_tx_160to80_0'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_cpri_tx_160to80_0_0/full_cpri_cpri_tx_160to80_0_0/full_cpri_cpri_tx_160to80_0_0_in_context.xdc] for cell 'dut_full_cpri/cpri_tx_160to80_0'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_cpri_word_8b10b_deco_0_0/full_cpri_cpri_word_8b10b_deco_0_0/full_cpri_cpri_word_8b10b_deco_0_0_in_context.xdc] for cell 'dut_full_cpri/cpri_word_8b10b_deco_0'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_cpri_word_8b10b_deco_0_0/full_cpri_cpri_word_8b10b_deco_0_0/full_cpri_cpri_word_8b10b_deco_0_0_in_context.xdc] for cell 'dut_full_cpri/cpri_word_8b10b_deco_0'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_cpri_word_8b10b_enco_0_0/full_cpri_cpri_word_8b10b_enco_0_0/full_cpri_cpri_word_8b10b_enco_0_0_in_context.xdc] for cell 'dut_full_cpri/cpri_word_8b10b_enco_0'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_cpri_word_8b10b_enco_0_0/full_cpri_cpri_word_8b10b_enco_0_0/full_cpri_cpri_word_8b10b_enco_0_0_in_context.xdc] for cell 'dut_full_cpri/cpri_word_8b10b_enco_0'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_0/full_cpri_system_ila_0_0/full_cpri_system_ila_0_0_in_context.xdc] for cell 'dut_full_cpri/system_ila_0'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_0/full_cpri_system_ila_0_0/full_cpri_system_ila_0_0_in_context.xdc] for cell 'dut_full_cpri/system_ila_0'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_util_vector_logic_0_0/full_cpri_util_vector_logic_0_0/full_cpri_util_vector_logic_0_0_in_context.xdc] for cell 'dut_full_cpri/util_vector_logic_0'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_util_vector_logic_0_0/full_cpri_util_vector_logic_0_0/full_cpri_util_vector_logic_0_0_in_context.xdc] for cell 'dut_full_cpri/util_vector_logic_0'
 Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/gt_ultra_vio_0/gt_ultra_vio_0/gt_ultra_vio_0_in_context.xdc] for cell 'gt_ultra_vio_0_inst'
 Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/gt_ultra_vio_0/gt_ultra_vio_0/gt_ultra_vio_0_in_context.xdc] for cell 'gt_ultra_vio_0_inst'
 Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/gt_ultra/synth/gt_ultra.xdc] for cell 'example_wrapper_inst/gt_ultra_inst/inst'
 Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/gt_ultra/synth/gt_ultra.xdc] for cell 'example_wrapper_inst/gt_ultra_inst/inst'
 INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/gt_ultra/synth/gt_ultra.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/gt_ultra_example_top_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/gt_ultra_example_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
-Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc] for cell 'instance_name/inst'
-Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc] for cell 'instance_name/inst'
-Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc] for cell 'instance_name/inst'
-Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc] for cell 'instance_name/inst'
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/gt_ultra_example_top_propImpl.xdc].
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz_board.xdc] for cell 'clk_wiz_100mhz/inst'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz_board.xdc] for cell 'clk_wiz_100mhz/inst'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz.xdc] for cell 'clk_wiz_100mhz/inst'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz.xdc] for cell 'clk_wiz_100mhz/inst'
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/gt_ultra_example_top_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/gt_ultra_example_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
 INFO: [Timing 38-2] Deriving generated clocks
 Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.xdc]
-CRITICAL WARNING: [Constraints 18-1056] Clock 'clk_freerun' completely overrides clock 'clk_25mhz'.
-New: create_clock -period 40.000 -name clk_freerun [get_ports clk_25mhz], [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.xdc:81]
-Previous: create_clock -period 40.000 [get_ports clk_25mhz], [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc:56]
-Resolution: Review the constraint files and remove the redundant clock definition(s). If the clock constraints are not saved in a file, you can first save the constraints to an XDC file and reload the design once the constraints have been corrected.
+WARNING: [Constraints 18-619] A clock with name 'clock_25mhz' already exists, overwriting the previous clock with the same name. [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.xdc:84]
 Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.xdc]
 INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/gt_ultra_example_top_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/gt_ultra_example_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
@@ -272,16 +330,18 @@ Resolution: To avoid this warning, move constraints listed in [.Xil/gt_ultra_exa
 INFO: [Timing 38-2] Deriving generated clocks
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1993.801 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2022.855 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 4 instances were transformed.
   BUFG => BUFGCE: 2 instances
   IBUF => IBUF (IBUFCTRL, INBUF): 2 instances
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.024 . Memory (MB): peak = 1993.801 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.020 . Memory (MB): peak = 2022.855 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [D:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1993.801 ; gain = 555.152
+Finished Constraint Validation : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2022.855 ; gain = 548.840
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
@@ -289,18 +349,31 @@ Start Loading Part and Timing Information
 Loading part: xck26-sfvc784-2LV-c
 INFO: [Synth 8-6742] Reading net delay rules and data
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1993.801 ; gain = 555.152
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2022.855 ; gain = 548.840
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
-Applied set_property KEEP_HIERARCHY = SOFT for example_wrapper_inst/gt_ultra_inst/inst. (constraint file  {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/dont_touch.xdc}, line 15).
-Applied set_property KEEP_HIERARCHY = SOFT for instance_name/inst. (constraint file  {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/dont_touch.xdc}, line 18).
+Applied set_property KEEP_HIERARCHY = SOFT for example_wrapper_inst/gt_ultra_inst/inst. (constraint file  {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/dont_touch.xdc}, line 54).
+Applied set_property KEEP_HIERARCHY = SOFT for clk_wiz_100mhz/inst. (constraint file  {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/dont_touch.xdc}, line 59).
 Applied set_property KEEP_HIERARCHY = SOFT for example_wrapper_inst/gt_ultra_inst. (constraint file  auto generated constraint).
-Applied set_property KEEP_HIERARCHY = SOFT for instance_name. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for dut_full_cpri. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for dut_full_cpri/clk_wiz_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for dut_full_cpri/clk_wiz_1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for dut_full_cpri/cpri_fra_gen_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for dut_full_cpri/cpri_fra_re_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for dut_full_cpri/cpri_rd_state_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for dut_full_cpri/cpri_rd_state_1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for dut_full_cpri/cpri_rx_80to160_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for dut_full_cpri/cpri_tx_160to80_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for dut_full_cpri/cpri_word_8b10b_deco_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for dut_full_cpri/cpri_word_8b10b_enco_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for dut_full_cpri/system_ila_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for dut_full_cpri/util_vector_logic_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for clk_wiz_100mhz. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for gt_ultra_vio_0_inst. (constraint file  auto generated constraint).
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 1993.801 ; gain = 555.152
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2022.855 ; gain = 548.840
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-802] inferred FSM for state register 'sm_init_reg' in module 'gt_ultra_example_init'
 INFO: [Synth 8-802] inferred FSM for state register 'sm_reset_all_reg' in module 'gtwizard_ultrascale_v1_7_14_gtwiz_reset'
@@ -354,7 +427,7 @@ ST_RESET_ALL_TX_PLL_WAIT |                              010 |                   
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'sm_reset_all_reg' using encoding 'sequential' in module 'gtwizard_ultrascale_v1_7_14_gtwiz_reset'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 1993.801 ; gain = 555.152
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 2022.855 ; gain = 548.840
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -362,35 +435,26 @@ Start RTL Component Statistics
 Detailed RTL Component Info : 
 +---Adders : 
 	   2 Input   10 Bit       Adders := 2     
-	   2 Input    7 Bit       Adders := 1     
 	   2 Input    4 Bit       Adders := 1     
 	   2 Input    3 Bit       Adders := 3     
-+---XORs : 
-	   2 Input      1 Bit         XORs := 160   
-	   3 Input      1 Bit         XORs := 80    
 +---Registers : 
-	               80 Bit    Registers := 2     
-	               31 Bit    Registers := 2     
 	               10 Bit    Registers := 2     
 	                9 Bit    Registers := 1     
-	                7 Bit    Registers := 1     
 	                5 Bit    Registers := 1     
 	                4 Bit    Registers := 1     
 	                3 Bit    Registers := 3     
-	                1 Bit    Registers := 216   
+	                1 Bit    Registers := 193   
 +---Muxes : 
 	   2 Input    9 Bit        Muxes := 1     
-	   3 Input    7 Bit        Muxes := 1     
 	   2 Input    3 Bit        Muxes := 8     
 	   7 Input    3 Bit        Muxes := 2     
 	   8 Input    3 Bit        Muxes := 1     
 	   4 Input    2 Bit        Muxes := 1     
 	   2 Input    2 Bit        Muxes := 3     
-	   2 Input    1 Bit        Muxes := 14    
+	   2 Input    1 Bit        Muxes := 9     
 	   4 Input    1 Bit        Muxes := 11    
 	   7 Input    1 Bit        Muxes := 13    
 	   8 Input    1 Bit        Muxes := 26    
-	   3 Input    1 Bit        Muxes := 1     
 ---------------------------------------------------------------------------------
 Finished RTL Component Statistics 
 ---------------------------------------------------------------------------------
@@ -407,26 +471,28 @@ Finished Part Resource Summary
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-3917] design gt_ultra_example_top has port link_down_latched_out driven by constant 1
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:30 ; elapsed = 00:00:31 . Memory (MB): peak = 1993.801 ; gain = 555.152
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 2022.855 ; gain = 548.840
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
+WARNING: [Synth 8-565] redefining clock 'clock_25mhz'
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:43 ; elapsed = 00:00:46 . Memory (MB): peak = 2450.125 ; gain = 1011.477
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:32 ; elapsed = 00:00:34 . Memory (MB): peak = 2481.934 ; gain = 1007.918
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:44 ; elapsed = 00:00:46 . Memory (MB): peak = 2469.969 ; gain = 1031.320
+Finished Timing Optimization : Time (s): cpu = 00:00:32 ; elapsed = 00:00:34 . Memory (MB): peak = 2501.406 ; gain = 1027.391
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:44 ; elapsed = 00:00:47 . Memory (MB): peak = 2480.469 ; gain = 1041.820
+Finished Technology Mapping : Time (s): cpu = 00:00:33 ; elapsed = 00:00:35 . Memory (MB): peak = 2512.023 ; gain = 1038.008
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -444,82 +510,107 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:50 ; elapsed = 00:00:52 . Memory (MB): peak = 2487.219 ; gain = 1048.570
+Finished IO Insertion : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 2519.270 ; gain = 1045.254
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:50 ; elapsed = 00:00:52 . Memory (MB): peak = 2487.219 ; gain = 1048.570
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 2519.270 ; gain = 1045.254
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:50 ; elapsed = 00:00:52 . Memory (MB): peak = 2487.219 ; gain = 1048.570
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 2519.270 ; gain = 1045.254
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:50 ; elapsed = 00:00:52 . Memory (MB): peak = 2487.219 ; gain = 1048.570
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 2519.270 ; gain = 1045.254
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:50 ; elapsed = 00:00:52 . Memory (MB): peak = 2487.219 ; gain = 1048.570
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 2519.270 ; gain = 1045.254
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:50 ; elapsed = 00:00:52 . Memory (MB): peak = 2487.219 ; gain = 1048.570
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 2519.270 ; gain = 1045.254
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
 ---------------------------------------------------------------------------------
 
 Report BlackBoxes: 
-+------+---------------+----------+
-|      |BlackBox name  |Instances |
-+------+---------------+----------+
-|1     |gt_ultra_vio_0 |         1|
-+------+---------------+----------+
++------+-----------------------------------+----------+
+|      |BlackBox name                      |Instances |
++------+-----------------------------------+----------+
+|1     |full_cpri_clk_wiz_0_0              |         1|
+|2     |full_cpri_clk_wiz_1_0              |         1|
+|3     |full_cpri_cpri_fra_gen_0_0         |         1|
+|4     |full_cpri_cpri_fra_re_0_0          |         1|
+|5     |full_cpri_cpri_rd_state_0_0        |         1|
+|6     |full_cpri_cpri_rd_state_1_0        |         1|
+|7     |full_cpri_cpri_rx_80to160_0_0      |         1|
+|8     |full_cpri_cpri_tx_160to80_0_0      |         1|
+|9     |full_cpri_cpri_word_8b10b_deco_0_0 |         1|
+|10    |full_cpri_cpri_word_8b10b_enco_0_0 |         1|
+|11    |full_cpri_system_ila_0_0           |         1|
+|12    |full_cpri_util_vector_logic_0_0    |         1|
+|13    |gt_ultra_vio_0                     |         1|
++------+-----------------------------------+----------+
 
 Report Cell Usage: 
-+------+--------------+------+
-|      |Cell          |Count |
-+------+--------------+------+
-|1     |gt_ultra_vio  |     1|
-|2     |BUFG          |     2|
-|3     |BUFG_GT       |     4|
-|4     |CARRY8        |     9|
-|5     |GTHE4_CHANNEL |     1|
-|6     |GTHE4_COMMON  |     1|
-|7     |IBUFDS_GTE4   |     1|
-|8     |LUT1          |    48|
-|9     |LUT2          |    49|
-|10    |LUT3          |   153|
-|11    |LUT4          |    66|
-|12    |LUT5          |    31|
-|13    |LUT6          |    69|
-|14    |MMCME4_ADV    |     1|
-|15    |FDCE          |    20|
-|16    |FDPE          |    60|
-|17    |FDRE          |   243|
-|18    |FDSE          |   231|
-|19    |IBUF          |     2|
-+------+--------------+------+
++------+---------------------------------+------+
+|      |Cell                             |Count |
++------+---------------------------------+------+
+|1     |full_cpri_clk_wiz_0              |     1|
+|2     |full_cpri_clk_wiz_1              |     1|
+|3     |full_cpri_cpri_fra_gen_0         |     1|
+|4     |full_cpri_cpri_fra_re_0          |     1|
+|5     |full_cpri_cpri_rd_state_0        |     1|
+|6     |full_cpri_cpri_rd_state_1        |     1|
+|7     |full_cpri_cpri_rx_80to160_0      |     1|
+|8     |full_cpri_cpri_tx_160to80_0      |     1|
+|9     |full_cpri_cpri_word_8b10b_deco_0 |     1|
+|10    |full_cpri_cpri_word_8b10b_enco_0 |     1|
+|11    |full_cpri_system_ila_0           |     1|
+|12    |full_cpri_util_vector_logic_0    |     1|
+|13    |gt_ultra_vio                     |     1|
+|14    |BUFG                             |     2|
+|15    |BUFG_GT                          |     4|
+|16    |CARRY8                           |     8|
+|17    |GTHE4_CHANNEL                    |     1|
+|18    |GTHE4_COMMON                     |     1|
+|19    |IBUFDS_GTE4                      |     1|
+|20    |LUT1                             |    17|
+|21    |LUT2                             |    21|
+|22    |LUT3                             |    28|
+|23    |LUT4                             |    15|
+|24    |LUT5                             |    27|
+|25    |LUT6                             |    58|
+|26    |MMCME4_ADV                       |     1|
+|27    |FDCE                             |    20|
+|28    |FDPE                             |    45|
+|29    |FDRE                             |   229|
+|30    |FDSE                             |     8|
+|31    |IBUF                             |     2|
+|32    |OBUF                             |     2|
++------+---------------------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:50 ; elapsed = 00:00:52 . Memory (MB): peak = 2487.219 ; gain = 1048.570
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:36 ; elapsed = 00:00:39 . Memory (MB): peak = 2519.270 ; gain = 1045.254
 ---------------------------------------------------------------------------------
-Synthesis finished with 0 errors, 0 critical warnings and 342 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:31 ; elapsed = 00:00:45 . Memory (MB): peak = 2487.219 ; gain = 948.570
-Synthesis Optimization Complete : Time (s): cpu = 00:00:50 ; elapsed = 00:00:52 . Memory (MB): peak = 2487.219 ; gain = 1048.570
+Synthesis finished with 0 errors, 0 critical warnings and 344 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:23 ; elapsed = 00:00:33 . Memory (MB): peak = 2519.270 ; gain = 950.625
+Synthesis Optimization Complete : Time (s): cpu = 00:00:37 ; elapsed = 00:00:39 . Memory (MB): peak = 2519.270 ; gain = 1045.254
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.028 . Memory (MB): peak = 2487.219 ; gain = 0.000
-INFO: [Netlist 29-17] Analyzing 14 Unisim elements for replacement
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.024 . Memory (MB): peak = 2519.270 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 13 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 WARNING: [Opt 31-32] Removing redundant IBUF since it is not being driven by a top-level port. ibuf_hb_gtwiz_reset_all_inst 
@@ -527,20 +618,19 @@ Resolution: The tool has removed redundant IBUF. To resolve this warning, check 
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
 INFO: [Opt 31-441] Inserted BUFG_GT_SYNC example_wrapper_inst/gt_ultra_inst/inst/gen_gtwizard_gthe4_top.gt_ultra_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[1].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/BUFG_GT_SYNC for BUFG_GT example_wrapper_inst/gtwiz_userclk_rx_inst/gen_gtwiz_userclk_rx_main.bufg_gt_usrclk2_inst
 INFO: [Opt 31-441] Inserted BUFG_GT_SYNC example_wrapper_inst/gt_ultra_inst/inst/gen_gtwizard_gthe4_top.gt_ultra_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[1].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/BUFG_GT_SYNC_1 for BUFG_GT example_wrapper_inst/gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk2_inst
-INFO: [Opt 31-326] The CLKFBOUT to CLKFBIN net for instance instance_name/inst/mmcme4_adv_inst with COMPENSATION=INTERNAL is optimized away to aid design routability
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2528.566 ; gain = 0.000
+INFO: [Opt 31-326] The CLKFBOUT to CLKFBIN net for instance clk_wiz_100mhz/inst/mmcme4_adv_inst with COMPENSATION=INTERNAL is optimized away to aid design routability
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2561.535 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 3 instances were transformed.
   BUFG => BUFGCE: 2 instances
   IBUF => IBUF (IBUFCTRL, INBUF): 1 instance 
 
-Synth Design complete, checksum: 517d065a
+Synth Design complete, checksum: 5285ae19
 INFO: [Common 17-83] Releasing license: Synthesis
-111 Infos, 104 Warnings, 1 Critical Warnings and 0 Errors encountered.
+137 Infos, 129 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
 INFO: [Common 17-600] The following parameters have non-default value.
 tcl.statsThreshold
-INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
 INFO: [Common 17-1381] The checkpoint 'd:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/gt_ultra_example_top.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file gt_ultra_example_top_utilization_synth.rpt -pb gt_ultra_example_top_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Fri Nov  6 10:03:08 2026...
+INFO: [Common 17-206] Exiting Vivado at Wed Nov 11 14:02:37 2026...

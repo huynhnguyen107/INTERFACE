@@ -59,10 +59,13 @@ set_property package_pin Y6 [get_ports mgtrefclk0_x0y1_p]
 # Location constraints for other example design top-level ports
 # Note: uncomment the following set_property constraints and replace "<>" with appropriate pin locations for your board
 # ----------------------------------------------------------------------------------------------------------------------
-#set_property package_pin <> [get_ports clk_25mhz]
-#set_property iostandard  <> [get_ports clk_25mhz]
-set_property PACKAGE_PIN C3 [get_ports clk_25mhz]
-set_property IOSTANDARD LVCMOS18 [get_ports clk_25mhz]
+#set_property package_pin <> [get_ports hb_gtwiz_reset_clk_freerun_in]
+#set_property iostandard  <> [get_ports hb_gtwiz_reset_clk_freerun_in]
+#clock 25mhz
+set_property PACKAGE_PIN C3 [get_ports clock_25mhz]
+set_property IOSTANDARD LVCMOS18 [get_ports clock_25mhz]
+
+
 #set_property package_pin <> [get_ports hb_gtwiz_reset_all_in]
 #set_property iostandard  <> [get_ports hb_gtwiz_reset_all_in]
 
@@ -78,7 +81,7 @@ set_property IOSTANDARD LVCMOS18 [get_ports clk_25mhz]
 # Clock constraints for clocks provided as inputs to the core
 # Note: the IP core-level XDC constrains clocks produced by the core, which drive user clocks via helper blocks
 # ----------------------------------------------------------------------------------------------------------------------
-create_clock -name clk_freerun -period 40.000 [get_ports clk_25mhz]
+create_clock -period 40.000 [get_ports clock_25mhz]
 create_clock -name clk_mgtrefclk0_x0y1_p -period 6.399 [get_ports mgtrefclk0_x0y1_p]
 
 # False path constraints

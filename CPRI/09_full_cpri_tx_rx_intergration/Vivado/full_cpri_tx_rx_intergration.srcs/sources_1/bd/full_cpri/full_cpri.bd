@@ -1,13 +1,14 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0x0",
+      "boundary_crc": "0x6C8B529973F5CB9A",
       "device": "xck26-sfvc784-2LV-c",
       "gen_directory": "../../../../full_cpri_tx_rx_intergration.gen/sources_1/bd/full_cpri",
       "name": "full_cpri",
       "rev_ctrl_bd_flag": "RevCtrlBdOff",
-      "synth_flow_mode": "Hierarchical",
-      "tool_version": "2022.2"
+      "synth_flow_mode": "None",
+      "tool_version": "2022.2",
+      "validated": "true"
     },
     "design_tree": {
       "cpri_word_8b10b_deco_0": "",
@@ -20,30 +21,109 @@
       "clk_wiz_1": "",
       "cpri_fra_re_0": "",
       "cpri_rx_80to160_0": "",
-      "cpri_tx_160to80_0": ""
+      "cpri_tx_160to80_0": "",
+      "system_ila_0": ""
     },
     "ports": {
       "clk_12288_rx": {
         "type": "clk",
         "direction": "I",
         "parameters": {
+          "CLK_DOMAIN": {
+            "value": "full_cpri_clk_12288",
+            "value_src": "default"
+          },
           "FREQ_HZ": {
             "value": "122880000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
           }
         }
       },
       "rst_n": {
         "type": "rst",
-        "direction": "I"
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
       },
       "clk_12288_tx": {
         "type": "clk",
         "direction": "I",
         "parameters": {
+          "CLK_DOMAIN": {
+            "value": "full_cpri_clk_12288_rx",
+            "value_src": "default"
+          },
           "FREQ_HZ": {
             "value": "122880000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
           }
         }
+      },
+      "data_out": {
+        "type": "data",
+        "direction": "O",
+        "left": "79",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "data_valid_out": {
+        "direction": "O"
+      },
+      "data_in": {
+        "direction": "I",
+        "left": "79",
+        "right": "0"
+      },
+      "gtx_rx_ready": {
+        "direction": "I",
+        "parameters": {
+          "PortType": {
+            "value": "undef",
+            "value_src": "ip_prop"
+          },
+          "PortType.PROP_SRC": {
+            "value": "false",
+            "value_src": "ip_prop"
+          }
+        }
+      },
+      "data_valid_in": {
+        "direction": "I"
       }
     },
     "components": {
@@ -193,7 +273,21 @@
         "ports": {
           "clk": {
             "type": "clk",
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "61440000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_cpri_clk_wiz_0_2_clk_out1",
+                "value_src": "default_prop"
+              }
+            }
           },
           "rst_n": {
             "type": "rst",
@@ -206,10 +300,30 @@
             }
           },
           "tx_ready": {
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "PortType": {
+                "value": "undef",
+                "value_src": "ip_prop"
+              },
+              "PortType.PROP_SRC": {
+                "value": "false",
+                "value_src": "ip_prop"
+              }
+            }
           },
           "tx_valid": {
-            "direction": "O"
+            "direction": "O",
+            "parameters": {
+              "PortType": {
+                "value": "undef",
+                "value_src": "ip_prop"
+              },
+              "PortType.PROP_SRC": {
+                "value": "false",
+                "value_src": "ip_prop"
+              }
+            }
           },
           "tx_word": {
             "direction": "O",
@@ -254,7 +368,21 @@
         "ports": {
           "clk": {
             "type": "clk",
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "61440000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_cpri_clk_wiz_0_1_clk_out1",
+                "value_src": "default_prop"
+              }
+            }
           },
           "rst_n": {
             "type": "rst",
@@ -267,7 +395,17 @@
             }
           },
           "advance": {
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "PortType": {
+                "value": "undef",
+                "value_src": "ip_prop"
+              },
+              "PortType.PROP_SRC": {
+                "value": "false",
+                "value_src": "ip_prop"
+              }
+            }
           },
           "rd_next": {
             "direction": "I"
@@ -301,7 +439,21 @@
         "ports": {
           "clk": {
             "type": "clk",
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "61440000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_cpri_clk_wiz_0_1_clk_out1",
+                "value_src": "default_prop"
+              }
+            }
           },
           "rst_n": {
             "type": "rst",
@@ -378,7 +530,21 @@
         "ports": {
           "clk": {
             "type": "clk",
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "61440000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_cpri_clk_wiz_0_1_clk_out1",
+                "value_src": "default_prop"
+              }
+            }
           },
           "rst_n": {
             "type": "rst",
@@ -478,10 +644,38 @@
         },
         "ports": {
           "clk_80": {
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "122880000",
+                "value_src": "user_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "default_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_cpri_clk_12288",
+                "value_src": "default_prop"
+              }
+            }
           },
           "clk_160": {
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "61440000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_cpri_clk_wiz_0_1_clk_out1",
+                "value_src": "default_prop"
+              }
+            }
           },
           "rst_n": {
             "type": "rst",
@@ -523,10 +717,38 @@
         },
         "ports": {
           "clk_160": {
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "61440000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_cpri_clk_wiz_0_2_clk_out1",
+                "value_src": "default_prop"
+              }
+            }
           },
           "clk_80": {
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "122880000",
+                "value_src": "user_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "default_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_cpri_clk_12288_rx",
+                "value_src": "default_prop"
+              }
+            }
           },
           "rst_n": {
             "type": "rst",
@@ -544,7 +766,17 @@
             "right": "0"
           },
           "data_valid": {
-            "direction": "I"
+            "direction": "I",
+            "parameters": {
+              "PortType": {
+                "value": "undef",
+                "value_src": "ip_prop"
+              },
+              "PortType.PROP_SRC": {
+                "value": "false",
+                "value_src": "ip_prop"
+              }
+            }
           },
           "data_out": {
             "direction": "O",
@@ -555,11 +787,26 @@
             "direction": "O"
           }
         }
+      },
+      "system_ila_0": {
+        "vlnv": "xilinx.com:ip:system_ila:1.1",
+        "xci_name": "full_cpri_system_ila_0_0",
+        "xci_path": "ip\\full_cpri_system_ila_0_0\\full_cpri_system_ila_0_0.xci",
+        "inst_hier_path": "system_ila_0",
+        "parameters": {
+          "C_MON_TYPE": {
+            "value": "NATIVE"
+          },
+          "C_NUM_OF_PROBES": {
+            "value": "14"
+          }
+        }
       }
     },
     "nets": {
       "Net": {
         "ports": [
+          "gtx_rx_ready",
           "cpri_fra_gen_0/tx_ready",
           "util_vector_logic_0/Op2"
         ]
@@ -584,7 +831,8 @@
           "cpri_rd_state_0/clk",
           "cpri_rd_state_1/clk",
           "cpri_fra_re_0/clk",
-          "cpri_rx_80to160_0/clk_160"
+          "cpri_rx_80to160_0/clk_160",
+          "system_ila_0/clk"
         ]
       },
       "clk_wiz_1_clk_out1": {
@@ -613,6 +861,90 @@
           "cpri_word_8b10b_enco_0/data_in"
         ]
       },
+      "cpri_fra_re_0_frame_error_count": {
+        "ports": [
+          "cpri_fra_re_0/frame_error_count",
+          "system_ila_0/probe13"
+        ]
+      },
+      "cpri_fra_re_0_i0": {
+        "ports": [
+          "cpri_fra_re_0/i0",
+          "system_ila_0/probe5"
+        ]
+      },
+      "cpri_fra_re_0_i1": {
+        "ports": [
+          "cpri_fra_re_0/i1",
+          "system_ila_0/probe7"
+        ]
+      },
+      "cpri_fra_re_0_i2": {
+        "ports": [
+          "cpri_fra_re_0/i2",
+          "system_ila_0/probe9"
+        ]
+      },
+      "cpri_fra_re_0_i3": {
+        "ports": [
+          "cpri_fra_re_0/i3",
+          "system_ila_0/probe11"
+        ]
+      },
+      "cpri_fra_re_0_iq_valid": {
+        "ports": [
+          "cpri_fra_re_0/iq_valid",
+          "system_ila_0/probe4"
+        ]
+      },
+      "cpri_fra_re_0_q0": {
+        "ports": [
+          "cpri_fra_re_0/q0",
+          "system_ila_0/probe6"
+        ]
+      },
+      "cpri_fra_re_0_q1": {
+        "ports": [
+          "cpri_fra_re_0/q1",
+          "system_ila_0/probe8"
+        ]
+      },
+      "cpri_fra_re_0_q2": {
+        "ports": [
+          "cpri_fra_re_0/q2",
+          "system_ila_0/probe10"
+        ]
+      },
+      "cpri_fra_re_0_q3": {
+        "ports": [
+          "cpri_fra_re_0/q3",
+          "system_ila_0/probe12"
+        ]
+      },
+      "cpri_fra_re_0_rx_w_index": {
+        "ports": [
+          "cpri_fra_re_0/rx_w_index",
+          "system_ila_0/probe1"
+        ]
+      },
+      "cpri_fra_re_0_rx_x_index": {
+        "ports": [
+          "cpri_fra_re_0/rx_x_index",
+          "system_ila_0/probe2"
+        ]
+      },
+      "cpri_fra_re_0_rx_z_index": {
+        "ports": [
+          "cpri_fra_re_0/rx_z_index",
+          "system_ila_0/probe3"
+        ]
+      },
+      "cpri_fra_re_0_sync_locked": {
+        "ports": [
+          "cpri_fra_re_0/sync_locked",
+          "system_ila_0/probe0"
+        ]
+      },
       "cpri_rd_state_0_rd_state": {
         "ports": [
           "cpri_rd_state_0/rd_state",
@@ -638,6 +970,18 @@
           "cpri_fra_re_0/rx_valid"
         ]
       },
+      "cpri_tx_160to80_0_data_out": {
+        "ports": [
+          "cpri_tx_160to80_0/data_out",
+          "data_out"
+        ]
+      },
+      "cpri_tx_160to80_0_data_valid_out": {
+        "ports": [
+          "cpri_tx_160to80_0/data_valid_out",
+          "data_valid_out"
+        ]
+      },
       "cpri_word_8b10b_deco_0_data_out": {
         "ports": [
           "cpri_word_8b10b_deco_0/data_out",
@@ -660,6 +1004,18 @@
         "ports": [
           "cpri_word_8b10b_enco_0/rd_out",
           "cpri_rd_state_0/rd_next"
+        ]
+      },
+      "data_in_1": {
+        "ports": [
+          "data_in",
+          "cpri_rx_80to160_0/data_in"
+        ]
+      },
+      "data_valid_in_1": {
+        "ports": [
+          "data_valid_in",
+          "cpri_rx_80to160_0/data_valid_in"
         ]
       },
       "rst_n_1": {

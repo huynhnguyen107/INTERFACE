@@ -1,0 +1,9 @@
+{
+	"version": "1.0",
+	"modules": {
+		"full_cpri": {
+			"proto_instances": {
+			}
+		}
+	}
+}

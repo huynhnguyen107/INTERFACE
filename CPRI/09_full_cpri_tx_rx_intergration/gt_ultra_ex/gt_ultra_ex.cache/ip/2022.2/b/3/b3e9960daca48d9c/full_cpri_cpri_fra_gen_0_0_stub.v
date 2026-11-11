@@ -1,0 +1,30 @@
+// Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+// --------------------------------------------------------------------------------
+// Tool Version: Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+// Date        : Wed Nov 11 11:05:40 2026
+// Host        : LAPTOP-CHCSI1R5 running 64-bit major release  (build 9200)
+// Command     : write_verilog -force -mode synth_stub -rename_top decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix -prefix
+//               decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_ full_cpri_cpri_fra_gen_0_0_stub.v
+// Design      : full_cpri_cpri_fra_gen_0_0
+// Purpose     : Stub declaration of top-level module interface
+// Device      : xck26-sfvc784-2LV-c
+// --------------------------------------------------------------------------------
+
+// This empty module with port declaration file causes synthesis tools to infer a black box for IP.
+// The synthesis directives are for Synopsys Synplify support to prevent IO buffer insertion.
+// Please paste the declaration into a Verilog source file or add the file as an additional source.
+(* X_CORE_INFO = "cpri_fra_gen,Vivado 2022.2" *)
+module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix(clk, rst_n, tx_ready, tx_valid, tx_word, tx_k_char, 
+  w_index, x_index, z_index, control_word)
+/* synthesis syn_black_box black_box_pad_pin="clk,rst_n,tx_ready,tx_valid,tx_word[127:0],tx_k_char[15:0],w_index[3:0],x_index[7:0],z_index[7:0],control_word" */;
+  input clk;
+  input rst_n;
+  input tx_ready;
+  output tx_valid;
+  output [127:0]tx_word;
+  output [15:0]tx_k_char;
+  output [3:0]w_index;
+  output [7:0]x_index;
+  output [7:0]z_index;
+  output control_word;
+endmodule

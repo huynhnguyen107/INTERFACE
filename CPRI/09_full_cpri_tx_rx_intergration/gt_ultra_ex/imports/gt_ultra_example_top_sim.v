@@ -86,7 +86,7 @@ module gt_ultra_example_top_sim ();
   initial begin
     hb_gtwiz_reset_clk_freerun = 1'b0;
     forever
-      hb_gtwiz_reset_clk_freerun = #4069 ~hb_gtwiz_reset_clk_freerun;
+      hb_gtwiz_reset_clk_freerun = #5000 ~hb_gtwiz_reset_clk_freerun;
   end
 
   // Drive the helper block "reset all" input high, then low after some time

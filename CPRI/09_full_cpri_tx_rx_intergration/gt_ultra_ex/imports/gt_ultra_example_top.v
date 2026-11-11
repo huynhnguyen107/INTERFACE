@@ -68,31 +68,69 @@ module gt_ultra_example_top (
   output wire ch0_gthtxp_out,
 
   // User-provided ports for reset helper block(s)
-  input  wire clk_25mhz
-//  input  wire hb_gtwiz_reset_all_in,
+  // input  wire hb_gtwiz_reset_clk_freerun_in,
+  // input  wire hb_gtwiz_reset_all_in,
 
   // PRBS-based link status ports
-//  input  wire link_down_latched_reset_in,
-//  output wire link_status_out,
-//  output reg  link_down_latched_out = 1'b1
+  // input  wire link_down_latched_reset_in,
+  output wire link_status_out,
+  output reg  link_down_latched_out = 1'b1,
+  //clock 25mhz
+  input clock_25mhz
 
 );
-   //in
-    wire hb_gtwiz_reset_all_in = 1'b0;
-    wire link_down_latched_reset_in = 1'b0;
-    //out
-    reg  link_down_latched_out = 1'b1;
-    wire link_status_out;
-    //clock 100Mhz
-    wire hb_gtwiz_reset_clk_freerun_in;
-    //clock 100mhz
-    clk_wiz_0 instance_name
-    (
-    // Clock out ports
-    .clk_out1(hb_gtwiz_reset_clk_freerun_in),     // output clk_out1
-    // Clock in ports
-    .clk_in1(clk_25mhz)      // input clk_in1
-    );
+	//huynhnv7
+	//for gtx
+	//assign input
+	wire hb_gtwiz_reset_all_in =0;
+	wire link_down_latched_reset_in =0;
+	//clock 100mhz
+	wire hb_gtwiz_reset_clk_freerun_in ;//100mhz
+	clk_wiz_100mhz clk_wiz_100mhz
+	(
+	// Clock out ports
+	.clk_out1(hb_gtwiz_reset_clk_freerun_in),     // output clk_out1
+	// Clock in ports
+	.clk_in1(clock_25mhz)      // input clk_in1
+	);
+
+	//for full_cpri
+	
+  wire clk_12288_rx;
+  wire clk_12288_tx;
+  wire [79:0]data_in;
+  wire [79:0]data_out;
+  wire data_valid_in;
+  wire data_valid_out;
+  wire gtx_rx_ready;
+  wire rst_n=hb0_gtwiz_reset_tx_done_int;
+  full_cpri dut_full_cpri
+       (.clk_12288_rx(clk_12288_rx),
+        .clk_12288_tx(clk_12288_tx),
+        .data_in(data_in),
+        .data_out(data_out),
+        .data_valid_in(data_valid_in),
+        .data_valid_out(data_valid_out),
+        .gtx_rx_ready(gtx_rx_ready),
+        .rst_n(rst_n));
+	
+// ============================================================
+// CPRI <-> GT Wizard
+// ============================================================
+
+	// GTH user clocks
+	assign clk_12288_tx = hb0_gtwiz_userclk_tx_usrclk2_int;
+	assign clk_12288_rx = hb0_gtwiz_userclk_rx_usrclk2_int;
+	// CPRI TX -> GTH TX
+	assign hb0_gtwiz_userdata_tx_int = data_out;
+	// GTH RX -> CPRI RX
+	assign data_in = hb0_gtwiz_userdata_rx_int;
+	// RX data valid after GTH RX is initialized
+	assign data_valid_in =hb0_gtwiz_reset_rx_done_int& hb0_gtwiz_userclk_rx_active_int;
+	// Start CPRI only when GT is ready
+	assign gtx_rx_ready =hb0_gtwiz_reset_tx_done_int;
+	//end huynhnv7
+
   // ===================================================================================================================
   // PER-CHANNEL SIGNAL ASSIGNMENTS
   // ===================================================================================================================
@@ -325,116 +363,119 @@ module gt_ultra_example_top (
   // -------------------------------------------------------------------------------------------------------------------
 
   // PRBS-based data stimulus module for transceiver channel 0
-  (* DONT_TOUCH = "TRUE" *)
-  gt_ultra_example_stimulus_raw example_stimulus_inst0 (
-    .gtwiz_reset_all_in          (hb_gtwiz_reset_all_int),
-    .gtwiz_userclk_tx_usrclk2_in (hb0_gtwiz_userclk_tx_usrclk2_int),
-    .gtwiz_userclk_tx_active_in  (hb0_gtwiz_userclk_tx_active_int),
-    .txdata_out                  (hb0_gtwiz_userdata_tx_int)
-  );
+  // (* DONT_TOUCH = "TRUE" *)
+  // gt_ultra_example_stimulus_raw example_stimulus_inst0 (
+    // .gtwiz_reset_all_in          (hb_gtwiz_reset_all_int),
+    // .gtwiz_userclk_tx_usrclk2_in (hb0_gtwiz_userclk_tx_usrclk2_int),
+    // .gtwiz_userclk_tx_active_in  (hb0_gtwiz_userclk_tx_active_int),
+    // .txdata_out                  (hb0_gtwiz_userdata_tx_int)
+  // );
 
   // PRBS checking
   // -------------------------------------------------------------------------------------------------------------------
 
   // Declare a signal vector of PRBS match indicators, with one indicator bit per transceiver channel
-  wire [0:0] prbs_match_int;
+  // wire [0:0] prbs_match_int;
 
   // PRBS-based data checking module for transceiver channel 0
-  gt_ultra_example_checking_raw example_checking_inst0 (
-    .gtwiz_reset_all_in          (hb_gtwiz_reset_all_int || ~hb0_gtwiz_reset_rx_done_int ),
-    .gtwiz_userclk_rx_usrclk2_in (hb0_gtwiz_userclk_rx_usrclk2_int),
-    .gtwiz_userclk_rx_active_in  (hb0_gtwiz_userclk_rx_active_int),
-    .rxdata_in                   (hb0_gtwiz_userdata_rx_int),
-    .prbs_match_out              (prbs_match_int[0])
-  );
+  // gt_ultra_example_checking_raw example_checking_inst0 (
+    // .gtwiz_reset_all_in          (hb_gtwiz_reset_all_int || ~hb0_gtwiz_reset_rx_done_int ),
+    // .gtwiz_userclk_rx_usrclk2_in (hb0_gtwiz_userclk_rx_usrclk2_int),
+    // .gtwiz_userclk_rx_active_in  (hb0_gtwiz_userclk_rx_active_int),
+    // .rxdata_in                   (hb0_gtwiz_userdata_rx_int),
+    // .prbs_match_out              (prbs_match_int[0])
+  // );
 
   // PRBS match and related link management
   // -------------------------------------------------------------------------------------------------------------------
 
   // Perform a bitwise NAND of all PRBS match indicators, creating a combinatorial indication of any PRBS mismatch
   // across all transceiver channels
-  wire prbs_error_any_async = ~(&prbs_match_int);
-  wire prbs_error_any_sync;
+  // wire prbs_error_any_async = ~(&prbs_match_int);
+  // wire prbs_error_any_sync;
 
   // Synchronize the PRBS mismatch indicator the free-running clock domain, using a reset synchronizer with asynchronous
   // reset and synchronous removal
-  (* DONT_TOUCH = "TRUE" *)
-  gt_ultra_example_reset_synchronizer reset_synchronizer_prbs_match_all_inst (
-    .clk_in (hb_gtwiz_reset_clk_freerun_buf_int),
-    .rst_in (prbs_error_any_async),
-    .rst_out(prbs_error_any_sync)
-  );
+  // (* DONT_TOUCH = "TRUE" *)
+  // gt_ultra_example_reset_synchronizer reset_synchronizer_prbs_match_all_inst (
+    // .clk_in (hb_gtwiz_reset_clk_freerun_buf_int),
+    // .rst_in (prbs_error_any_async),
+    // .rst_out(prbs_error_any_sync)
+  // );
 
   // Implement an example link status state machine using a simple leaky bucket mechanism. The link status indicates
   // the continual PRBS match status to both the top-level observer and the initialization state machine, while being
   // tolerant of occasional bit errors. This is an example and can be modified as necessary.
-  localparam ST_LINK_DOWN = 1'b0;
-  localparam ST_LINK_UP   = 1'b1;
-  reg        sm_link      = ST_LINK_DOWN;
-  reg [6:0]  link_ctr     = 7'd0;
+  // localparam ST_LINK_DOWN = 1'b0;
+  // localparam ST_LINK_UP   = 1'b1;
+  // reg        sm_link      = ST_LINK_DOWN;
+  // reg [6:0]  link_ctr     = 7'd0;
 
-  always @(posedge hb_gtwiz_reset_clk_freerun_buf_int) begin
-    case (sm_link)
+  // always @(posedge hb_gtwiz_reset_clk_freerun_buf_int) begin
+    // case (sm_link)
       // The link is considered to be down when the link counter initially has a value less than 67. When the link is
       // down, the counter is incremented on each cycle where all PRBS bits match, but reset whenever any PRBS mismatch
       // occurs. When the link counter reaches 67, transition to the link up state.
-      ST_LINK_DOWN: begin
-        if (prbs_error_any_sync !== 1'b0) begin
-          link_ctr <= 7'd0;
-        end
-        else begin
-          if (link_ctr < 7'd67)
-            link_ctr <= link_ctr + 7'd1;
-          else
-            sm_link <= ST_LINK_UP;
-        end
-      end
+      // ST_LINK_DOWN: begin
+        // if (prbs_error_any_sync !== 1'b0) begin
+          // link_ctr <= 7'd0;
+        // end
+        // else begin
+          // if (link_ctr < 7'd67)
+            // link_ctr <= link_ctr + 7'd1;
+          // else
+            // sm_link <= ST_LINK_UP;
+        // end
+      // end
 
       // When the link is up, the link counter is decreased by 34 whenever any PRBS mismatch occurs, but is increased by
       // only 1 on each cycle where all PRBS bits match, up to its saturation point of 67. If the link counter reaches
       // 0 (including rollover protection), transition to the link down state.
-      ST_LINK_UP: begin
-        if (prbs_error_any_sync !== 1'b0) begin
-          if (link_ctr > 7'd33) begin
-            link_ctr <= link_ctr - 7'd34;
-            if (link_ctr == 7'd34)
-              sm_link  <= ST_LINK_DOWN;
-          end
-          else begin
-            link_ctr <= 7'd0;
-            sm_link  <= ST_LINK_DOWN;
-          end
-        end
-        else begin
-          if (link_ctr < 7'd67)
-            link_ctr <= link_ctr + 7'd1;
-        end
-      end
-    endcase
-  end
+      // ST_LINK_UP: begin
+        // if (prbs_error_any_sync !== 1'b0) begin
+          // if (link_ctr > 7'd33) begin
+            // link_ctr <= link_ctr - 7'd34;
+            // if (link_ctr == 7'd34)
+              // sm_link  <= ST_LINK_DOWN;
+          // end
+          // else begin
+            // link_ctr <= 7'd0;
+            // sm_link  <= ST_LINK_DOWN;
+          // end
+        // end
+        // else begin
+          // if (link_ctr < 7'd67)
+            // link_ctr <= link_ctr + 7'd1;
+        // end
+      // end
+    // endcase
+  // end
 
   // Synchronize the latched link down reset input and the VIO-driven signal into the free-running clock domain
-  wire link_down_latched_reset_vio_int;
-  wire link_down_latched_reset_sync;
+  // wire link_down_latched_reset_vio_int;
+  // wire link_down_latched_reset_sync;
 
-  (* DONT_TOUCH = "TRUE" *)
-  gt_ultra_example_bit_synchronizer bit_synchronizer_link_down_latched_reset_inst (
-    .clk_in (hb_gtwiz_reset_clk_freerun_buf_int),
-    .i_in   (link_down_latched_reset_in || link_down_latched_reset_vio_int),
-    .o_out  (link_down_latched_reset_sync)
-  );
+  // (* DONT_TOUCH = "TRUE" *)
+  // gt_ultra_example_bit_synchronizer bit_synchronizer_link_down_latched_reset_inst (
+    // .clk_in (hb_gtwiz_reset_clk_freerun_buf_int),
+    // .i_in   (link_down_latched_reset_in || link_down_latched_reset_vio_int),
+    // .o_out  (link_down_latched_reset_sync)
+  // );
 
   // Reset the latched link down indicator when the synchronized latched link down reset signal is high. Otherwise, set
   // the latched link down indicator upon losing link. This indicator is available for user reference.
-  always @(posedge hb_gtwiz_reset_clk_freerun_buf_int) begin
-    if (link_down_latched_reset_sync)
-      link_down_latched_out <= 1'b0;
-    else if (!sm_link)
-      link_down_latched_out <= 1'b1;
-  end
+  // always @(posedge hb_gtwiz_reset_clk_freerun_buf_int) begin
+    // if (link_down_latched_reset_sync)
+      // link_down_latched_out <= 1'b0;
+    // else if (!sm_link)
+      // link_down_latched_out <= 1'b1;
+  // end
 
   // Assign the link status indicator to the top-level two-state output for user reference
-  assign link_status_out = sm_link;
+  // assign link_status_out = sm_link;
+  
+  
+  assign link_status_out = hb0_gtwiz_reset_rx_done_int;
 
 
   // ===================================================================================================================
@@ -468,7 +509,7 @@ module gt_ultra_example_top (
     .reset_all_in    (hb_gtwiz_reset_all_int),
     .tx_init_done_in (gtwiz_reset_tx_done_int),
     .rx_init_done_in (gtwiz_reset_rx_done_int),
-    .rx_data_good_in (sm_link),
+    .rx_data_good_in (hb0_gtwiz_reset_rx_done_int),
     .reset_all_out   (hb_gtwiz_reset_all_init_int),
     .reset_rx_out    (hb_gtwiz_reset_rx_datapath_init_int),
     .init_done_out   (init_done_int),
