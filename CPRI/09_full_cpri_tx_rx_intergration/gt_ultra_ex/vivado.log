@@ -1,0 +1,1188 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Wed Nov 11 09:47:06 2026
+# Process ID: 42756
+# Current directory: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex
+# Command line: vivado.exe -notrace -source d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/Vivado/full_cpri_tx_rx_intergration.gen/sources_1/ip/gt_ultra/gt_ultra_ex.tcl
+# Log file: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/vivado.log
+# Journal file: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex\vivado.jou
+# Running On: LAPTOP-CHCSI1R5, OS: Windows, CPU Frequency: 3194 MHz, CPU Physical cores: 16, Host memory: 21319 MB
+#-----------------------------------------------------------
+start_gui
+source {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/Vivado/full_cpri_tx_rx_intergration.gen/sources_1/ip/gt_ultra/gt_ultra_ex.tcl} -notrace
+INFO: [open_example_project] Creating new example project...
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:ac701:part0:1.4 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/ac701/1.4/board.xml as part xc7a200tfbg676-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kc705:part0:1.6 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kc705/1.6/board.xml as part xc7k325tffg900-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.6 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.6/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.7 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.7/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu116:part0:1.4 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu116/1.4/board.xml as part xcku5p-ffvb676-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu116:part0:1.5 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu116/1.5/board.xml as part xcku5p-ffvb676-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu1500:part0:1.2 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu1500/1.2/board.xml as part xcku115-flvb2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:sp701:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/sp701/1.0/board.xml as part xc7s100fgga676-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:sp701:part0:1.1 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/sp701/1.1/board.xml as part xc7s100fgga676-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vc707:part0:1.4 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vc707/1.4/board.xml as part xc7vx485tffg1761-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vc709:part0:1.8 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vc709/1.8/board.xml as part xc7vx690tffg1761-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:2.2 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/2.2/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.0/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.1 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.1/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190_newl/production/1.0/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.6 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu108/1.6/board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.7 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu108/1.7/board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu110:part0:1.4 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu110/1.4/board.xml as part xcvu190-flgc2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.0/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.3 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.3/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.4 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.4/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu128:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu128/production/1.0/board.xml as part xcvu37p-fsvh2892-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu129:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu129/production/1.0/board.xml as part xcvu29p-fsga2577-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu1525:part0:1.3 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu1525/1.3/board.xml as part xcvu9p-fsgd2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vermeo_t1_rfsoc:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vermeo_t1_rfsoc/1.0/board.xml as part xczu21dr-ffvd1156-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:2.2 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/2.2/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/3.0/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.1 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/3.1/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_newl:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180_newl/production/1.0/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/production/1.0/board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.2 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es_revb:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120_revb/es/1.0/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180_es:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/es/1.0/board.xml as part xcvp1802-lsvc4072-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zc702:part0:1.4 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zc702/1.4/board.xml as part xc7z020clg484-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zc706:part0:1.4 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zc706/1.4/board.xml as part xc7z045ffg900-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.2 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu111/1.2/board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.3 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu111/1.3/board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.4 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu111/1.4/board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu1275:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu1275/1.0/board.xml as part xczu29dr-ffvf1760-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu1285:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu1285/1.0/board.xml as part xczu39dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208/production/2.0/board.xml as part xczu48dr-fsvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216/production/2.0/board.xml as part xczu49dr-ffvf1760-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/2.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2022.2/data/ip'.
+INFO: [open_example_project] Importing original IP ...
+INFO: [open_example_project] Generating the example project IP ...
+INFO: [IP_Flow 19-1706] Not generating 'Instantiation Template' target for IP 'gt_ultra'. Target already exists and is up to date.
+INFO: [IP_Flow 19-1706] Not generating 'Synthesis' target for IP 'gt_ultra'. Target already exists and is up to date.
+INFO: [IP_Flow 19-1706] Not generating 'Simulation' target for IP 'gt_ultra'. Target already exists and is up to date.
+INFO: [open_example_project] Adding example synthesis HDL files ...
+INFO: [open_example_project] Adding example XDC files ...
+INFO: [open_example_project] Adding simulation HDL files ...
+INFO: [open_example_project] Sourcing example extension scripts ...
+INFO: [open_example_project] Sourcing extension script: tcl/example_scriptext.tcl
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'gt_ultra_vio_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'gt_ultra_vio_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'gt_ultra_vio_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'gt_ultra_vio_0'...
+INFO: [open_example_project] Rebuilding top IP...
+INFO: [exportsim-Tcl-40] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-72] Using boost library from 'D:/Xilinx/Vivado/2022.2/tps/boost_1_72_0'
+INFO: [exportsim-Tcl-8] Generating simulation products for BD/IPs (if any)...
+INFO: [exportsim-Tcl-35] Exporting simulation files for "XSIM" (Xilinx Vivado Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/Xilinx/Vivado/2022.2/data/xsim'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/xsim/gt_ultra_example_top_sim.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "MODELSIM" (Mentor Graphics ModelSim Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/modelsim'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/modelsim/gt_ultra_example_top_sim.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "QUESTA" (Mentor Graphics Questa Advanced Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/questa'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/questa/gt_ultra_example_top_sim.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "XCELIUM" (Cadence Xcelium Parallel Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/xcelium'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/xcelium/gt_ultra_example_top_sim.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "VCS" (Synopsys Verilog Compiler Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/vcs'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/vcs/gt_ultra_example_top_sim.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "RIVIERA" (Aldec Riviera-PRO Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/riviera'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/riviera/gt_ultra_example_top_sim.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "ACTIVEHDL" (Aldec Active-HDL Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/activehdl'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/activehdl/gt_ultra_example_top_sim.sh'
+INFO: [exportsim-Tcl-40] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-72] Using boost library from 'D:/Xilinx/Vivado/2022.2/tps/boost_1_72_0'
+INFO: [exportsim-Tcl-8] Generating simulation products for BD/IPs (if any)...
+INFO: [exportsim-Tcl-35] Exporting simulation files for "XSIM" (Xilinx Vivado Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/Xilinx/Vivado/2022.2/data/xsim'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/xsim/gt_ultra_example_top_sim.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "MODELSIM" (Mentor Graphics ModelSim Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/modelsim'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/modelsim/gt_ultra_example_top_sim.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "QUESTA" (Mentor Graphics Questa Advanced Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/questa'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/questa/gt_ultra_example_top_sim.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "XCELIUM" (Cadence Xcelium Parallel Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/xcelium'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/xcelium/gt_ultra_example_top_sim.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "VCS" (Synopsys Verilog Compiler Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/vcs'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/vcs/gt_ultra_example_top_sim.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "RIVIERA" (Aldec Riviera-PRO Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/riviera'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/riviera/gt_ultra_example_top_sim.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "ACTIVEHDL" (Aldec Active-HDL Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/activehdl'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/activehdl/gt_ultra_example_top_sim.sh'
+INFO: [open_example_project] Open Example Project completed
+update_compile_order -fileset sources_1
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+source {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/full_cpri.tcl}
+# namespace eval _tcl {
+# proc get_script_folder {} {
+#    set script_path [file normalize [info script]]
+#    set script_folder [file dirname $script_path]
+#    return $script_folder
+# }
+# }
+# variable script_folder
+# set script_folder [_tcl::get_script_folder]
+# set scripts_vivado_version 2022.2
+# set current_vivado_version [version -short]
+# if { [string first $scripts_vivado_version $current_vivado_version] == -1 } {
+#    puts ""
+#    catch {common::send_gid_msg -ssname BD::TCL -id 2041 -severity "ERROR" "This script was generated using Vivado <$scripts_vivado_version> and is being run in <$current_vivado_version> of Vivado. Please run the script in Vivado <$scripts_vivado_version> then open the design in Vivado <$current_vivado_version>. Upgrade the design by running \"Tools => Report => Report IP Status...\", then run write_bd_tcl to create an updated script."}
+# 
+#    return 1
+# }
+# set list_projs [get_projects -quiet]
+# if { $list_projs eq "" } {
+#    create_project project_1 myproj -part xck26-sfvc784-2LV-c
+#    set_property BOARD_PART xilinx.com:kr260_som:part0:1.1 [current_project]
+# }
+# variable design_name
+# set design_name full_cpri
+# set errMsg ""
+# set nRet 0
+# set cur_design [current_bd_design -quiet]
+# set list_cells [get_bd_cells -quiet]
+# if { ${design_name} eq "" } {
+#    # USE CASES:
+#    #    1) Design_name not set
+# 
+#    set errMsg "Please set the variable <design_name> to a non-empty value."
+#    set nRet 1
+# 
+# } elseif { ${cur_design} ne "" && ${list_cells} eq "" } {
+#    # USE CASES:
+#    #    2): Current design opened AND is empty AND names same.
+#    #    3): Current design opened AND is empty AND names diff; design_name NOT in project.
+#    #    4): Current design opened AND is empty AND names diff; design_name exists in project.
+# 
+#    if { $cur_design ne $design_name } {
+#       common::send_gid_msg -ssname BD::TCL -id 2001 -severity "INFO" "Changing value of <design_name> from <$design_name> to <$cur_design> since current design is empty."
+#       set design_name [get_property NAME $cur_design]
+#    }
+#    common::send_gid_msg -ssname BD::TCL -id 2002 -severity "INFO" "Constructing design in IPI design <$cur_design>..."
+# 
+# } elseif { ${cur_design} ne "" && $list_cells ne "" && $cur_design eq $design_name } {
+#    # USE CASES:
+#    #    5) Current design opened AND has components AND same names.
+# 
+#    set errMsg "Design <$design_name> already exists in your project, please set the variable <design_name> to another value."
+#    set nRet 1
+# } elseif { [get_files -quiet ${design_name}.bd] ne "" } {
+#    # USE CASES: 
+#    #    6) Current opened design, has components, but diff names, design_name exists in project.
+#    #    7) No opened design, design_name exists in project.
+# 
+#    set errMsg "Design <$design_name> already exists in your project, please set the variable <design_name> to another value."
+#    set nRet 2
+# 
+# } else {
+#    # USE CASES:
+#    #    8) No opened design, design_name not in project.
+#    #    9) Current opened design, has components, but diff names, design_name not in project.
+# 
+#    common::send_gid_msg -ssname BD::TCL -id 2003 -severity "INFO" "Currently there is no design <$design_name> in project, so creating one..."
+# 
+#    create_bd_design $design_name
+# 
+#    common::send_gid_msg -ssname BD::TCL -id 2004 -severity "INFO" "Making design <$design_name> as current_bd_design."
+#    current_bd_design $design_name
+# 
+# }
+INFO: [BD::TCL 103-2003] Currently there is no design <full_cpri> in project, so creating one...
+Wrote  : <d:\FPGA\Vivaldo Project\INTERFACE\CPRI\09_full_cpri_tx_rx_intergration\gt_ultra_ex\gt_ultra_ex.srcs\sources_1\bd\full_cpri\full_cpri.bd> 
+INFO: [BD::TCL 103-2004] Making design <full_cpri> as current_bd_design.
+# common::send_gid_msg -ssname BD::TCL -id 2005 -severity "INFO" "Currently the variable <design_name> is equal to \"$design_name\"."
+INFO: [BD::TCL 103-2005] Currently the variable <design_name> is equal to "full_cpri".
+# if { $nRet != 0 } {
+#    catch {common::send_gid_msg -ssname BD::TCL -id 2006 -severity "ERROR" $errMsg}
+#    return $nRet
+# }
+# set bCheckIPsPassed 1
+# set bCheckIPs 1
+# if { $bCheckIPs == 1 } {
+#    set list_check_ips "\ 
+# xilinx.com:ip:clk_wiz:6.0\
+# xilinx.com:ip:system_ila:1.1\
+# xilinx.com:ip:util_vector_logic:2.0\
+# "
+# 
+#    set list_ips_missing ""
+#    common::send_gid_msg -ssname BD::TCL -id 2011 -severity "INFO" "Checking if the following IPs exist in the project's IP catalog: $list_check_ips ."
+# 
+#    foreach ip_vlnv $list_check_ips {
+#       set ip_obj [get_ipdefs -all $ip_vlnv]
+#       if { $ip_obj eq "" } {
+#          lappend list_ips_missing $ip_vlnv
+#       }
+#    }
+# 
+#    if { $list_ips_missing ne "" } {
+#       catch {common::send_gid_msg -ssname BD::TCL -id 2012 -severity "ERROR" "The following IPs are not found in the IP Catalog:\n  $list_ips_missing\n\nResolution: Please add the repository containing the IP(s) to the project." }
+#       set bCheckIPsPassed 0
+#    }
+# 
+# }
+INFO: [BD::TCL 103-2011] Checking if the following IPs exist in the project's IP catalog:  
+xilinx.com:ip:clk_wiz:6.0 xilinx.com:ip:system_ila:1.1 xilinx.com:ip:util_vector_logic:2.0  .
+# set bCheckModules 1
+# if { $bCheckModules == 1 } {
+#    set list_check_mods "\ 
+# cpri_fra_gen\
+# cpri_fra_re\
+# cpri_rd_state\
+# cpri_rd_state\
+# cpri_rx_80to160\
+# cpri_tx_160to80\
+# cpri_word_8b10b_decoder\
+# cpri_word_8b10b_encoder\
+# "
+# 
+#    set list_mods_missing ""
+#    common::send_gid_msg -ssname BD::TCL -id 2020 -severity "INFO" "Checking if the following modules exist in the project's sources: $list_check_mods ."
+# 
+#    foreach mod_vlnv $list_check_mods {
+#       if { [can_resolve_reference $mod_vlnv] == 0 } {
+#          lappend list_mods_missing $mod_vlnv
+#       }
+#    }
+# 
+#    if { $list_mods_missing ne "" } {
+#       catch {common::send_gid_msg -ssname BD::TCL -id 2021 -severity "ERROR" "The following module(s) are not found in the project: $list_mods_missing" }
+#       common::send_gid_msg -ssname BD::TCL -id 2022 -severity "INFO" "Please add source files for the missing module(s) above."
+#       set bCheckIPsPassed 0
+#    }
+# }
+INFO: [BD::TCL 103-2020] Checking if the following modules exist in the project's sources:  
+cpri_fra_gen cpri_fra_re cpri_rd_state cpri_rd_state cpri_rx_80to160 cpri_tx_160to80 cpri_word_8b10b_decoder cpri_word_8b10b_encoder  .
+ERROR: [BD::TCL 103-2021] The following module(s) are not found in the project: cpri_fra_gen cpri_fra_re cpri_rd_state cpri_rd_state cpri_rx_80to160 cpri_tx_160to80 cpri_word_8b10b_decoder cpri_word_8b10b_encoder
+INFO: [BD::TCL 103-2022] Please add source files for the missing module(s) above.
+# if { $bCheckIPsPassed != 1 } {
+#   common::send_gid_msg -ssname BD::TCL -id 2023 -severity "WARNING" "Will not continue with creation of design due to the error(s) above."
+#   return 3
+# }
+WARNING: [BD::TCL 103-2023] Will not continue with creation of design due to the error(s) above.
+3
+update_compile_order -fileset sources_1
+open_bd_design {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri/full_cpri.bd}
+export_ip_user_files -of_objects  [get_files {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri/full_cpri.bd}}] -no_script -reset -force -quiet
+remove_files  {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri/full_cpri.bd}}
+Wrote  : <d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri/ui/bd_7849d794.ui> 
+file delete -force {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri}
+file delete -force {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri}
+add_files -norecurse {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/Vivado/full_cpri_tx_rx_intergration.srcs/sources_1/new/cpri_rd_state.v} {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/Vivado/full_cpri_tx_rx_intergration.srcs/sources_1/new/cpri_word_8b10b_decoder.v} {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/Vivado/full_cpri_tx_rx_intergration.srcs/sources_1/new/cpri_rx_80to160.v} {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/Vivado/full_cpri_tx_rx_intergration.srcs/sources_1/new/cpri_tx_160to80.v}}
+update_compile_order -fileset sources_1
+source {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/full_cpri.tcl}
+# namespace eval _tcl {
+# proc get_script_folder {} {
+#    set script_path [file normalize [info script]]
+#    set script_folder [file dirname $script_path]
+#    return $script_folder
+# }
+# }
+# variable script_folder
+# set script_folder [_tcl::get_script_folder]
+# set scripts_vivado_version 2022.2
+# set current_vivado_version [version -short]
+# if { [string first $scripts_vivado_version $current_vivado_version] == -1 } {
+#    puts ""
+#    catch {common::send_gid_msg -ssname BD::TCL -id 2041 -severity "ERROR" "This script was generated using Vivado <$scripts_vivado_version> and is being run in <$current_vivado_version> of Vivado. Please run the script in Vivado <$scripts_vivado_version> then open the design in Vivado <$current_vivado_version>. Upgrade the design by running \"Tools => Report => Report IP Status...\", then run write_bd_tcl to create an updated script."}
+# 
+#    return 1
+# }
+# set list_projs [get_projects -quiet]
+# if { $list_projs eq "" } {
+#    create_project project_1 myproj -part xck26-sfvc784-2LV-c
+#    set_property BOARD_PART xilinx.com:kr260_som:part0:1.1 [current_project]
+# }
+# variable design_name
+# set design_name full_cpri
+# set errMsg ""
+# set nRet 0
+# set cur_design [current_bd_design -quiet]
+# set list_cells [get_bd_cells -quiet]
+# if { ${design_name} eq "" } {
+#    # USE CASES:
+#    #    1) Design_name not set
+# 
+#    set errMsg "Please set the variable <design_name> to a non-empty value."
+#    set nRet 1
+# 
+# } elseif { ${cur_design} ne "" && ${list_cells} eq "" } {
+#    # USE CASES:
+#    #    2): Current design opened AND is empty AND names same.
+#    #    3): Current design opened AND is empty AND names diff; design_name NOT in project.
+#    #    4): Current design opened AND is empty AND names diff; design_name exists in project.
+# 
+#    if { $cur_design ne $design_name } {
+#       common::send_gid_msg -ssname BD::TCL -id 2001 -severity "INFO" "Changing value of <design_name> from <$design_name> to <$cur_design> since current design is empty."
+#       set design_name [get_property NAME $cur_design]
+#    }
+#    common::send_gid_msg -ssname BD::TCL -id 2002 -severity "INFO" "Constructing design in IPI design <$cur_design>..."
+# 
+# } elseif { ${cur_design} ne "" && $list_cells ne "" && $cur_design eq $design_name } {
+#    # USE CASES:
+#    #    5) Current design opened AND has components AND same names.
+# 
+#    set errMsg "Design <$design_name> already exists in your project, please set the variable <design_name> to another value."
+#    set nRet 1
+# } elseif { [get_files -quiet ${design_name}.bd] ne "" } {
+#    # USE CASES: 
+#    #    6) Current opened design, has components, but diff names, design_name exists in project.
+#    #    7) No opened design, design_name exists in project.
+# 
+#    set errMsg "Design <$design_name> already exists in your project, please set the variable <design_name> to another value."
+#    set nRet 2
+# 
+# } else {
+#    # USE CASES:
+#    #    8) No opened design, design_name not in project.
+#    #    9) Current opened design, has components, but diff names, design_name not in project.
+# 
+#    common::send_gid_msg -ssname BD::TCL -id 2003 -severity "INFO" "Currently there is no design <$design_name> in project, so creating one..."
+# 
+#    create_bd_design $design_name
+# 
+#    common::send_gid_msg -ssname BD::TCL -id 2004 -severity "INFO" "Making design <$design_name> as current_bd_design."
+#    current_bd_design $design_name
+# 
+# }
+INFO: [BD::TCL 103-2003] Currently there is no design <full_cpri> in project, so creating one...
+Wrote  : <d:\FPGA\Vivaldo Project\INTERFACE\CPRI\09_full_cpri_tx_rx_intergration\gt_ultra_ex\gt_ultra_ex.srcs\sources_1\bd\full_cpri\full_cpri.bd> 
+INFO: [BD::TCL 103-2004] Making design <full_cpri> as current_bd_design.
+# common::send_gid_msg -ssname BD::TCL -id 2005 -severity "INFO" "Currently the variable <design_name> is equal to \"$design_name\"."
+INFO: [BD::TCL 103-2005] Currently the variable <design_name> is equal to "full_cpri".
+# if { $nRet != 0 } {
+#    catch {common::send_gid_msg -ssname BD::TCL -id 2006 -severity "ERROR" $errMsg}
+#    return $nRet
+# }
+# set bCheckIPsPassed 1
+# set bCheckIPs 1
+# if { $bCheckIPs == 1 } {
+#    set list_check_ips "\ 
+# xilinx.com:ip:clk_wiz:6.0\
+# xilinx.com:ip:system_ila:1.1\
+# xilinx.com:ip:util_vector_logic:2.0\
+# "
+# 
+#    set list_ips_missing ""
+#    common::send_gid_msg -ssname BD::TCL -id 2011 -severity "INFO" "Checking if the following IPs exist in the project's IP catalog: $list_check_ips ."
+# 
+#    foreach ip_vlnv $list_check_ips {
+#       set ip_obj [get_ipdefs -all $ip_vlnv]
+#       if { $ip_obj eq "" } {
+#          lappend list_ips_missing $ip_vlnv
+#       }
+#    }
+# 
+#    if { $list_ips_missing ne "" } {
+#       catch {common::send_gid_msg -ssname BD::TCL -id 2012 -severity "ERROR" "The following IPs are not found in the IP Catalog:\n  $list_ips_missing\n\nResolution: Please add the repository containing the IP(s) to the project." }
+#       set bCheckIPsPassed 0
+#    }
+# 
+# }
+INFO: [BD::TCL 103-2011] Checking if the following IPs exist in the project's IP catalog:  
+xilinx.com:ip:clk_wiz:6.0 xilinx.com:ip:system_ila:1.1 xilinx.com:ip:util_vector_logic:2.0  .
+# set bCheckModules 1
+# if { $bCheckModules == 1 } {
+#    set list_check_mods "\ 
+# cpri_fra_gen\
+# cpri_fra_re\
+# cpri_rd_state\
+# cpri_rd_state\
+# cpri_rx_80to160\
+# cpri_tx_160to80\
+# cpri_word_8b10b_decoder\
+# cpri_word_8b10b_encoder\
+# "
+# 
+#    set list_mods_missing ""
+#    common::send_gid_msg -ssname BD::TCL -id 2020 -severity "INFO" "Checking if the following modules exist in the project's sources: $list_check_mods ."
+# 
+#    foreach mod_vlnv $list_check_mods {
+#       if { [can_resolve_reference $mod_vlnv] == 0 } {
+#          lappend list_mods_missing $mod_vlnv
+#       }
+#    }
+# 
+#    if { $list_mods_missing ne "" } {
+#       catch {common::send_gid_msg -ssname BD::TCL -id 2021 -severity "ERROR" "The following module(s) are not found in the project: $list_mods_missing" }
+#       common::send_gid_msg -ssname BD::TCL -id 2022 -severity "INFO" "Please add source files for the missing module(s) above."
+#       set bCheckIPsPassed 0
+#    }
+# }
+INFO: [BD::TCL 103-2020] Checking if the following modules exist in the project's sources:  
+cpri_fra_gen cpri_fra_re cpri_rd_state cpri_rd_state cpri_rx_80to160 cpri_tx_160to80 cpri_word_8b10b_decoder cpri_word_8b10b_encoder  .
+ERROR: [BD::TCL 103-2021] The following module(s) are not found in the project: cpri_fra_gen cpri_fra_re cpri_word_8b10b_encoder
+INFO: [BD::TCL 103-2022] Please add source files for the missing module(s) above.
+# if { $bCheckIPsPassed != 1 } {
+#   common::send_gid_msg -ssname BD::TCL -id 2023 -severity "WARNING" "Will not continue with creation of design due to the error(s) above."
+#   return 3
+# }
+WARNING: [BD::TCL 103-2023] Will not continue with creation of design due to the error(s) above.
+3
+update_compile_order -fileset sources_1
+add_files -norecurse {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/08_cpri_word_8b10b_decoder/Vivado/cpri_word_8b10b_decoder.srcs/sources_1/new/cpri_word_8b10b_decoder.v} {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/02_cpri_frame_receiver/Vivado/cpri_fra_re/cpri_fra_re.srcs/sources_1/new/cpri_fra_re.v} {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/01_cpri_frame_generator/Vivado/cpri_fra_gen/cpri_fra_gen.srcs/sources_1/new/cpri_fra_gen.v} {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/06_cpri_word_8b10b_encoder/Vivado/cpri_word_8b10b_encoder.srcs/sources_1/new/cpri_word_8b10b_encoder.v}}
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri/full_cpri.bd}}] -no_script -reset -force -quiet
+remove_files  {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri/full_cpri.bd}}
+Wrote  : <d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri/ui/bd_7849d794.ui> 
+file delete -force {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri}
+file delete -force {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri}
+source {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/full_cpri.tcl}
+# namespace eval _tcl {
+# proc get_script_folder {} {
+#    set script_path [file normalize [info script]]
+#    set script_folder [file dirname $script_path]
+#    return $script_folder
+# }
+# }
+# variable script_folder
+# set script_folder [_tcl::get_script_folder]
+# set scripts_vivado_version 2022.2
+# set current_vivado_version [version -short]
+# if { [string first $scripts_vivado_version $current_vivado_version] == -1 } {
+#    puts ""
+#    catch {common::send_gid_msg -ssname BD::TCL -id 2041 -severity "ERROR" "This script was generated using Vivado <$scripts_vivado_version> and is being run in <$current_vivado_version> of Vivado. Please run the script in Vivado <$scripts_vivado_version> then open the design in Vivado <$current_vivado_version>. Upgrade the design by running \"Tools => Report => Report IP Status...\", then run write_bd_tcl to create an updated script."}
+# 
+#    return 1
+# }
+# set list_projs [get_projects -quiet]
+# if { $list_projs eq "" } {
+#    create_project project_1 myproj -part xck26-sfvc784-2LV-c
+#    set_property BOARD_PART xilinx.com:kr260_som:part0:1.1 [current_project]
+# }
+# variable design_name
+# set design_name full_cpri
+# set errMsg ""
+# set nRet 0
+# set cur_design [current_bd_design -quiet]
+# set list_cells [get_bd_cells -quiet]
+# if { ${design_name} eq "" } {
+#    # USE CASES:
+#    #    1) Design_name not set
+# 
+#    set errMsg "Please set the variable <design_name> to a non-empty value."
+#    set nRet 1
+# 
+# } elseif { ${cur_design} ne "" && ${list_cells} eq "" } {
+#    # USE CASES:
+#    #    2): Current design opened AND is empty AND names same.
+#    #    3): Current design opened AND is empty AND names diff; design_name NOT in project.
+#    #    4): Current design opened AND is empty AND names diff; design_name exists in project.
+# 
+#    if { $cur_design ne $design_name } {
+#       common::send_gid_msg -ssname BD::TCL -id 2001 -severity "INFO" "Changing value of <design_name> from <$design_name> to <$cur_design> since current design is empty."
+#       set design_name [get_property NAME $cur_design]
+#    }
+#    common::send_gid_msg -ssname BD::TCL -id 2002 -severity "INFO" "Constructing design in IPI design <$cur_design>..."
+# 
+# } elseif { ${cur_design} ne "" && $list_cells ne "" && $cur_design eq $design_name } {
+#    # USE CASES:
+#    #    5) Current design opened AND has components AND same names.
+# 
+#    set errMsg "Design <$design_name> already exists in your project, please set the variable <design_name> to another value."
+#    set nRet 1
+# } elseif { [get_files -quiet ${design_name}.bd] ne "" } {
+#    # USE CASES: 
+#    #    6) Current opened design, has components, but diff names, design_name exists in project.
+#    #    7) No opened design, design_name exists in project.
+# 
+#    set errMsg "Design <$design_name> already exists in your project, please set the variable <design_name> to another value."
+#    set nRet 2
+# 
+# } else {
+#    # USE CASES:
+#    #    8) No opened design, design_name not in project.
+#    #    9) Current opened design, has components, but diff names, design_name not in project.
+# 
+#    common::send_gid_msg -ssname BD::TCL -id 2003 -severity "INFO" "Currently there is no design <$design_name> in project, so creating one..."
+# 
+#    create_bd_design $design_name
+# 
+#    common::send_gid_msg -ssname BD::TCL -id 2004 -severity "INFO" "Making design <$design_name> as current_bd_design."
+#    current_bd_design $design_name
+# 
+# }
+INFO: [BD::TCL 103-2003] Currently there is no design <full_cpri> in project, so creating one...
+Wrote  : <d:\FPGA\Vivaldo Project\INTERFACE\CPRI\09_full_cpri_tx_rx_intergration\gt_ultra_ex\gt_ultra_ex.srcs\sources_1\bd\full_cpri\full_cpri.bd> 
+INFO: [BD::TCL 103-2004] Making design <full_cpri> as current_bd_design.
+# common::send_gid_msg -ssname BD::TCL -id 2005 -severity "INFO" "Currently the variable <design_name> is equal to \"$design_name\"."
+INFO: [BD::TCL 103-2005] Currently the variable <design_name> is equal to "full_cpri".
+# if { $nRet != 0 } {
+#    catch {common::send_gid_msg -ssname BD::TCL -id 2006 -severity "ERROR" $errMsg}
+#    return $nRet
+# }
+# set bCheckIPsPassed 1
+# set bCheckIPs 1
+# if { $bCheckIPs == 1 } {
+#    set list_check_ips "\ 
+# xilinx.com:ip:clk_wiz:6.0\
+# xilinx.com:ip:system_ila:1.1\
+# xilinx.com:ip:util_vector_logic:2.0\
+# "
+# 
+#    set list_ips_missing ""
+#    common::send_gid_msg -ssname BD::TCL -id 2011 -severity "INFO" "Checking if the following IPs exist in the project's IP catalog: $list_check_ips ."
+# 
+#    foreach ip_vlnv $list_check_ips {
+#       set ip_obj [get_ipdefs -all $ip_vlnv]
+#       if { $ip_obj eq "" } {
+#          lappend list_ips_missing $ip_vlnv
+#       }
+#    }
+# 
+#    if { $list_ips_missing ne "" } {
+#       catch {common::send_gid_msg -ssname BD::TCL -id 2012 -severity "ERROR" "The following IPs are not found in the IP Catalog:\n  $list_ips_missing\n\nResolution: Please add the repository containing the IP(s) to the project." }
+#       set bCheckIPsPassed 0
+#    }
+# 
+# }
+INFO: [BD::TCL 103-2011] Checking if the following IPs exist in the project's IP catalog:  
+xilinx.com:ip:clk_wiz:6.0 xilinx.com:ip:system_ila:1.1 xilinx.com:ip:util_vector_logic:2.0  .
+# set bCheckModules 1
+# if { $bCheckModules == 1 } {
+#    set list_check_mods "\ 
+# cpri_fra_gen\
+# cpri_fra_re\
+# cpri_rd_state\
+# cpri_rd_state\
+# cpri_rx_80to160\
+# cpri_tx_160to80\
+# cpri_word_8b10b_decoder\
+# cpri_word_8b10b_encoder\
+# "
+# 
+#    set list_mods_missing ""
+#    common::send_gid_msg -ssname BD::TCL -id 2020 -severity "INFO" "Checking if the following modules exist in the project's sources: $list_check_mods ."
+# 
+#    foreach mod_vlnv $list_check_mods {
+#       if { [can_resolve_reference $mod_vlnv] == 0 } {
+#          lappend list_mods_missing $mod_vlnv
+#       }
+#    }
+# 
+#    if { $list_mods_missing ne "" } {
+#       catch {common::send_gid_msg -ssname BD::TCL -id 2021 -severity "ERROR" "The following module(s) are not found in the project: $list_mods_missing" }
+#       common::send_gid_msg -ssname BD::TCL -id 2022 -severity "INFO" "Please add source files for the missing module(s) above."
+#       set bCheckIPsPassed 0
+#    }
+# }
+INFO: [BD::TCL 103-2020] Checking if the following modules exist in the project's sources:  
+cpri_fra_gen cpri_fra_re cpri_rd_state cpri_rd_state cpri_rx_80to160 cpri_tx_160to80 cpri_word_8b10b_decoder cpri_word_8b10b_encoder  .
+ERROR: [BD::TCL 103-2021] The following module(s) are not found in the project: cpri_word_8b10b_decoder
+INFO: [BD::TCL 103-2022] Please add source files for the missing module(s) above.
+# if { $bCheckIPsPassed != 1 } {
+#   common::send_gid_msg -ssname BD::TCL -id 2023 -severity "WARNING" "Will not continue with creation of design due to the error(s) above."
+#   return 3
+# }
+WARNING: [BD::TCL 103-2023] Will not continue with creation of design due to the error(s) above.
+3
+update_compile_order -fileset sources_1
+add_files -norecurse {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/05_cpri_8b10b/Vivado/cpri_8b10b.srcs/sources_1/new/encoder_8b10b.v} {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/07_cpri_8b10b_decoder/Vivado/decoder_8b10b.srcs/sources_1/new/decoder_8b10b.v}}
+update_compile_order -fileset sources_1
+open_bd_design {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri/full_cpri.bd}
+export_ip_user_files -of_objects  [get_files {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri/full_cpri.bd}}] -no_script -reset -force -quiet
+remove_files  {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri/full_cpri.bd}}
+Wrote  : <d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri/ui/bd_7849d794.ui> 
+file delete -force {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri}
+file delete -force {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri}
+export_ip_user_files -of_objects  [get_files {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/08_cpri_word_8b10b_decoder/Vivado/cpri_word_8b10b_decoder.srcs/sources_1/new/cpri_word_8b10b_decoder.v}}] -no_script -reset -force -quiet
+remove_files  {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/08_cpri_word_8b10b_decoder/Vivado/cpri_word_8b10b_decoder.srcs/sources_1/new/cpri_word_8b10b_decoder.v}}
+source {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/full_cpri.tcl}
+# namespace eval _tcl {
+# proc get_script_folder {} {
+#    set script_path [file normalize [info script]]
+#    set script_folder [file dirname $script_path]
+#    return $script_folder
+# }
+# }
+# variable script_folder
+# set script_folder [_tcl::get_script_folder]
+# set scripts_vivado_version 2022.2
+# set current_vivado_version [version -short]
+# if { [string first $scripts_vivado_version $current_vivado_version] == -1 } {
+#    puts ""
+#    catch {common::send_gid_msg -ssname BD::TCL -id 2041 -severity "ERROR" "This script was generated using Vivado <$scripts_vivado_version> and is being run in <$current_vivado_version> of Vivado. Please run the script in Vivado <$scripts_vivado_version> then open the design in Vivado <$current_vivado_version>. Upgrade the design by running \"Tools => Report => Report IP Status...\", then run write_bd_tcl to create an updated script."}
+# 
+#    return 1
+# }
+# set list_projs [get_projects -quiet]
+# if { $list_projs eq "" } {
+#    create_project project_1 myproj -part xck26-sfvc784-2LV-c
+#    set_property BOARD_PART xilinx.com:kr260_som:part0:1.1 [current_project]
+# }
+# variable design_name
+# set design_name full_cpri
+# set errMsg ""
+# set nRet 0
+# set cur_design [current_bd_design -quiet]
+# set list_cells [get_bd_cells -quiet]
+# if { ${design_name} eq "" } {
+#    # USE CASES:
+#    #    1) Design_name not set
+# 
+#    set errMsg "Please set the variable <design_name> to a non-empty value."
+#    set nRet 1
+# 
+# } elseif { ${cur_design} ne "" && ${list_cells} eq "" } {
+#    # USE CASES:
+#    #    2): Current design opened AND is empty AND names same.
+#    #    3): Current design opened AND is empty AND names diff; design_name NOT in project.
+#    #    4): Current design opened AND is empty AND names diff; design_name exists in project.
+# 
+#    if { $cur_design ne $design_name } {
+#       common::send_gid_msg -ssname BD::TCL -id 2001 -severity "INFO" "Changing value of <design_name> from <$design_name> to <$cur_design> since current design is empty."
+#       set design_name [get_property NAME $cur_design]
+#    }
+#    common::send_gid_msg -ssname BD::TCL -id 2002 -severity "INFO" "Constructing design in IPI design <$cur_design>..."
+# 
+# } elseif { ${cur_design} ne "" && $list_cells ne "" && $cur_design eq $design_name } {
+#    # USE CASES:
+#    #    5) Current design opened AND has components AND same names.
+# 
+#    set errMsg "Design <$design_name> already exists in your project, please set the variable <design_name> to another value."
+#    set nRet 1
+# } elseif { [get_files -quiet ${design_name}.bd] ne "" } {
+#    # USE CASES: 
+#    #    6) Current opened design, has components, but diff names, design_name exists in project.
+#    #    7) No opened design, design_name exists in project.
+# 
+#    set errMsg "Design <$design_name> already exists in your project, please set the variable <design_name> to another value."
+#    set nRet 2
+# 
+# } else {
+#    # USE CASES:
+#    #    8) No opened design, design_name not in project.
+#    #    9) Current opened design, has components, but diff names, design_name not in project.
+# 
+#    common::send_gid_msg -ssname BD::TCL -id 2003 -severity "INFO" "Currently there is no design <$design_name> in project, so creating one..."
+# 
+#    create_bd_design $design_name
+# 
+#    common::send_gid_msg -ssname BD::TCL -id 2004 -severity "INFO" "Making design <$design_name> as current_bd_design."
+#    current_bd_design $design_name
+# 
+# }
+INFO: [BD::TCL 103-2003] Currently there is no design <full_cpri> in project, so creating one...
+Wrote  : <d:\FPGA\Vivaldo Project\INTERFACE\CPRI\09_full_cpri_tx_rx_intergration\gt_ultra_ex\gt_ultra_ex.srcs\sources_1\bd\full_cpri\full_cpri.bd> 
+INFO: [BD::TCL 103-2004] Making design <full_cpri> as current_bd_design.
+# common::send_gid_msg -ssname BD::TCL -id 2005 -severity "INFO" "Currently the variable <design_name> is equal to \"$design_name\"."
+INFO: [BD::TCL 103-2005] Currently the variable <design_name> is equal to "full_cpri".
+# if { $nRet != 0 } {
+#    catch {common::send_gid_msg -ssname BD::TCL -id 2006 -severity "ERROR" $errMsg}
+#    return $nRet
+# }
+# set bCheckIPsPassed 1
+# set bCheckIPs 1
+# if { $bCheckIPs == 1 } {
+#    set list_check_ips "\ 
+# xilinx.com:ip:clk_wiz:6.0\
+# xilinx.com:ip:system_ila:1.1\
+# xilinx.com:ip:util_vector_logic:2.0\
+# "
+# 
+#    set list_ips_missing ""
+#    common::send_gid_msg -ssname BD::TCL -id 2011 -severity "INFO" "Checking if the following IPs exist in the project's IP catalog: $list_check_ips ."
+# 
+#    foreach ip_vlnv $list_check_ips {
+#       set ip_obj [get_ipdefs -all $ip_vlnv]
+#       if { $ip_obj eq "" } {
+#          lappend list_ips_missing $ip_vlnv
+#       }
+#    }
+# 
+#    if { $list_ips_missing ne "" } {
+#       catch {common::send_gid_msg -ssname BD::TCL -id 2012 -severity "ERROR" "The following IPs are not found in the IP Catalog:\n  $list_ips_missing\n\nResolution: Please add the repository containing the IP(s) to the project." }
+#       set bCheckIPsPassed 0
+#    }
+# 
+# }
+INFO: [BD::TCL 103-2011] Checking if the following IPs exist in the project's IP catalog:  
+xilinx.com:ip:clk_wiz:6.0 xilinx.com:ip:system_ila:1.1 xilinx.com:ip:util_vector_logic:2.0  .
+# set bCheckModules 1
+# if { $bCheckModules == 1 } {
+#    set list_check_mods "\ 
+# cpri_fra_gen\
+# cpri_fra_re\
+# cpri_rd_state\
+# cpri_rd_state\
+# cpri_rx_80to160\
+# cpri_tx_160to80\
+# cpri_word_8b10b_decoder\
+# cpri_word_8b10b_encoder\
+# "
+# 
+#    set list_mods_missing ""
+#    common::send_gid_msg -ssname BD::TCL -id 2020 -severity "INFO" "Checking if the following modules exist in the project's sources: $list_check_mods ."
+# 
+#    foreach mod_vlnv $list_check_mods {
+#       if { [can_resolve_reference $mod_vlnv] == 0 } {
+#          lappend list_mods_missing $mod_vlnv
+#       }
+#    }
+# 
+#    if { $list_mods_missing ne "" } {
+#       catch {common::send_gid_msg -ssname BD::TCL -id 2021 -severity "ERROR" "The following module(s) are not found in the project: $list_mods_missing" }
+#       common::send_gid_msg -ssname BD::TCL -id 2022 -severity "INFO" "Please add source files for the missing module(s) above."
+#       set bCheckIPsPassed 0
+#    }
+# }
+INFO: [BD::TCL 103-2020] Checking if the following modules exist in the project's sources:  
+cpri_fra_gen cpri_fra_re cpri_rd_state cpri_rd_state cpri_rx_80to160 cpri_tx_160to80 cpri_word_8b10b_decoder cpri_word_8b10b_encoder  .
+# if { $bCheckIPsPassed != 1 } {
+#   common::send_gid_msg -ssname BD::TCL -id 2023 -severity "WARNING" "Will not continue with creation of design due to the error(s) above."
+#   return 3
+# }
+# proc create_root_design { parentCell } {
+# 
+#   variable script_folder
+#   variable design_name
+# 
+#   if { $parentCell eq "" } {
+#      set parentCell [get_bd_cells /]
+#   }
+# 
+#   # Get object for parentCell
+#   set parentObj [get_bd_cells $parentCell]
+#   if { $parentObj == "" } {
+#      catch {common::send_gid_msg -ssname BD::TCL -id 2090 -severity "ERROR" "Unable to find parent cell <$parentCell>!"}
+#      return
+#   }
+# 
+#   # Make sure parentObj is hier blk
+#   set parentType [get_property TYPE $parentObj]
+#   if { $parentType ne "hier" } {
+#      catch {common::send_gid_msg -ssname BD::TCL -id 2091 -severity "ERROR" "Parent <$parentObj> has TYPE = <$parentType>. Expected to be <hier>."}
+#      return
+#   }
+# 
+#   # Save current instance; Restore later
+#   set oldCurInst [current_bd_instance .]
+# 
+#   # Set parent object as current
+#   current_bd_instance $parentObj
+# 
+# 
+#   # Create interface ports
+# 
+#   # Create ports
+#   set clk_12288_rx [ create_bd_port -dir I -type clk -freq_hz 122880000 clk_12288_rx ]
+#   set clk_12288_tx [ create_bd_port -dir I -type clk -freq_hz 122880000 clk_12288_tx ]
+#   set data_in [ create_bd_port -dir I -from 79 -to 0 data_in ]
+#   set data_out [ create_bd_port -dir O -from 79 -to 0 -type data data_out ]
+#   set data_valid_in [ create_bd_port -dir I data_valid_in ]
+#   set data_valid_out [ create_bd_port -dir O data_valid_out ]
+#   set gtx_rx_ready [ create_bd_port -dir I gtx_rx_ready ]
+#   set rst_n [ create_bd_port -dir I -type rst rst_n ]
+# 
+#   # Create instance: clk_wiz_0, and set properties
+#   set clk_wiz_0 [ create_bd_cell -type ip -vlnv xilinx.com:ip:clk_wiz:6.0 clk_wiz_0 ]
+#   set_property -dict [list \
+#     CONFIG.CLKIN1_JITTER_PS {81.38} \
+#     CONFIG.CLKOUT1_JITTER {123.091} \
+#     CONFIG.CLKOUT1_PHASE_ERROR {85.536} \
+#     CONFIG.CLKOUT1_REQUESTED_OUT_FREQ {61.44} \
+#     CONFIG.MMCM_CLKFBOUT_MULT_F {9.750} \
+#     CONFIG.MMCM_CLKIN1_PERIOD {8.138} \
+#     CONFIG.MMCM_CLKOUT0_DIVIDE_F {19.500} \
+#     CONFIG.MMCM_DIVCLK_DIVIDE {1} \
+#     CONFIG.PRIM_IN_FREQ {122.88} \
+#     CONFIG.USE_LOCKED {false} \
+#     CONFIG.USE_RESET {false} \
+#   ] $clk_wiz_0
+# 
+# 
+#   # Create instance: clk_wiz_1, and set properties
+#   set clk_wiz_1 [ create_bd_cell -type ip -vlnv xilinx.com:ip:clk_wiz:6.0 clk_wiz_1 ]
+#   set_property -dict [list \
+#     CONFIG.CLKIN1_JITTER_PS {81.38} \
+#     CONFIG.CLKOUT1_JITTER {123.091} \
+#     CONFIG.CLKOUT1_PHASE_ERROR {85.536} \
+#     CONFIG.CLKOUT1_REQUESTED_OUT_FREQ {61.44} \
+#     CONFIG.MMCM_CLKFBOUT_MULT_F {9.750} \
+#     CONFIG.MMCM_CLKIN1_PERIOD {8.138} \
+#     CONFIG.MMCM_CLKOUT0_DIVIDE_F {19.500} \
+#     CONFIG.MMCM_DIVCLK_DIVIDE {1} \
+#     CONFIG.PRIM_IN_FREQ {122.88} \
+#     CONFIG.USE_LOCKED {false} \
+#     CONFIG.USE_RESET {false} \
+#   ] $clk_wiz_1
+# 
+# 
+#   # Create instance: cpri_fra_gen_0, and set properties
+#   set block_name cpri_fra_gen
+#   set block_cell_name cpri_fra_gen_0
+#   if { [catch {set cpri_fra_gen_0 [create_bd_cell -type module -reference $block_name $block_cell_name] } errmsg] } {
+#      catch {common::send_gid_msg -ssname BD::TCL -id 2095 -severity "ERROR" "Unable to add referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
+#      return 1
+#    } elseif { $cpri_fra_gen_0 eq "" } {
+#      catch {common::send_gid_msg -ssname BD::TCL -id 2096 -severity "ERROR" "Unable to referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
+#      return 1
+#    }
+#   
+#   # Create instance: cpri_fra_re_0, and set properties
+#   set block_name cpri_fra_re
+#   set block_cell_name cpri_fra_re_0
+#   if { [catch {set cpri_fra_re_0 [create_bd_cell -type module -reference $block_name $block_cell_name] } errmsg] } {
+#      catch {common::send_gid_msg -ssname BD::TCL -id 2095 -severity "ERROR" "Unable to add referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
+#      return 1
+#    } elseif { $cpri_fra_re_0 eq "" } {
+#      catch {common::send_gid_msg -ssname BD::TCL -id 2096 -severity "ERROR" "Unable to referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
+#      return 1
+#    }
+#   
+#   # Create instance: cpri_rd_state_0, and set properties
+#   set block_name cpri_rd_state
+#   set block_cell_name cpri_rd_state_0
+#   if { [catch {set cpri_rd_state_0 [create_bd_cell -type module -reference $block_name $block_cell_name] } errmsg] } {
+#      catch {common::send_gid_msg -ssname BD::TCL -id 2095 -severity "ERROR" "Unable to add referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
+#      return 1
+#    } elseif { $cpri_rd_state_0 eq "" } {
+#      catch {common::send_gid_msg -ssname BD::TCL -id 2096 -severity "ERROR" "Unable to referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
+#      return 1
+#    }
+#   
+#   # Create instance: cpri_rd_state_1, and set properties
+#   set block_name cpri_rd_state
+#   set block_cell_name cpri_rd_state_1
+#   if { [catch {set cpri_rd_state_1 [create_bd_cell -type module -reference $block_name $block_cell_name] } errmsg] } {
+#      catch {common::send_gid_msg -ssname BD::TCL -id 2095 -severity "ERROR" "Unable to add referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
+#      return 1
+#    } elseif { $cpri_rd_state_1 eq "" } {
+#      catch {common::send_gid_msg -ssname BD::TCL -id 2096 -severity "ERROR" "Unable to referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
+#      return 1
+#    }
+#   
+#   # Create instance: cpri_rx_80to160_0, and set properties
+#   set block_name cpri_rx_80to160
+#   set block_cell_name cpri_rx_80to160_0
+#   if { [catch {set cpri_rx_80to160_0 [create_bd_cell -type module -reference $block_name $block_cell_name] } errmsg] } {
+#      catch {common::send_gid_msg -ssname BD::TCL -id 2095 -severity "ERROR" "Unable to add referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
+#      return 1
+#    } elseif { $cpri_rx_80to160_0 eq "" } {
+#      catch {common::send_gid_msg -ssname BD::TCL -id 2096 -severity "ERROR" "Unable to referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
+#      return 1
+#    }
+#   
+#   # Create instance: cpri_tx_160to80_0, and set properties
+#   set block_name cpri_tx_160to80
+#   set block_cell_name cpri_tx_160to80_0
+#   if { [catch {set cpri_tx_160to80_0 [create_bd_cell -type module -reference $block_name $block_cell_name] } errmsg] } {
+#      catch {common::send_gid_msg -ssname BD::TCL -id 2095 -severity "ERROR" "Unable to add referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
+#      return 1
+#    } elseif { $cpri_tx_160to80_0 eq "" } {
+#      catch {common::send_gid_msg -ssname BD::TCL -id 2096 -severity "ERROR" "Unable to referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
+#      return 1
+#    }
+#   
+#   # Create instance: cpri_word_8b10b_deco_0, and set properties
+#   set block_name cpri_word_8b10b_decoder
+#   set block_cell_name cpri_word_8b10b_deco_0
+#   if { [catch {set cpri_word_8b10b_deco_0 [create_bd_cell -type module -reference $block_name $block_cell_name] } errmsg] } {
+#      catch {common::send_gid_msg -ssname BD::TCL -id 2095 -severity "ERROR" "Unable to add referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
+#      return 1
+#    } elseif { $cpri_word_8b10b_deco_0 eq "" } {
+#      catch {common::send_gid_msg -ssname BD::TCL -id 2096 -severity "ERROR" "Unable to referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
+#      return 1
+#    }
+#   
+#   # Create instance: cpri_word_8b10b_enco_0, and set properties
+#   set block_name cpri_word_8b10b_encoder
+#   set block_cell_name cpri_word_8b10b_enco_0
+#   if { [catch {set cpri_word_8b10b_enco_0 [create_bd_cell -type module -reference $block_name $block_cell_name] } errmsg] } {
+#      catch {common::send_gid_msg -ssname BD::TCL -id 2095 -severity "ERROR" "Unable to add referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
+#      return 1
+#    } elseif { $cpri_word_8b10b_enco_0 eq "" } {
+#      catch {common::send_gid_msg -ssname BD::TCL -id 2096 -severity "ERROR" "Unable to referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
+#      return 1
+#    }
+#   
+#   # Create instance: system_ila_0, and set properties
+#   set system_ila_0 [ create_bd_cell -type ip -vlnv xilinx.com:ip:system_ila:1.1 system_ila_0 ]
+#   set_property -dict [list \
+#     CONFIG.C_MON_TYPE {NATIVE} \
+#     CONFIG.C_NUM_OF_PROBES {14} \
+#   ] $system_ila_0
+# 
+# 
+#   # Create instance: util_vector_logic_0, and set properties
+#   set util_vector_logic_0 [ create_bd_cell -type ip -vlnv xilinx.com:ip:util_vector_logic:2.0 util_vector_logic_0 ]
+#   set_property CONFIG.C_SIZE {1} $util_vector_logic_0
+# 
+# 
+#   # Create port connections
+#   connect_bd_net -net Net [get_bd_ports gtx_rx_ready] [get_bd_pins cpri_fra_gen_0/tx_ready] [get_bd_pins util_vector_logic_0/Op2]
+#   connect_bd_net -net clk_12288_1 [get_bd_ports clk_12288_rx] [get_bd_pins clk_wiz_0/clk_in1] [get_bd_pins cpri_rx_80to160_0/clk_80]
+#   connect_bd_net -net clk_12288_rx_1 [get_bd_ports clk_12288_tx] [get_bd_pins clk_wiz_1/clk_in1] [get_bd_pins cpri_tx_160to80_0/clk_80]
+#   connect_bd_net -net clk_wiz_0_clk_out1 [get_bd_pins clk_wiz_0/clk_out1] [get_bd_pins cpri_fra_re_0/clk] [get_bd_pins cpri_rd_state_0/clk] [get_bd_pins cpri_rd_state_1/clk] [get_bd_pins cpri_rx_80to160_0/clk_160] [get_bd_pins system_ila_0/clk]
+#   connect_bd_net -net clk_wiz_1_clk_out1 [get_bd_pins clk_wiz_1/clk_out1] [get_bd_pins cpri_fra_gen_0/clk] [get_bd_pins cpri_tx_160to80_0/clk_160]
+#   connect_bd_net -net cpri_fra_gen_0_tx_k_char [get_bd_pins cpri_fra_gen_0/tx_k_char] [get_bd_pins cpri_word_8b10b_enco_0/k_char]
+#   connect_bd_net -net cpri_fra_gen_0_tx_valid [get_bd_pins cpri_fra_gen_0/tx_valid] [get_bd_pins cpri_tx_160to80_0/data_valid] [get_bd_pins util_vector_logic_0/Op1]
+#   connect_bd_net -net cpri_fra_gen_0_tx_word [get_bd_pins cpri_fra_gen_0/tx_word] [get_bd_pins cpri_word_8b10b_enco_0/data_in]
+#   connect_bd_net -net cpri_fra_re_0_frame_error_count [get_bd_pins cpri_fra_re_0/frame_error_count] [get_bd_pins system_ila_0/probe13]
+#   connect_bd_net -net cpri_fra_re_0_i0 [get_bd_pins cpri_fra_re_0/i0] [get_bd_pins system_ila_0/probe5]
+#   connect_bd_net -net cpri_fra_re_0_i1 [get_bd_pins cpri_fra_re_0/i1] [get_bd_pins system_ila_0/probe7]
+#   connect_bd_net -net cpri_fra_re_0_i2 [get_bd_pins cpri_fra_re_0/i2] [get_bd_pins system_ila_0/probe9]
+#   connect_bd_net -net cpri_fra_re_0_i3 [get_bd_pins cpri_fra_re_0/i3] [get_bd_pins system_ila_0/probe11]
+#   connect_bd_net -net cpri_fra_re_0_iq_valid [get_bd_pins cpri_fra_re_0/iq_valid] [get_bd_pins system_ila_0/probe4]
+#   connect_bd_net -net cpri_fra_re_0_q0 [get_bd_pins cpri_fra_re_0/q0] [get_bd_pins system_ila_0/probe6]
+#   connect_bd_net -net cpri_fra_re_0_q1 [get_bd_pins cpri_fra_re_0/q1] [get_bd_pins system_ila_0/probe8]
+#   connect_bd_net -net cpri_fra_re_0_q2 [get_bd_pins cpri_fra_re_0/q2] [get_bd_pins system_ila_0/probe10]
+#   connect_bd_net -net cpri_fra_re_0_q3 [get_bd_pins cpri_fra_re_0/q3] [get_bd_pins system_ila_0/probe12]
+#   connect_bd_net -net cpri_fra_re_0_rx_w_index [get_bd_pins cpri_fra_re_0/rx_w_index] [get_bd_pins system_ila_0/probe1]
+#   connect_bd_net -net cpri_fra_re_0_rx_x_index [get_bd_pins cpri_fra_re_0/rx_x_index] [get_bd_pins system_ila_0/probe2]
+#   connect_bd_net -net cpri_fra_re_0_rx_z_index [get_bd_pins cpri_fra_re_0/rx_z_index] [get_bd_pins system_ila_0/probe3]
+#   connect_bd_net -net cpri_fra_re_0_sync_locked [get_bd_pins cpri_fra_re_0/sync_locked] [get_bd_pins system_ila_0/probe0]
+#   connect_bd_net -net cpri_rd_state_0_rd_state [get_bd_pins cpri_rd_state_0/rd_state] [get_bd_pins cpri_word_8b10b_enco_0/rd_in]
+#   connect_bd_net -net cpri_rd_state_1_rd_state [get_bd_pins cpri_rd_state_1/rd_state] [get_bd_pins cpri_word_8b10b_deco_0/rd_in]
+#   connect_bd_net -net cpri_rx_80to160_0_data_out [get_bd_pins cpri_rx_80to160_0/data_out] [get_bd_pins cpri_word_8b10b_deco_0/code_in]
+#   connect_bd_net -net cpri_rx_80to160_0_data_valid [get_bd_pins cpri_fra_re_0/rx_valid] [get_bd_pins cpri_rd_state_1/advance] [get_bd_pins cpri_rx_80to160_0/data_valid]
+#   connect_bd_net -net cpri_tx_160to80_0_data_out [get_bd_ports data_out] [get_bd_pins cpri_tx_160to80_0/data_out]
+#   connect_bd_net -net cpri_tx_160to80_0_data_valid_out [get_bd_ports data_valid_out] [get_bd_pins cpri_tx_160to80_0/data_valid_out]
+#   connect_bd_net -net cpri_word_8b10b_deco_0_data_out [get_bd_pins cpri_fra_re_0/rx_word] [get_bd_pins cpri_word_8b10b_deco_0/data_out]
+#   connect_bd_net -net cpri_word_8b10b_deco_0_rd_out [get_bd_pins cpri_rd_state_1/rd_next] [get_bd_pins cpri_word_8b10b_deco_0/rd_out]
+#   connect_bd_net -net cpri_word_8b10b_enco_0_code_out [get_bd_pins cpri_tx_160to80_0/data_in] [get_bd_pins cpri_word_8b10b_enco_0/code_out]
+#   connect_bd_net -net cpri_word_8b10b_enco_0_rd_out [get_bd_pins cpri_rd_state_0/rd_next] [get_bd_pins cpri_word_8b10b_enco_0/rd_out]
+#   connect_bd_net -net data_in_1 [get_bd_ports data_in] [get_bd_pins cpri_rx_80to160_0/data_in]
+#   connect_bd_net -net data_valid_in_1 [get_bd_ports data_valid_in] [get_bd_pins cpri_rx_80to160_0/data_valid_in]
+#   connect_bd_net -net rst_n_1 [get_bd_ports rst_n] [get_bd_pins cpri_fra_gen_0/rst_n] [get_bd_pins cpri_fra_re_0/rst_n] [get_bd_pins cpri_rd_state_0/rst_n] [get_bd_pins cpri_rd_state_1/rst_n] [get_bd_pins cpri_rx_80to160_0/rst_n] [get_bd_pins cpri_tx_160to80_0/rst_n]
+#   connect_bd_net -net util_vector_logic_0_Res [get_bd_pins cpri_rd_state_0/advance] [get_bd_pins util_vector_logic_0/Res]
+# 
+#   # Create address segments
+# 
+# 
+#   # Restore current instance
+#   current_bd_instance $oldCurInst
+# 
+#   validate_bd_design
+#   save_bd_design
+# }
+# create_root_design ""
+INFO: [Ipptcl 7-1463] No Compatible Board Interface found. Board Tab not created in customize GUI
+INFO: [Ipptcl 7-1463] No Compatible Board Interface found. Board Tab not created in customize GUI
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+WARNING: [IP_Flow 19-3157] Bus Interface 'rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'rst_n' is not *resetn - please double check the POLARITY setting.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+WARNING: [IP_Flow 19-3157] Bus Interface 'rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'rst_n' is not *resetn - please double check the POLARITY setting.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+WARNING: [IP_Flow 19-3157] Bus Interface 'rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'rst_n' is not *resetn - please double check the POLARITY setting.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+WARNING: [IP_Flow 19-3157] Bus Interface 'rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'rst_n' is not *resetn - please double check the POLARITY setting.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-5107] Inferred bus interface 'rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+WARNING: [IP_Flow 19-3157] Bus Interface 'rst_n': Bus parameter POLARITY is ACTIVE_LOW but port 'rst_n' is not *resetn - please double check the POLARITY setting.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_1 clk_wiz propagate
+Wrote  : <d:\FPGA\Vivaldo Project\INTERFACE\CPRI\09_full_cpri_tx_rx_intergration\gt_ultra_ex\gt_ultra_ex.srcs\sources_1\bd\full_cpri\full_cpri.bd> 
+Wrote  : <d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri/ui/bd_7849d794.ui> 
+update_compile_order -fileset sources_1
+regenerate_bd_layout
+validate_bd_design -force
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_1 clk_wiz propagate
+make_wrapper -files [get_files {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri/full_cpri.bd}}] -top
+INFO: [BD 41-1662] The design 'full_cpri.bd' is already validated. Therefore parameter propagation will not be re-run.
+Wrote  : <d:\FPGA\Vivaldo Project\INTERFACE\CPRI\09_full_cpri_tx_rx_intergration\gt_ultra_ex\gt_ultra_ex.srcs\sources_1\bd\full_cpri\full_cpri.bd> 
+Wrote  : <d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri/ui/bd_7849d794.ui> 
+Verilog Output written to : d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/synth/full_cpri.v
+Verilog Output written to : d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/sim/full_cpri.v
+Verilog Output written to : d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/hdl/full_cpri_wrapper.v
+add_files -norecurse {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/hdl/full_cpri_wrapper.v}}
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+INFO: [Ipptcl 7-1463] No Compatible Board Interface found. Board Tab not created in customize GUI
+create_ip -name clk_wiz -vendor xilinx.com -library ip -version 6.0 -module_name clk_wiz_0
+INFO: [Ipptcl 7-1463] No Compatible Board Interface found. Board Tab not created in customize GUI
+set_property -dict [list \
+  CONFIG.CLKIN1_JITTER_PS {400.0} \
+  CONFIG.CLKOUT1_JITTER {190.517} \
+  CONFIG.CLKOUT1_PHASE_ERROR {222.305} \
+  CONFIG.MMCM_CLKFBOUT_MULT_F {48.000} \
+  CONFIG.MMCM_CLKIN1_PERIOD {40.000} \
+  CONFIG.MMCM_CLKIN2_PERIOD {10.0} \
+  CONFIG.PRIM_IN_FREQ {25} \
+  CONFIG.USE_LOCKED {false} \
+  CONFIG.USE_RESET {false} \
+] [get_ips clk_wiz_0]
+generate_target {instantiation_template} [get_files {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci}}]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'...
+set_property generate_synth_checkpoint false [get_files  {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci}}]
+generate_target all [get_files  {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci}}]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_0'...
+export_ip_user_files -of_objects [get_files {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci}}] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci}}] -directory {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.ip_user_files/sim_scripts} -ip_user_files_dir {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.ip_user_files} -ipstatic_source_dir {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.ip_user_files/ipstatic} -lib_map_path [list {modelsim=d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/modelsim} {questa=d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/questa} {riviera=d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/riviera} {activehdl=d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+update_compile_order -fileset sources_1
+open_bd_design {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri/full_cpri.bd}
+export_ip_user_files -of_objects  [get_files {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci}}] -no_script -reset -force -quiet
+remove_files  {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci}}
+file delete -force {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/clk_wiz_0}
+file delete -force {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_0}
+INFO: [Ipptcl 7-1463] No Compatible Board Interface found. Board Tab not created in customize GUI
+create_ip -name clk_wiz -vendor xilinx.com -library ip -version 6.0 -module_name clk_wiz_100mhz
+INFO: [Ipptcl 7-1463] No Compatible Board Interface found. Board Tab not created in customize GUI
+set_property -dict [list \
+  CONFIG.CLKIN1_JITTER_PS {400.0} \
+  CONFIG.CLKOUT1_JITTER {190.517} \
+  CONFIG.CLKOUT1_PHASE_ERROR {222.305} \
+  CONFIG.Component_Name {clk_wiz_100mhz} \
+  CONFIG.MMCM_CLKFBOUT_MULT_F {48.000} \
+  CONFIG.MMCM_CLKIN1_PERIOD {40.000} \
+  CONFIG.MMCM_CLKIN2_PERIOD {10.0} \
+  CONFIG.PRIM_IN_FREQ {25} \
+  CONFIG.USE_LOCKED {false} \
+  CONFIG.USE_RESET {false} \
+] [get_ips clk_wiz_100mhz]
+WARNING: [Vivado 12-3523] Attempt to change 'Component_Name' from 'clk_wiz_100mhz' to 'clk_wiz_100mhz' is not allowed and is ignored.
+generate_target {instantiation_template} [get_files {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz.xci}}]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_100mhz'...
+set_property generate_synth_checkpoint false [get_files  {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz.xci}}]
+generate_target all [get_files  {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz.xci}}]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'clk_wiz_100mhz'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'clk_wiz_100mhz'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'clk_wiz_100mhz'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'clk_wiz_100mhz'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'clk_wiz_100mhz'...
+export_ip_user_files -of_objects [get_files {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz.xci}}] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz.xci}}] -directory {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.ip_user_files/sim_scripts} -ip_user_files_dir {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.ip_user_files} -ipstatic_source_dir {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.ip_user_files/ipstatic} -lib_map_path [list {modelsim=d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/modelsim} {questa=d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/questa} {riviera=d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/riviera} {activehdl=d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: gt_ultra_vio_0
+INFO: [BD 41-1029] Generation completed for the IP Integrator block clk_wiz_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block clk_wiz_1 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block cpri_fra_gen_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block cpri_fra_re_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block cpri_rd_state_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block cpri_rd_state_1 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block cpri_rx_80to160_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block cpri_tx_160to80_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block cpri_word_8b10b_deco_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block cpri_word_8b10b_enco_0 .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'd:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_0/full_cpri_system_ila_0_0_ooc.xdc'
+Exporting to file d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_0/bd_0/hw_handoff/full_cpri_system_ila_0_0.hwh
+Generated Hardware Definition File d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_0/bd_0/synth/full_cpri_system_ila_0_0.hwdef
+INFO: [BD 41-1029] Generation completed for the IP Integrator block system_ila_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block util_vector_logic_0 .
+INFO: [IP_Flow 19-6930] IPCACHE: runCacheChecks() number of threads = 8
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP full_cpri_clk_wiz_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP full_cpri_clk_wiz_1_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP full_cpri_cpri_fra_gen_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP full_cpri_cpri_fra_re_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP full_cpri_cpri_rd_state_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP full_cpri_cpri_rd_state_1_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP full_cpri_cpri_rx_80to160_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP full_cpri_cpri_tx_160to80_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP full_cpri_cpri_word_8b10b_deco_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP full_cpri_cpri_word_8b10b_enco_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP full_cpri_system_ila_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP full_cpri_util_vector_logic_0_0
+INFO: [IP_Flow 19-8020] IPCACHE: runCacheChecks() calling threadPool finishWork()
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: full_cpri_clk_wiz_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: full_cpri_clk_wiz_1_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: full_cpri_system_ila_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: full_cpri_util_vector_logic_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: full_cpri_cpri_fra_gen_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: full_cpri_cpri_fra_re_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: full_cpri_cpri_rd_state_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: full_cpri_cpri_rd_state_1_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: full_cpri_cpri_rx_80to160_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: full_cpri_cpri_tx_160to80_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: full_cpri_cpri_word_8b10b_deco_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: full_cpri_cpri_word_8b10b_enco_0_0
+[Wed Nov 11 11:03:55 2026] Launched gt_ultra_vio_0_synth_1, full_cpri_system_ila_0_0_synth_1, full_cpri_util_vector_logic_0_0_synth_1, full_cpri_cpri_word_8b10b_enco_0_0_synth_1, full_cpri_clk_wiz_1_0_synth_1, full_cpri_cpri_tx_160to80_0_0_synth_1, full_cpri_clk_wiz_0_0_synth_1, full_cpri_cpri_fra_gen_0_0_synth_1, full_cpri_cpri_rd_state_0_0_synth_1, full_cpri_cpri_rd_state_1_0_synth_1, full_cpri_cpri_rx_80to160_0_0_synth_1, full_cpri_cpri_fra_re_0_0_synth_1, full_cpri_cpri_word_8b10b_deco_0_0_synth_1, synth_1...
+Run output will be captured here:
+gt_ultra_vio_0_synth_1: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/gt_ultra_vio_0_synth_1/runme.log
+full_cpri_system_ila_0_0_synth_1: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/full_cpri_system_ila_0_0_synth_1/runme.log
+full_cpri_util_vector_logic_0_0_synth_1: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/full_cpri_util_vector_logic_0_0_synth_1/runme.log
+full_cpri_cpri_word_8b10b_enco_0_0_synth_1: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/full_cpri_cpri_word_8b10b_enco_0_0_synth_1/runme.log
+full_cpri_clk_wiz_1_0_synth_1: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/full_cpri_clk_wiz_1_0_synth_1/runme.log
+full_cpri_cpri_tx_160to80_0_0_synth_1: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/full_cpri_cpri_tx_160to80_0_0_synth_1/runme.log
+full_cpri_clk_wiz_0_0_synth_1: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/full_cpri_clk_wiz_0_0_synth_1/runme.log
+full_cpri_cpri_fra_gen_0_0_synth_1: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/full_cpri_cpri_fra_gen_0_0_synth_1/runme.log
+full_cpri_cpri_rd_state_0_0_synth_1: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/full_cpri_cpri_rd_state_0_0_synth_1/runme.log
+full_cpri_cpri_rd_state_1_0_synth_1: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/full_cpri_cpri_rd_state_1_0_synth_1/runme.log
+full_cpri_cpri_rx_80to160_0_0_synth_1: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/full_cpri_cpri_rx_80to160_0_0_synth_1/runme.log
+full_cpri_cpri_fra_re_0_0_synth_1: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/full_cpri_cpri_fra_re_0_0_synth_1/runme.log
+full_cpri_cpri_word_8b10b_deco_0_0_synth_1: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/full_cpri_cpri_word_8b10b_deco_0_0_synth_1/runme.log
+synth_1: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/runme.log
+[Wed Nov 11 11:03:58 2026] Launched impl_1...
+Run output will be captured here: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/impl_1/runme.log
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1
+
+update_compile_order -fileset sources_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Wed Nov 11 11:19:48 2026] Launched synth_1...
+Run output will be captured here: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/runme.log
+[Wed Nov 11 11:19:48 2026] Launched impl_1...
+Run output will be captured here: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/impl_1/runme.log
+reset_run impl_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Wed Nov 11 13:06:31 2026] Launched impl_1...
+Run output will be captured here: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/impl_1/runme.log
+reset_run impl_1
+reset_run synth_1
+INFO: [Project 1-1160] Copying file d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/gt_ultra_example_top.dcp to d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Wed Nov 11 13:57:29 2026] Launched synth_1...
+Run output will be captured here: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/runme.log
+[Wed Nov 11 13:57:29 2026] Launched impl_1...
+Run output will be captured here: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/impl_1/runme.log
+reset_run impl_1
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/utils_1/imports/synth_1/gt_ultra_example_top.dcp with file d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/gt_ultra_example_top.dcp
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Wed Nov 11 14:01:32 2026] Launched synth_1...
+Run output will be captured here: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/runme.log
+[Wed Nov 11 14:01:32 2026] Launched impl_1...
+Run output will be captured here: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/impl_1/runme.log
+reset_run impl_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Nov 11 20:19:42 2026...

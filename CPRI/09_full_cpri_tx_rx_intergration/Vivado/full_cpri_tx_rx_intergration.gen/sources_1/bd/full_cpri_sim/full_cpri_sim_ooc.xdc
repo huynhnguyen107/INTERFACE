@@ -6,7 +6,7 @@
 # This constraints file is not used in normal top-down synthesis (default flow
 # of Vivado)
 ################################################################################
-create_clock -name clk_12288_rx -period 8.138 [get_ports clk_12288_rx]
 create_clock -name clk_12288_tx -period 8.138 [get_ports clk_12288_tx]
+create_clock -name clk_12288_rx -period 8.138 [get_ports clk_12288_rx]
 
 ################################################################################

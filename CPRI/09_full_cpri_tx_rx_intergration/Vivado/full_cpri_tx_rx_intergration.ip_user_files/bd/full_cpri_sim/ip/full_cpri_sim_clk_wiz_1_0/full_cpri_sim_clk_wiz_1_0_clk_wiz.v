@@ -61,7 +61,7 @@
 //----------------------------------------------------------------------------
 // Input Clock   Freq (MHz)    Input Jitter (UI)
 //----------------------------------------------------------------------------
-// __primary__________122.88____________0.010
+// __primary_________122.880____________0.010
 
 `timescale 1ps/1ps
 
@@ -70,6 +70,9 @@ module full_cpri_sim_clk_wiz_1_0_clk_wiz
  (// Clock in ports
   // Clock out ports
   output        clk_out1,
+  // Status and control signals
+  input         reset,
+  output        locked,
   input         clk_in1
  );
   // Input buffering
@@ -116,6 +119,7 @@ wire clk_in2_full_cpri_sim_clk_wiz_1_0;
   wire        clkout6_unused;
   wire        clkfbstopped_unused;
   wire        clkinstopped_unused;
+  wire        reset_high;
 
 
   
@@ -177,8 +181,10 @@ wire clk_in2_full_cpri_sim_clk_wiz_1_0;
     .CLKINSTOPPED        (clkinstopped_unused),
     .CLKFBSTOPPED        (clkfbstopped_unused),
     .PWRDWN              (1'b0),
-    .RST                 (1'b0));
+    .RST                 (reset_high));
+  assign reset_high = reset; 
 
+  assign locked = locked_int;
 // Clock Monitor clock assigning
 //--------------------------------------
  // Output buffering

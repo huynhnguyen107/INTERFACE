@@ -55,8 +55,7 @@
 (* IP_DEFINITION_SOURCE = "module_ref" *)
 (* DowngradeIPIdentifiedWarnings = "yes" *)
 module full_cpri_sim_cpri_rx_80to160_0_0 (
-  clk_80,
-  clk_160,
+  clk,
   rst_n,
   data_in,
   data_valid_in,
@@ -64,8 +63,9 @@ module full_cpri_sim_cpri_rx_80to160_0_0 (
   data_valid
 );
 
-input wire clk_80;
-input wire clk_160;
+(* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, FREQ_HZ 122880000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN full_cpri_sim_clk_12288_rx, INSERT_VIP 0" *)
+(* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *)
+input wire clk;
 (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME rst_n, POLARITY ACTIVE_LOW, INSERT_VIP 0" *)
 (* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 rst_n RST" *)
 input wire rst_n;
@@ -75,8 +75,7 @@ output wire [159 : 0] data_out;
 output wire data_valid;
 
   cpri_rx_80to160 inst (
-    .clk_80(clk_80),
-    .clk_160(clk_160),
+    .clk(clk),
     .rst_n(rst_n),
     .data_in(data_in),
     .data_valid_in(data_valid_in),
