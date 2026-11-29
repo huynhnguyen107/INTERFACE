@@ -40,7 +40,7 @@ if { [string first $scripts_vivado_version $current_vivado_version] == -1 } {
 
 # The design that will be created by this Tcl script contains the following 
 # module references:
-# cpri_fra_gen, cpri_fra_re, cpri_rd_state, cpri_rd_state, cpri_rx_80to160, cpri_tx_160to80, cpri_word_8b10b_decoder, cpri_word_8b10b_encoder
+# cpri_fra_gen, cpri_fra_re, cpri_rd_state, cpri_rd_state, cpri_rx_80to160, cpri_tx_160to80, cpri_word_8b10b_decoder, cpri_word_8b10b_encoder, fifo_read_ctrl
 
 # Please add the sources of those modules before sourcing this Tcl script.
 
@@ -132,6 +132,7 @@ set bCheckIPs 1
 if { $bCheckIPs == 1 } {
    set list_check_ips "\ 
 xilinx.com:ip:clk_wiz:6.0\
+xilinx.com:ip:fifo_generator:13.2\
 xilinx.com:ip:system_ila:1.1\
 xilinx.com:ip:util_vector_logic:2.0\
 "
@@ -167,6 +168,7 @@ cpri_rx_80to160\
 cpri_tx_160to80\
 cpri_word_8b10b_decoder\
 cpri_word_8b10b_encoder\
+fifo_read_ctrl\
 "
 
    set list_mods_missing ""
@@ -362,6 +364,38 @@ proc create_root_design { parentCell } {
      return 1
    }
   
+  # Create instance: fifo_generator_0, and set properties
+  set fifo_generator_0 [ create_bd_cell -type ip -vlnv xilinx.com:ip:fifo_generator:13.2 fifo_generator_0 ]
+  set_property -dict [list \
+    CONFIG.Fifo_Implementation {Independent_Clocks_Builtin_FIFO} \
+    CONFIG.Input_Data_Width {160} \
+    CONFIG.Performance_Options {First_Word_Fall_Through} \
+  ] $fifo_generator_0
+
+
+  # Create instance: fifo_generator_1, and set properties
+  set fifo_generator_1 [ create_bd_cell -type ip -vlnv xilinx.com:ip:fifo_generator:13.2 fifo_generator_1 ]
+  set_property -dict [list \
+    CONFIG.Empty_Threshold_Assert_Value {6} \
+    CONFIG.Fifo_Implementation {Independent_Clocks_Builtin_FIFO} \
+    CONFIG.Input_Data_Width {160} \
+    CONFIG.Performance_Options {First_Word_Fall_Through} \
+    CONFIG.Programmable_Empty_Type {Single_Programmable_Empty_Threshold_Constant} \
+    CONFIG.Programmable_Full_Type {No_Programmable_Full_Threshold} \
+  ] $fifo_generator_1
+
+
+  # Create instance: fifo_read_ctrl_0, and set properties
+  set block_name fifo_read_ctrl
+  set block_cell_name fifo_read_ctrl_0
+  if { [catch {set fifo_read_ctrl_0 [create_bd_cell -type module -reference $block_name $block_cell_name] } errmsg] } {
+     catch {common::send_gid_msg -ssname BD::TCL -id 2095 -severity "ERROR" "Unable to add referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
+     return 1
+   } elseif { $fifo_read_ctrl_0 eq "" } {
+     catch {common::send_gid_msg -ssname BD::TCL -id 2096 -severity "ERROR" "Unable to referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
+     return 1
+   }
+  
   # Create instance: system_ila_0, and set properties
   set system_ila_0 [ create_bd_cell -type ip -vlnv xilinx.com:ip:system_ila:1.1 system_ila_0 ]
   set_property -dict [list \
@@ -375,14 +409,45 @@ proc create_root_design { parentCell } {
   set_property CONFIG.C_SIZE {1} $util_vector_logic_0
 
 
+  # Create instance: util_vector_logic_1, and set properties
+  set util_vector_logic_1 [ create_bd_cell -type ip -vlnv xilinx.com:ip:util_vector_logic:2.0 util_vector_logic_1 ]
+  set_property -dict [list \
+    CONFIG.C_OPERATION {not} \
+    CONFIG.C_SIZE {1} \
+  ] $util_vector_logic_1
+
+
+  # Create instance: util_vector_logic_3, and set properties
+  set util_vector_logic_3 [ create_bd_cell -type ip -vlnv xilinx.com:ip:util_vector_logic:2.0 util_vector_logic_3 ]
+  set_property -dict [list \
+    CONFIG.C_OPERATION {and} \
+    CONFIG.C_SIZE {1} \
+  ] $util_vector_logic_3
+
+
+  # Create instance: util_vector_logic_4, and set properties
+  set util_vector_logic_4 [ create_bd_cell -type ip -vlnv xilinx.com:ip:util_vector_logic:2.0 util_vector_logic_4 ]
+  set_property -dict [list \
+    CONFIG.C_OPERATION {not} \
+    CONFIG.C_SIZE {1} \
+  ] $util_vector_logic_4
+
+
+  # Create instance: util_vector_logic_5, and set properties
+  set util_vector_logic_5 [ create_bd_cell -type ip -vlnv xilinx.com:ip:util_vector_logic:2.0 util_vector_logic_5 ]
+  set_property -dict [list \
+    CONFIG.C_OPERATION {not} \
+    CONFIG.C_SIZE {1} \
+  ] $util_vector_logic_5
+
+
   # Create port connections
-  connect_bd_net -net Net [get_bd_ports gtx_rx_ready] [get_bd_pins cpri_fra_gen_0/tx_ready] [get_bd_pins util_vector_logic_0/Op2]
-  connect_bd_net -net clk_12288_1 [get_bd_ports clk_12288_rx] [get_bd_pins clk_wiz_0/clk_in1] [get_bd_pins cpri_rx_80to160_0/clk_80]
-  connect_bd_net -net clk_12288_rx_1 [get_bd_ports clk_12288_tx] [get_bd_pins clk_wiz_1/clk_in1] [get_bd_pins cpri_tx_160to80_0/clk_80]
-  connect_bd_net -net clk_wiz_0_clk_out1 [get_bd_pins clk_wiz_0/clk_out1] [get_bd_pins cpri_fra_re_0/clk] [get_bd_pins cpri_rd_state_0/clk] [get_bd_pins cpri_rd_state_1/clk] [get_bd_pins cpri_rx_80to160_0/clk_160] [get_bd_pins system_ila_0/clk]
-  connect_bd_net -net clk_wiz_1_clk_out1 [get_bd_pins clk_wiz_1/clk_out1] [get_bd_pins cpri_fra_gen_0/clk] [get_bd_pins cpri_tx_160to80_0/clk_160]
+  connect_bd_net -net clk_12288_1 [get_bd_ports clk_12288_rx] [get_bd_pins clk_wiz_0/clk_in1] [get_bd_pins cpri_rx_80to160_0/clk] [get_bd_pins fifo_generator_1/wr_clk]
+  connect_bd_net -net clk_12288_rx_1 [get_bd_ports clk_12288_tx] [get_bd_pins clk_wiz_1/clk_in1] [get_bd_pins cpri_tx_160to80_0/clk] [get_bd_pins fifo_generator_0/rd_clk]
+  connect_bd_net -net clk_wiz_0_clk_out1 [get_bd_pins clk_wiz_0/clk_out1] [get_bd_pins cpri_fra_re_0/clk] [get_bd_pins cpri_rd_state_0/clk] [get_bd_pins cpri_rd_state_1/clk] [get_bd_pins fifo_generator_1/rd_clk] [get_bd_pins fifo_read_ctrl_0/clk] [get_bd_pins system_ila_0/clk]
+  connect_bd_net -net clk_wiz_1_clk_out1 [get_bd_pins clk_wiz_1/clk_out1] [get_bd_pins cpri_fra_gen_0/clk] [get_bd_pins fifo_generator_0/wr_clk]
   connect_bd_net -net cpri_fra_gen_0_tx_k_char [get_bd_pins cpri_fra_gen_0/tx_k_char] [get_bd_pins cpri_word_8b10b_enco_0/k_char]
-  connect_bd_net -net cpri_fra_gen_0_tx_valid [get_bd_pins cpri_fra_gen_0/tx_valid] [get_bd_pins cpri_tx_160to80_0/data_valid] [get_bd_pins util_vector_logic_0/Op1]
+  connect_bd_net -net cpri_fra_gen_0_tx_valid [get_bd_pins cpri_fra_gen_0/tx_valid] [get_bd_pins util_vector_logic_0/Op1]
   connect_bd_net -net cpri_fra_gen_0_tx_word [get_bd_pins cpri_fra_gen_0/tx_word] [get_bd_pins cpri_word_8b10b_enco_0/data_in]
   connect_bd_net -net cpri_fra_re_0_frame_error_count [get_bd_pins cpri_fra_re_0/frame_error_count] [get_bd_pins system_ila_0/probe13]
   connect_bd_net -net cpri_fra_re_0_i0 [get_bd_pins cpri_fra_re_0/i0] [get_bd_pins system_ila_0/probe5]
@@ -400,18 +465,31 @@ proc create_root_design { parentCell } {
   connect_bd_net -net cpri_fra_re_0_sync_locked [get_bd_pins cpri_fra_re_0/sync_locked] [get_bd_pins system_ila_0/probe0]
   connect_bd_net -net cpri_rd_state_0_rd_state [get_bd_pins cpri_rd_state_0/rd_state] [get_bd_pins cpri_word_8b10b_enco_0/rd_in]
   connect_bd_net -net cpri_rd_state_1_rd_state [get_bd_pins cpri_rd_state_1/rd_state] [get_bd_pins cpri_word_8b10b_deco_0/rd_in]
-  connect_bd_net -net cpri_rx_80to160_0_data_out [get_bd_pins cpri_rx_80to160_0/data_out] [get_bd_pins cpri_word_8b10b_deco_0/code_in]
-  connect_bd_net -net cpri_rx_80to160_0_data_valid [get_bd_pins cpri_fra_re_0/rx_valid] [get_bd_pins cpri_rd_state_1/advance] [get_bd_pins cpri_rx_80to160_0/data_valid]
+  connect_bd_net -net cpri_rx_80to160_0_data_out [get_bd_pins cpri_rx_80to160_0/data_out] [get_bd_pins fifo_generator_1/din]
+  connect_bd_net -net cpri_rx_80to160_0_data_valid [get_bd_pins cpri_rx_80to160_0/data_valid] [get_bd_pins fifo_generator_1/wr_en]
   connect_bd_net -net cpri_tx_160to80_0_data_out [get_bd_ports data_out] [get_bd_pins cpri_tx_160to80_0/data_out]
   connect_bd_net -net cpri_tx_160to80_0_data_valid_out [get_bd_ports data_valid_out] [get_bd_pins cpri_tx_160to80_0/data_valid_out]
+  connect_bd_net -net cpri_tx_160to80_0_fifo_rd_en [get_bd_pins cpri_tx_160to80_0/fifo_rd_en] [get_bd_pins fifo_generator_0/rd_en]
   connect_bd_net -net cpri_word_8b10b_deco_0_data_out [get_bd_pins cpri_fra_re_0/rx_word] [get_bd_pins cpri_word_8b10b_deco_0/data_out]
   connect_bd_net -net cpri_word_8b10b_deco_0_rd_out [get_bd_pins cpri_rd_state_1/rd_next] [get_bd_pins cpri_word_8b10b_deco_0/rd_out]
-  connect_bd_net -net cpri_word_8b10b_enco_0_code_out [get_bd_pins cpri_tx_160to80_0/data_in] [get_bd_pins cpri_word_8b10b_enco_0/code_out]
+  connect_bd_net -net cpri_word_8b10b_enco_0_code_out [get_bd_pins cpri_word_8b10b_enco_0/code_out] [get_bd_pins fifo_generator_0/din]
   connect_bd_net -net cpri_word_8b10b_enco_0_rd_out [get_bd_pins cpri_rd_state_0/rd_next] [get_bd_pins cpri_word_8b10b_enco_0/rd_out]
   connect_bd_net -net data_in_1 [get_bd_ports data_in] [get_bd_pins cpri_rx_80to160_0/data_in]
   connect_bd_net -net data_valid_in_1 [get_bd_ports data_valid_in] [get_bd_pins cpri_rx_80to160_0/data_valid_in]
-  connect_bd_net -net rst_n_1 [get_bd_ports rst_n] [get_bd_pins cpri_fra_gen_0/rst_n] [get_bd_pins cpri_fra_re_0/rst_n] [get_bd_pins cpri_rd_state_0/rst_n] [get_bd_pins cpri_rd_state_1/rst_n] [get_bd_pins cpri_rx_80to160_0/rst_n] [get_bd_pins cpri_tx_160to80_0/rst_n]
-  connect_bd_net -net util_vector_logic_0_Res [get_bd_pins cpri_rd_state_0/advance] [get_bd_pins util_vector_logic_0/Res]
+  connect_bd_net -net fifo_generator_0_dout [get_bd_pins cpri_tx_160to80_0/fifo_dout] [get_bd_pins fifo_generator_0/dout]
+  connect_bd_net -net fifo_generator_0_empty [get_bd_pins cpri_tx_160to80_0/fifo_empty] [get_bd_pins fifo_generator_0/empty]
+  connect_bd_net -net fifo_generator_0_full [get_bd_pins fifo_generator_0/full] [get_bd_pins util_vector_logic_5/Op1]
+  connect_bd_net -net fifo_generator_0_wr_rst_busy [get_bd_pins fifo_generator_0/wr_rst_busy] [get_bd_pins util_vector_logic_4/Op1]
+  connect_bd_net -net fifo_generator_1_dout [get_bd_pins cpri_word_8b10b_deco_0/code_in] [get_bd_pins fifo_generator_1/dout]
+  connect_bd_net -net fifo_generator_1_empty [get_bd_pins fifo_generator_1/empty] [get_bd_pins fifo_read_ctrl_0/empty]
+  connect_bd_net -net fifo_generator_1_prog_empty [get_bd_pins fifo_generator_1/prog_empty] [get_bd_pins fifo_read_ctrl_0/prog_empty]
+  connect_bd_net -net fifo_read_ctrl_0_rd_en [get_bd_pins cpri_fra_re_0/rx_valid] [get_bd_pins cpri_rd_state_1/advance] [get_bd_pins fifo_generator_1/rd_en] [get_bd_pins fifo_read_ctrl_0/rd_en]
+  connect_bd_net -net rst_n_1 [get_bd_ports rst_n] [get_bd_pins cpri_fra_gen_0/rst_n] [get_bd_pins cpri_fra_re_0/rst_n] [get_bd_pins cpri_rd_state_0/rst_n] [get_bd_pins cpri_rd_state_1/rst_n] [get_bd_pins cpri_rx_80to160_0/rst_n] [get_bd_pins cpri_tx_160to80_0/rst_n] [get_bd_pins fifo_read_ctrl_0/rst_n] [get_bd_pins util_vector_logic_1/Op1]
+  connect_bd_net -net util_vector_logic_0_Res [get_bd_pins cpri_rd_state_0/advance] [get_bd_pins fifo_generator_0/wr_en] [get_bd_pins util_vector_logic_0/Res]
+  connect_bd_net -net util_vector_logic_1_Res [get_bd_pins fifo_generator_0/srst] [get_bd_pins fifo_generator_1/srst] [get_bd_pins util_vector_logic_1/Res]
+  connect_bd_net -net util_vector_logic_3_Res [get_bd_pins cpri_fra_gen_0/tx_ready] [get_bd_pins util_vector_logic_0/Op2] [get_bd_pins util_vector_logic_3/Res]
+  connect_bd_net -net util_vector_logic_4_Res [get_bd_pins util_vector_logic_3/Op1] [get_bd_pins util_vector_logic_4/Res]
+  connect_bd_net -net util_vector_logic_5_Res [get_bd_pins util_vector_logic_3/Op2] [get_bd_pins util_vector_logic_5/Res]
 
   # Create address segments
 

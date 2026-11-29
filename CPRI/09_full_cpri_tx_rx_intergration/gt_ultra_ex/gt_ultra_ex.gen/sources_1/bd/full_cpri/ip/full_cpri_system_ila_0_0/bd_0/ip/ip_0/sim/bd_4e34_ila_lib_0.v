@@ -63,7 +63,18 @@ probe9,
 probe10,
 probe11,
 probe12,
-probe13
+probe13,
+probe14,
+probe15,
+probe16,
+probe17,
+probe18,
+probe19,
+probe20,
+probe21,
+probe22,
+probe23,
+probe24
 );
 
 input clk;
@@ -83,6 +94,17 @@ input [15 : 0] probe10;
 input [15 : 0] probe11;
 input [15 : 0] probe12;
 input [31 : 0] probe13;
+input [0 : 0] probe14;
+input [127 : 0] probe15;
+input [0 : 0] probe16;
+input [159 : 0] probe17;
+input [0 : 0] probe18;
+input [15 : 0] probe19;
+input [15 : 0] probe20;
+input [15 : 0] probe21;
+input [0 : 0] probe22;
+input [0 : 0] probe23;
+input [0 : 0] probe24;
 
 
 endmodule

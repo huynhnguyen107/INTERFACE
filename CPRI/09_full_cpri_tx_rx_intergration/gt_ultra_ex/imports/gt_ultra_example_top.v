@@ -73,14 +73,19 @@ module gt_ultra_example_top (
 
   // PRBS-based link status ports
   // input  wire link_down_latched_reset_in,
-  output wire link_status_out,
-  output reg  link_down_latched_out = 1'b1,
+//  output wire link_status_out,
+//  output reg  link_down_latched_out = 1'b1,
   //clock 25mhz
-  input clock_25mhz
+  input clock_25mhz,
+  output wire sfp_tx_disable_o
 
 );
 	//huynhnv7
 	//for gtx
+	//output
+	assign sfp_tx_disable_o =1'b0;
+    wire link_status_out;
+    reg  link_down_latched_out = 1'b1;
 	//assign input
 	wire hb_gtwiz_reset_all_in =0;
 	wire link_down_latched_reset_in =0;
@@ -103,6 +108,14 @@ module gt_ultra_example_top (
   wire data_valid_in;
   wire data_valid_out;
   wire gtx_rx_ready;
+  wire [0:0] hb0_gtwiz_reset_tx_done_int;
+  wire [0:0] hb0_gtwiz_userclk_tx_usrclk2_int;
+  wire [0:0] hb0_gtwiz_userclk_rx_usrclk2_int;
+  wire [79:0] hb0_gtwiz_userdata_rx_int;
+  wire [79:0] hb0_gtwiz_userdata_tx_int;
+  wire [0:0] hb0_gtwiz_reset_rx_done_int;
+  wire [0:0] hb0_gtwiz_userclk_rx_active_int;
+  
   wire rst_n=hb0_gtwiz_reset_tx_done_int;
   full_cpri dut_full_cpri
        (.clk_12288_rx(clk_12288_rx),
@@ -174,7 +187,7 @@ module gt_ultra_example_top (
 
   //--------------------------------------------------------------------------------------------------------------------
   wire [0:0] gtwiz_userclk_tx_usrclk2_int;
-  wire [0:0] hb0_gtwiz_userclk_tx_usrclk2_int;
+//  wire [0:0] hb0_gtwiz_userclk_tx_usrclk2_int;
   assign hb0_gtwiz_userclk_tx_usrclk2_int = gtwiz_userclk_tx_usrclk2_int[0:0];
 
   //--------------------------------------------------------------------------------------------------------------------
@@ -199,12 +212,12 @@ module gt_ultra_example_top (
 
   //--------------------------------------------------------------------------------------------------------------------
   wire [0:0] gtwiz_userclk_rx_usrclk2_int;
-  wire [0:0] hb0_gtwiz_userclk_rx_usrclk2_int;
+//  wire [0:0] hb0_gtwiz_userclk_rx_usrclk2_int;
   assign hb0_gtwiz_userclk_rx_usrclk2_int = gtwiz_userclk_rx_usrclk2_int[0:0];
 
   //--------------------------------------------------------------------------------------------------------------------
   wire [0:0] gtwiz_userclk_rx_active_int;
-  wire [0:0] hb0_gtwiz_userclk_rx_active_int;
+//  wire [0:0] hb0_gtwiz_userclk_rx_active_int;
   assign hb0_gtwiz_userclk_rx_active_int = gtwiz_userclk_rx_active_int[0:0];
 
   //--------------------------------------------------------------------------------------------------------------------
@@ -244,22 +257,22 @@ module gt_ultra_example_top (
 
   //--------------------------------------------------------------------------------------------------------------------
   wire [0:0] gtwiz_reset_tx_done_int;
-  wire [0:0] hb0_gtwiz_reset_tx_done_int;
+//  wire [0:0] hb0_gtwiz_reset_tx_done_int;
   assign hb0_gtwiz_reset_tx_done_int = gtwiz_reset_tx_done_int[0:0];
 
   //--------------------------------------------------------------------------------------------------------------------
   wire [0:0] gtwiz_reset_rx_done_int;
-  wire [0:0] hb0_gtwiz_reset_rx_done_int;
+
   assign hb0_gtwiz_reset_rx_done_int = gtwiz_reset_rx_done_int[0:0];
 
   //--------------------------------------------------------------------------------------------------------------------
   wire [79:0] gtwiz_userdata_tx_int;
-  wire [79:0] hb0_gtwiz_userdata_tx_int;
+//  wire [79:0] hb0_gtwiz_userdata_tx_int;
   assign gtwiz_userdata_tx_int[79:0] = hb0_gtwiz_userdata_tx_int;
 
   //--------------------------------------------------------------------------------------------------------------------
   wire [79:0] gtwiz_userdata_rx_int;
-  wire [79:0] hb0_gtwiz_userdata_rx_int;
+//  wire [79:0] hb0_gtwiz_userdata_rx_int;
   assign hb0_gtwiz_userdata_rx_int = gtwiz_userdata_rx_int[79:0];
 
   //--------------------------------------------------------------------------------------------------------------------
@@ -452,7 +465,6 @@ module gt_ultra_example_top (
   // end
 
   // Synchronize the latched link down reset input and the VIO-driven signal into the free-running clock domain
-  // wire link_down_latched_reset_vio_int;
   // wire link_down_latched_reset_sync;
 
   // (* DONT_TOUCH = "TRUE" *)
@@ -473,9 +485,9 @@ module gt_ultra_example_top (
 
   // Assign the link status indicator to the top-level two-state output for user reference
   // assign link_status_out = sm_link;
-  
-  
-  assign link_status_out = hb0_gtwiz_reset_rx_done_int;
+  wire link_down_latched_reset_vio_int;
+  wire [0:0] gtwiz_reset_rx_done_vio_sync;
+  assign link_status_out = gtwiz_reset_rx_done_vio_sync;
 
 
   // ===================================================================================================================
@@ -562,7 +574,7 @@ module gt_ultra_example_top (
   );
 
   // Synchronize gtwiz_reset_rx_done into the free-running clock domain for VIO usage
-  wire [0:0] gtwiz_reset_rx_done_vio_sync;
+
 
   (* DONT_TOUCH = "TRUE" *)
   gt_ultra_example_bit_synchronizer bit_synchronizer_vio_gtwiz_reset_rx_done_0_inst (

@@ -65,7 +65,9 @@ set_property package_pin Y6 [get_ports mgtrefclk0_x0y1_p]
 set_property PACKAGE_PIN C3 [get_ports clock_25mhz]
 set_property IOSTANDARD LVCMOS18 [get_ports clock_25mhz]
 
-
+# SFP+ J23 TX Disable
+set_property PACKAGE_PIN Y10 [get_ports sfp_tx_disable_o]
+set_property IOSTANDARD LVCMOS33 [get_ports sfp_tx_disable_o]
 #set_property package_pin <> [get_ports hb_gtwiz_reset_all_in]
 #set_property iostandard  <> [get_ports hb_gtwiz_reset_all_in]
 
@@ -84,6 +86,7 @@ set_property IOSTANDARD LVCMOS18 [get_ports clock_25mhz]
 create_clock -period 40.000 [get_ports clock_25mhz]
 create_clock -name clk_mgtrefclk0_x0y1_p -period 6.399 [get_ports mgtrefclk0_x0y1_p]
 
+
 # False path constraints
 # ----------------------------------------------------------------------------------------------------------------------
 set_false_path -to [get_cells -hierarchical -filter {NAME =~ *bit_synchronizer*inst/i_in_meta_reg}] -quiet
@@ -98,3 +101,5 @@ set_false_path -to [get_pins -filter {REF_PIN_NAME=~*PRE} -of_objects [get_cells
 
 set_false_path -to [get_cells -hierarchical -filter {NAME =~ *gtwiz_userclk_tx_inst/*gtwiz_userclk_tx_active_*_reg}] -quiet
 set_false_path -to [get_cells -hierarchical -filter {NAME =~ *gtwiz_userclk_rx_inst/*gtwiz_userclk_rx_active_*_reg}] -quiet
+# CPRI reset synchronizer CDC constraints
+set_false_path -to [get_pins -hierarchical -regexp {.*fifo_reset_sync_[0-9]+/inst/rst_sync_reg\[0\]/D$}]

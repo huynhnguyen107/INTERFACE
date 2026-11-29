@@ -8,9 +8,9 @@ var WshShell = new ActiveXObject( "WScript.Shell" );
 var ProcEnv = WshShell.Environment( "Process" );
 var PathVal = ProcEnv("PATH");
 if ( PathVal.length == 0 ) {
-  PathVal = "D:/Xilinx/Vitis/2022.2/bin;D:/Xilinx/Vitis/2022.2/bin;D:/Xilinx/Vivado/2022.2/bin;";
+  PathVal = "D:/Xilinx/Vitis/2022.2/bin;D:/Xilinx/Vivado/2022.2/bin;";
 } else {
-  PathVal = "D:/Xilinx/Vitis/2022.2/bin;D:/Xilinx/Vitis/2022.2/bin;D:/Xilinx/Vivado/2022.2/bin;" + PathVal;
+  PathVal = "D:/Xilinx/Vitis/2022.2/bin;D:/Xilinx/Vivado/2022.2/bin;" + PathVal;
 }
 
 ProcEnv("PATH") = PathVal;

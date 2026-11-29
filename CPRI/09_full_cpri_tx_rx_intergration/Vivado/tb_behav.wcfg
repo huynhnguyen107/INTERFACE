@@ -12,15 +12,15 @@
       </db_ref>
    </db_ref_list>
    <zoom_setting>
-      <ZoomStartTime time="999,995 ps"></ZoomStartTime>
-      <ZoomEndTime time="1,000,008 ps"></ZoomEndTime>
-      <Cursor1Time time="1,000,000 ps"></Cursor1Time>
+      <ZoomStartTime time="500.998 ns"></ZoomStartTime>
+      <ZoomEndTime time="1,759.999 ns"></ZoomEndTime>
+      <Cursor1Time time="1,428.219 ns"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
       <NameColumnWidth column_width="188"></NameColumnWidth>
       <ValueColumnWidth column_width="89"></ValueColumnWidth>
    </column_width_setting>
-   <WVObjectSize size="42" />
+   <WVObjectSize size="31" />
    <wvobject fp_name="/tb/clk_12288_rx" type="logic">
       <obj_property name="ElementShortName">clk_12288_rx</obj_property>
       <obj_property name="ObjectShortName">clk_12288_rx</obj_property>
@@ -144,49 +144,5 @@
    <wvobject fp_name="/tb/dut/full_cpri_sim_i/cpri_fra_re_0/frame_error_count" type="array">
       <obj_property name="ElementShortName">frame_error_count[31:0]</obj_property>
       <obj_property name="ObjectShortName">frame_error_count[31:0]</obj_property>
-   </wvobject>
-   <wvobject fp_name="/tb/dut/full_cpri_sim_i/fifo_generator_0/srst" type="logic">
-      <obj_property name="ElementShortName">srst</obj_property>
-      <obj_property name="ObjectShortName">srst</obj_property>
-   </wvobject>
-   <wvobject fp_name="/tb/dut/full_cpri_sim_i/fifo_generator_0/wr_clk" type="logic">
-      <obj_property name="ElementShortName">wr_clk</obj_property>
-      <obj_property name="ObjectShortName">wr_clk</obj_property>
-   </wvobject>
-   <wvobject fp_name="/tb/dut/full_cpri_sim_i/fifo_generator_0/rd_clk" type="logic">
-      <obj_property name="ElementShortName">rd_clk</obj_property>
-      <obj_property name="ObjectShortName">rd_clk</obj_property>
-   </wvobject>
-   <wvobject fp_name="/tb/dut/full_cpri_sim_i/fifo_generator_0/din" type="array">
-      <obj_property name="ElementShortName">din[159:0]</obj_property>
-      <obj_property name="ObjectShortName">din[159:0]</obj_property>
-   </wvobject>
-   <wvobject fp_name="/tb/dut/full_cpri_sim_i/fifo_generator_0/wr_en" type="logic">
-      <obj_property name="ElementShortName">wr_en</obj_property>
-      <obj_property name="ObjectShortName">wr_en</obj_property>
-   </wvobject>
-   <wvobject fp_name="/tb/dut/full_cpri_sim_i/fifo_generator_0/rd_en" type="logic">
-      <obj_property name="ElementShortName">rd_en</obj_property>
-      <obj_property name="ObjectShortName">rd_en</obj_property>
-   </wvobject>
-   <wvobject fp_name="/tb/dut/full_cpri_sim_i/fifo_generator_0/dout" type="array">
-      <obj_property name="ElementShortName">dout[159:0]</obj_property>
-      <obj_property name="ObjectShortName">dout[159:0]</obj_property>
-   </wvobject>
-   <wvobject fp_name="/tb/dut/full_cpri_sim_i/fifo_generator_0/full" type="logic">
-      <obj_property name="ElementShortName">full</obj_property>
-      <obj_property name="ObjectShortName">full</obj_property>
-   </wvobject>
-   <wvobject fp_name="/tb/dut/full_cpri_sim_i/fifo_generator_0/empty" type="logic">
-      <obj_property name="ElementShortName">empty</obj_property>
-      <obj_property name="ObjectShortName">empty</obj_property>
-   </wvobject>
-   <wvobject fp_name="/tb/dut/full_cpri_sim_i/fifo_generator_0/wr_rst_busy" type="logic">
-      <obj_property name="ElementShortName">wr_rst_busy</obj_property>
-      <obj_property name="ObjectShortName">wr_rst_busy</obj_property>
-   </wvobject>
-   <wvobject fp_name="/tb/dut/full_cpri_sim_i/fifo_generator_0/rd_rst_busy" type="logic">
-      <obj_property name="ElementShortName">rd_rst_busy</obj_property>
-      <obj_property name="ObjectShortName">rd_rst_busy</obj_property>
    </wvobject>
 </wave_config>

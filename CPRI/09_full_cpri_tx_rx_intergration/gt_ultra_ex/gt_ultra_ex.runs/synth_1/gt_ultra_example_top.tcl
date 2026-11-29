@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/gt_ultra_example_top.tcl"
+  variable script "D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.runs/synth_1/gt_ultra_example_top.tcl"
   variable category "vivado_synth"
 }
 
@@ -71,7 +71,11 @@ proc create_report { reportName command } {
 }
 OPTRACE "synth_1" START { ROLLUP_AUTO }
 set_param tcl.statsThreshold 360
+set_param power.BramSDPPropagationFix 1
 set_param chipscope.maxJobs 4
+set_param power.enableUnconnectedCarry8PinPower 1
+set_param power.enableCarry8RouteBelPower 1
+set_param power.enableLutRouteBelPower 1
 set_msg_config -id {HDL-1065} -limit 10000
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xck26-sfvc784-2LV-c
@@ -80,8 +84,8 @@ set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
 set_msg_config -source 4 -id {IP_Flow 19-2162} -severity warning -new_severity info
-set_property webtalk.parent_dir {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/wt} [current_project]
-set_property parent.project_path {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.xpr} [current_project]
+set_property webtalk.parent_dir {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.cache/wt} [current_project]
+set_property parent.project_path {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.xpr} [current_project]
 set_property XPM_LIBRARIES {XPM_CDC XPM_MEMORY} [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
@@ -90,42 +94,75 @@ set_property ip_output_repo {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
-read_verilog {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_wrapper_functions.v}}
-set_property file_type "Verilog Header" [get_files {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_wrapper_functions.v}}]
+read_verilog {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_wrapper_functions.v}}
+set_property file_type "Verilog Header" [get_files {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_wrapper_functions.v}}]
 read_verilog -library xil_defaultlib {
-  {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_bit_sync.v}
-  {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_gtwiz_userclk_rx.v}
-  {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_gtwiz_userclk_tx.v}
-  {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_init.v}
-  {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_reset_sync.v}
-  {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_wrapper.v}
-  {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v}
+  {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/01_cpri_frame_generator/Vivado/cpri_fra_gen/cpri_fra_gen.srcs/sources_1/new/cpri_fra_gen.v}
+  {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/02_cpri_frame_receiver/Vivado/cpri_fra_re/cpri_fra_re.srcs/sources_1/new/cpri_fra_re.v}
+  {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/Vivado/full_cpri_tx_rx_intergration.srcs/sources_1/new/cpri_rd_state.v}
+  {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/Vivado/full_cpri_tx_rx_intergration.srcs/sources_1/new/cpri_rx_80to160.v}
+  {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/Vivado/full_cpri_tx_rx_intergration.srcs/sources_1/new/cpri_tx_160to80.v}
+  {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/07_cpri_8b10b_decoder/Vivado/decoder_8b10b.srcs/sources_1/new/decoder_8b10b.v}
+  {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/Vivado/full_cpri_tx_rx_intergration.srcs/sources_1/new/cpri_word_8b10b_decoder.v}
+  {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/05_cpri_8b10b/Vivado/cpri_8b10b.srcs/sources_1/new/encoder_8b10b.v}
+  {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/06_cpri_word_8b10b_encoder/Vivado/cpri_word_8b10b_encoder.srcs/sources_1/new/cpri_word_8b10b_encoder.v}
+  {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/Vivado/full_cpri_tx_rx_intergration.srcs/sources_1/new/fifo_read_ctrl.v}
+  {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/new/fifo_reset_sync.v}
+  {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_bit_sync.v}
+  {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_gtwiz_userclk_rx.v}
+  {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_gtwiz_userclk_tx.v}
+  {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_init.v}
+  {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_reset_sync.v}
+  {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_wrapper.v}
+  {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.v}
 }
-read_ip -quiet {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/gt_ultra/gt_ultra.xci}}
+read_ip -quiet {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/gt_ultra/gt_ultra.xci}}
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/gt_ultra/synth/gt_ultra_ooc.xdc}}]
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/gt_ultra/synth/gt_ultra.xdc}}]
 
-add_files {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri/full_cpri.bd}}
+add_files {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/bd/full_cpri/full_cpri.bd}}
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_clk_wiz_0_0/full_cpri_clk_wiz_0_0_board.xdc}}]
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_clk_wiz_0_0/full_cpri_clk_wiz_0_0.xdc}}]
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_clk_wiz_0_0/full_cpri_clk_wiz_0_0_ooc.xdc}}]
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_clk_wiz_1_0/full_cpri_clk_wiz_1_0_board.xdc}}]
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_clk_wiz_1_0/full_cpri_clk_wiz_1_0.xdc}}]
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_clk_wiz_1_0/full_cpri_clk_wiz_1_0_ooc.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_fifo_generator_0_0/full_cpri_fifo_generator_0_0.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_fifo_generator_0_0/full_cpri_fifo_generator_0_0_clocks.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_fifo_generator_1_0/full_cpri_fifo_generator_1_0.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_fifo_generator_1_0/full_cpri_fifo_generator_1_0_clocks.xdc}}]
 set_property used_in_synthesis false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_0/bd_0/ip/ip_0/ila_v6_2/constraints/ila_impl.xdc}}]
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_0/bd_0/ip/ip_0/ila_v6_2/constraints/ila_impl.xdc}}]
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_0/bd_0/ip/ip_0/ila_v6_2/constraints/ila.xdc}}]
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_0/bd_0/ip/ip_0/bd_4e34_ila_lib_0_ooc.xdc}}]
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_0/bd_0/bd_4e34_ooc.xdc}}]
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_0/full_cpri_system_ila_0_0_ooc.xdc}}]
+set_property used_in_synthesis false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_1/bd_0/ip/ip_0/ila_v6_2/constraints/ila_impl.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_1/bd_0/ip/ip_0/ila_v6_2/constraints/ila_impl.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_1/bd_0/ip/ip_0/ila_v6_2/constraints/ila.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_1/bd_0/ip/ip_0/bd_8ef5_ila_lib_0_ooc.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_1/bd_0/bd_8ef5_ooc.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_1/full_cpri_system_ila_0_1_ooc.xdc}}]
+set_property used_in_synthesis false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_2/bd_0/ip/ip_0/ila_v6_2/constraints/ila_impl.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_2/bd_0/ip/ip_0/ila_v6_2/constraints/ila_impl.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_2/bd_0/ip/ip_0/ila_v6_2/constraints/ila.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_2/bd_0/ip/ip_0/bd_8fb5_ila_lib_0_ooc.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_2/bd_0/bd_8fb5_ooc.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_0_2/full_cpri_system_ila_0_2_ooc.xdc}}]
+set_property used_in_synthesis false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_2_0/bd_0/ip/ip_0/ila_v6_2/constraints/ila_impl.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_2_0/bd_0/ip/ip_0/ila_v6_2/constraints/ila_impl.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_2_0/bd_0/ip/ip_0/ila_v6_2/constraints/ila.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_2_0/bd_0/ip/ip_0/bd_8e95_ila_lib_0_ooc.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_2_0/bd_0/bd_8e95_ooc.xdc}}]
+set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_2_0/full_cpri_system_ila_2_0_ooc.xdc}}]
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/full_cpri_ooc.xdc}}]
 
-read_ip -quiet {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz.xci}}
+read_ip -quiet {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz.xci}}
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz_board.xdc}}]
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz.xdc}}]
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/clk_wiz_100mhz/clk_wiz_100mhz_ooc.xdc}}]
 
-read_ip -quiet {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/gt_ultra_vio_0/gt_ultra_vio_0.xci}}
+read_ip -quiet {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/sources_1/ip/gt_ultra_vio_0/gt_ultra_vio_0.xci}}
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/gt_ultra_vio_0/gt_ultra_vio_0.xdc}}]
 set_property used_in_implementation false [get_files -all {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/ip/gt_ultra_vio_0/gt_ultra_vio_0_ooc.xdc}}]
 
@@ -138,14 +175,14 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.xdc}}
-set_property used_in_implementation false [get_files {{d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.xdc}}]
+read_xdc {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.xdc}}
+set_property used_in_implementation false [get_files {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/imports/gt_ultra_example_top.xdc}}]
 
 read_xdc dont_touch.xdc
 set_property used_in_implementation false [get_files dont_touch.xdc]
 set_param ips.enableIPCacheLiteLoad 1
 
-read_checkpoint -auto_incremental -incremental {d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/utils_1/imports/synth_1/gt_ultra_example_top.dcp}
+read_checkpoint -auto_incremental -incremental {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.srcs/utils_1/imports/synth_1/gt_ultra_example_top.dcp}
 close [open __synthesis_is_running__ w]
 
 OPTRACE "synth_design" START { }

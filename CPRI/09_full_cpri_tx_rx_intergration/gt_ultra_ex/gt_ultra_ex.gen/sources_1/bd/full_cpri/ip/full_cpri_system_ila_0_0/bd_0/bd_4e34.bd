@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0xFF3838AB07D9CF64",
+      "boundary_crc": "0x7AC594C4044748A0",
       "design_src": "SBD",
       "device": "xck26-sfvc784-2LV-c",
       "name": "bd_4e34",
@@ -110,6 +110,61 @@
         "direction": "I",
         "left": "31",
         "right": "0"
+      },
+      "probe14": {
+        "direction": "I",
+        "left": "0",
+        "right": "0"
+      },
+      "probe15": {
+        "direction": "I",
+        "left": "127",
+        "right": "0"
+      },
+      "probe16": {
+        "direction": "I",
+        "left": "0",
+        "right": "0"
+      },
+      "probe17": {
+        "direction": "I",
+        "left": "159",
+        "right": "0"
+      },
+      "probe18": {
+        "direction": "I",
+        "left": "0",
+        "right": "0"
+      },
+      "probe19": {
+        "direction": "I",
+        "left": "15",
+        "right": "0"
+      },
+      "probe20": {
+        "direction": "I",
+        "left": "15",
+        "right": "0"
+      },
+      "probe21": {
+        "direction": "I",
+        "left": "15",
+        "right": "0"
+      },
+      "probe22": {
+        "direction": "I",
+        "left": "0",
+        "right": "0"
+      },
+      "probe23": {
+        "direction": "I",
+        "left": "0",
+        "right": "0"
+      },
+      "probe24": {
+        "direction": "I",
+        "left": "0",
+        "right": "0"
       }
     },
     "components": {
@@ -147,7 +202,7 @@
             "value": "Native"
           },
           "C_NUM_OF_PROBES": {
-            "value": "14"
+            "value": "25"
           },
           "C_PROBE0_MU_CNT": {
             "value": "1"
@@ -194,6 +249,60 @@
           "C_PROBE13_WIDTH": {
             "value": "32"
           },
+          "C_PROBE14_MU_CNT": {
+            "value": "1"
+          },
+          "C_PROBE14_TYPE": {
+            "value": "0"
+          },
+          "C_PROBE14_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE15_MU_CNT": {
+            "value": "1"
+          },
+          "C_PROBE15_TYPE": {
+            "value": "0"
+          },
+          "C_PROBE15_WIDTH": {
+            "value": "128"
+          },
+          "C_PROBE16_MU_CNT": {
+            "value": "1"
+          },
+          "C_PROBE16_TYPE": {
+            "value": "0"
+          },
+          "C_PROBE16_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE17_MU_CNT": {
+            "value": "1"
+          },
+          "C_PROBE17_TYPE": {
+            "value": "0"
+          },
+          "C_PROBE17_WIDTH": {
+            "value": "160"
+          },
+          "C_PROBE18_MU_CNT": {
+            "value": "1"
+          },
+          "C_PROBE18_TYPE": {
+            "value": "0"
+          },
+          "C_PROBE18_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE19_MU_CNT": {
+            "value": "1"
+          },
+          "C_PROBE19_TYPE": {
+            "value": "0"
+          },
+          "C_PROBE19_WIDTH": {
+            "value": "16"
+          },
           "C_PROBE1_MU_CNT": {
             "value": "1"
           },
@@ -202,6 +311,51 @@
           },
           "C_PROBE1_WIDTH": {
             "value": "4"
+          },
+          "C_PROBE20_MU_CNT": {
+            "value": "1"
+          },
+          "C_PROBE20_TYPE": {
+            "value": "0"
+          },
+          "C_PROBE20_WIDTH": {
+            "value": "16"
+          },
+          "C_PROBE21_MU_CNT": {
+            "value": "1"
+          },
+          "C_PROBE21_TYPE": {
+            "value": "0"
+          },
+          "C_PROBE21_WIDTH": {
+            "value": "16"
+          },
+          "C_PROBE22_MU_CNT": {
+            "value": "1"
+          },
+          "C_PROBE22_TYPE": {
+            "value": "0"
+          },
+          "C_PROBE22_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE23_MU_CNT": {
+            "value": "1"
+          },
+          "C_PROBE23_TYPE": {
+            "value": "0"
+          },
+          "C_PROBE23_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE24_MU_CNT": {
+            "value": "1"
+          },
+          "C_PROBE24_TYPE": {
+            "value": "0"
+          },
+          "C_PROBE24_WIDTH": {
+            "value": "1"
           },
           "C_PROBE2_MU_CNT": {
             "value": "1"
@@ -327,10 +481,76 @@
           "ila_lib/probe13"
         ]
       },
+      "probe14_1": {
+        "ports": [
+          "probe14",
+          "ila_lib/probe14"
+        ]
+      },
+      "probe15_1": {
+        "ports": [
+          "probe15",
+          "ila_lib/probe15"
+        ]
+      },
+      "probe16_1": {
+        "ports": [
+          "probe16",
+          "ila_lib/probe16"
+        ]
+      },
+      "probe17_1": {
+        "ports": [
+          "probe17",
+          "ila_lib/probe17"
+        ]
+      },
+      "probe18_1": {
+        "ports": [
+          "probe18",
+          "ila_lib/probe18"
+        ]
+      },
+      "probe19_1": {
+        "ports": [
+          "probe19",
+          "ila_lib/probe19"
+        ]
+      },
       "probe1_1": {
         "ports": [
           "probe1",
           "ila_lib/probe1"
+        ]
+      },
+      "probe20_1": {
+        "ports": [
+          "probe20",
+          "ila_lib/probe20"
+        ]
+      },
+      "probe21_1": {
+        "ports": [
+          "probe21",
+          "ila_lib/probe21"
+        ]
+      },
+      "probe22_1": {
+        "ports": [
+          "probe22",
+          "ila_lib/probe22"
+        ]
+      },
+      "probe23_1": {
+        "ports": [
+          "probe23",
+          "ila_lib/probe23"
+        ]
+      },
+      "probe24_1": {
+        "ports": [
+          "probe24",
+          "ila_lib/probe24"
         ]
       },
       "probe2_1": {

@@ -68,7 +68,18 @@ module full_cpri_system_ila_0_0 (
   probe10,
   probe11,
   probe12,
-  probe13
+  probe13,
+  probe14,
+  probe15,
+  probe16,
+  probe17,
+  probe18,
+  probe19,
+  probe20,
+  probe21,
+  probe22,
+  probe23,
+  probe24
 );
 
 (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.clk, FREQ_HZ 61440000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN full_cpri_clk_wiz_0_0_clk_out1, INSERT_VIP 0" *)
@@ -88,6 +99,17 @@ input wire [15 : 0] probe10;
 input wire [15 : 0] probe11;
 input wire [15 : 0] probe12;
 input wire [31 : 0] probe13;
+input wire [0 : 0] probe14;
+input wire [127 : 0] probe15;
+input wire [0 : 0] probe16;
+input wire [159 : 0] probe17;
+input wire [0 : 0] probe18;
+input wire [15 : 0] probe19;
+input wire [15 : 0] probe20;
+input wire [15 : 0] probe21;
+input wire [0 : 0] probe22;
+input wire [0 : 0] probe23;
+input wire [0 : 0] probe24;
 
   bd_4e34 inst (
     .clk(clk),
@@ -104,6 +126,17 @@ input wire [31 : 0] probe13;
     .probe10(probe10),
     .probe11(probe11),
     .probe12(probe12),
-    .probe13(probe13)
+    .probe13(probe13),
+    .probe14(probe14),
+    .probe15(probe15),
+    .probe16(probe16),
+    .probe17(probe17),
+    .probe18(probe18),
+    .probe19(probe19),
+    .probe20(probe20),
+    .probe21(probe21),
+    .probe22(probe22),
+    .probe23(probe23),
+    .probe24(probe24)
   );
 endmodule
