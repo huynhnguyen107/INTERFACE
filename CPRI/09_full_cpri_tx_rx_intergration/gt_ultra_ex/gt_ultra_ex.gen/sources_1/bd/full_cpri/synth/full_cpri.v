@@ -1,7 +1,7 @@
 //Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
-//Date        : Thu Nov 26 12:07:55 2026
+//Date        : Tue Dec  8 09:15:58 2026
 //Host        : LAPTOP-CHCSI1R5 running 64-bit major release  (build 9200)
 //Command     : generate_target full_cpri.bd
 //Design      : full_cpri
@@ -9,7 +9,7 @@
 //--------------------------------------------------------------------------------
 `timescale 1 ps / 1 ps
 
-(* CORE_GENERATION_INFO = "full_cpri,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=full_cpri,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=25,numReposBlks=25,numNonXlnxBlks=0,numHierBlks=0,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=13,numPkgbdBlks=0,bdsource=USER,synth_mode=Global}" *) (* HW_HANDOFF = "full_cpri.hwdef" *) 
+(* CORE_GENERATION_INFO = "full_cpri,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=full_cpri,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=26,numReposBlks=26,numNonXlnxBlks=0,numHierBlks=0,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=14,numPkgbdBlks=0,bdsource=USER,synth_mode=Global}" *) (* HW_HANDOFF = "full_cpri.hwdef" *) 
 module full_cpri
    (clk_12288_rx,
     clk_12288_tx,
@@ -53,6 +53,10 @@ module full_cpri
   wire cpri_rd_state_1_rd_state;
   wire [159:0]cpri_rx_80to160_0_data_out;
   wire cpri_rx_80to160_0_data_valid;
+  wire cpri_rx_bit_align_0_bit_locked;
+  wire [6:0]cpri_rx_bit_align_0_bit_offset;
+  wire [79:0]cpri_rx_bit_align_0_data_out;
+  wire cpri_rx_bit_align_0_data_valid_out;
   wire [79:0]cpri_tx_160to80_0_data_out;
   wire cpri_tx_160to80_0_data_valid_out;
   wire cpri_tx_160to80_0_fifo_rd_en;
@@ -140,10 +144,19 @@ module full_cpri
         .rst_n(fifo_reset_sync_3_srst_n));
   full_cpri_cpri_rx_80to160_0_0 cpri_rx_80to160_0
        (.clk(clk_12288_1),
-        .data_in(data_in_1),
+        .data_in(cpri_rx_bit_align_0_data_out),
         .data_out(cpri_rx_80to160_0_data_out),
         .data_valid(cpri_rx_80to160_0_data_valid),
+        .data_valid_in(cpri_rx_bit_align_0_data_valid_out),
+        .rst_n(fifo_reset_sync_0_srst_n));
+  full_cpri_cpri_rx_bit_align_0_0 cpri_rx_bit_align_0
+       (.bit_locked(cpri_rx_bit_align_0_bit_locked),
+        .bit_offset(cpri_rx_bit_align_0_bit_offset),
+        .clk(clk_12288_1),
+        .data_in(data_in_1),
+        .data_out(cpri_rx_bit_align_0_data_out),
         .data_valid_in(data_valid_in_1),
+        .data_valid_out(cpri_rx_bit_align_0_data_valid_out),
         .rst_n(fifo_reset_sync_0_srst_n));
   full_cpri_cpri_tx_160to80_0_0 cpri_tx_160to80_0
        (.clk(clk_12288_rx_1),
@@ -259,7 +272,11 @@ module full_cpri
         .probe0(data_in_1),
         .probe1(data_valid_in_1),
         .probe2(cpri_rx_80to160_0_data_out),
-        .probe3(cpri_rx_80to160_0_data_valid));
+        .probe3(cpri_rx_80to160_0_data_valid),
+        .probe4(cpri_rx_bit_align_0_data_out),
+        .probe5(cpri_rx_bit_align_0_data_valid_out),
+        .probe6(cpri_rx_bit_align_0_bit_locked),
+        .probe7(cpri_rx_bit_align_0_bit_offset));
   full_cpri_util_vector_logic_0_0 util_vector_logic_0
        (.Op1(cpri_fra_gen_0_tx_valid),
         .Op2(util_vector_logic_3_Res),

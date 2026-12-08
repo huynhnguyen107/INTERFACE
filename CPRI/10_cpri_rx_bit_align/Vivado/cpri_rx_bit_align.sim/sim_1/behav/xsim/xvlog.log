@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado/cpri_rx_bit_align.srcs/sources_1/new/cpri_rx_bit_align.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cpri_rx_bit_align
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado/cpri_rx_bit_align.srcs/sim_1/new/tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cpri_rx_bit_align

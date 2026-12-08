@@ -1,103 +1,108 @@
 {
    "ActiveEmotionalView":"Default View",
-   "Default View_ScaleFactor":"1.11736",
-   "Default View_TopLeft":"-305,-200",
+   "Default View_ScaleFactor":"0.972721",
+   "Default View_TopLeft":"-449,-296",
    "ExpandedHierarchyInLayout":"",
    "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
 #  -string -flagsOSRD
-preplace port port-id_clk_12288_rx -pg 1 -lvl 0 -x 0 -y 160 -defaultsOSRD
-preplace port port-id_clk_12288_tx -pg 1 -lvl 0 -x 0 -y 710 -defaultsOSRD
-preplace port port-id_data_valid_in -pg 1 -lvl 0 -x 0 -y 130 -defaultsOSRD
-preplace port port-id_data_valid_out -pg 1 -lvl 11 -x 3870 -y 800 -defaultsOSRD
-preplace port port-id_gtx_rx_ready -pg 1 -lvl 0 -x 0 -y 20 -defaultsOSRD
-preplace port port-id_rst_n -pg 1 -lvl 0 -x 0 -y 220 -defaultsOSRD
-preplace portBus data_in -pg 1 -lvl 0 -x 0 -y 100 -defaultsOSRD
-preplace portBus data_out -pg 1 -lvl 11 -x 3870 -y 770 -defaultsOSRD
-preplace inst clk_wiz_0 -pg 1 -lvl 2 -x 400 -y 280 -defaultsOSRD
-preplace inst clk_wiz_1 -pg 1 -lvl 1 -x 120 -y 920 -defaultsOSRD
-preplace inst cpri_fra_gen_0 -pg 1 -lvl 8 -x 3170 -y 1090 -defaultsOSRD
-preplace inst cpri_fra_re_0 -pg 1 -lvl 7 -x 2630 -y 280 -defaultsOSRD
-preplace inst cpri_rd_state_0 -pg 1 -lvl 3 -x 760 -y 850 -defaultsOSRD
-preplace inst cpri_rd_state_1 -pg 1 -lvl 5 -x 1520 -y 410 -defaultsOSRD
-preplace inst cpri_rx_80to160_0 -pg 1 -lvl 2 -x 400 -y 90 -defaultsOSRD
-preplace inst cpri_tx_160to80_0 -pg 1 -lvl 8 -x 3170 -y 780 -defaultsOSRD
-preplace inst cpri_word_8b10b_deco_0 -pg 1 -lvl 6 -x 1890 -y 400 -defaultsOSRD
-preplace inst cpri_word_8b10b_enco_0 -pg 1 -lvl 4 -x 1120 -y 840 -defaultsOSRD
-preplace inst fifo_generator_0 -pg 1 -lvl 5 -x 1520 -y 690 -defaultsOSRD
-preplace inst fifo_generator_1 -pg 1 -lvl 3 -x 760 -y 150 -defaultsOSRD
-preplace inst fifo_read_ctrl_0 -pg 1 -lvl 4 -x 1120 -y 350 -defaultsOSRD
-preplace inst system_ila_0 -pg 1 -lvl 8 -x 3170 -y 270 -defaultsOSRD
-preplace inst util_vector_logic_0 -pg 1 -lvl 2 -x 400 -y 910 -defaultsOSRD
-preplace inst util_vector_logic_3 -pg 1 -lvl 7 -x 2630 -y 880 -defaultsOSRD
-preplace inst util_vector_logic_4 -pg 1 -lvl 6 -x 1890 -y 680 -defaultsOSRD
-preplace inst util_vector_logic_5 -pg 1 -lvl 6 -x 1890 -y 880 -defaultsOSRD
-preplace inst fifo_reset_sync_0 -pg 1 -lvl 1 -x 120 -y 210 -defaultsOSRD
-preplace inst fifo_reset_sync_1 -pg 1 -lvl 2 -x 400 -y 760 -defaultsOSRD
-preplace inst fifo_reset_sync_2 -pg 1 -lvl 7 -x 2630 -y 730 -defaultsOSRD
-preplace inst fifo_reset_sync_3 -pg 1 -lvl 3 -x 760 -y 390 -defaultsOSRD
-preplace inst system_ila_1 -pg 1 -lvl 9 -x 3470 -y 1050 -defaultsOSRD
-preplace inst system_ila_2 -pg 1 -lvl 10 -x 3750 -y 1090 -defaultsOSRD
-preplace inst system_ila_3 -pg 1 -lvl 2 -x 400 -y -90 -defaultsOSRD
-preplace netloc clk_12288_1 1 0 3 20 140 240 220 NJ
-preplace netloc clk_12288_rx_1 1 0 10 20 680 NJ 680 NJ 680 NJ 680 1290 850 1690J 820 2110 660 2950 690 N 690 3610
-preplace netloc clk_wiz_0_clk_out1 1 2 6 550 310 970 240 1340 240 NJ 240 2120 20 N
-preplace netloc clk_wiz_1_clk_out1 1 1 8 230 690 550 740 NJ 740 1280 950 NJ 950 NJ 950 2900J 950 3360
-preplace netloc cpri_fra_gen_0_tx_k_char 1 3 6 960 1210 NJ 1210 NJ 1210 NJ 1210 NJ 1210 3320
-preplace netloc cpri_fra_gen_0_tx_valid 1 1 8 250 980 NJ 980 NJ 980 NJ 980 NJ 980 NJ 980 3020J 970 3340
-preplace netloc cpri_fra_gen_0_tx_word 1 3 6 940 1220 NJ 1220 NJ 1220 NJ 1220 NJ 1220 3330
-preplace netloc cpri_fra_re_0_frame_error_count 1 7 1 2930 300n
-preplace netloc cpri_fra_re_0_i0 1 7 1 2850 140n
-preplace netloc cpri_fra_re_0_i1 1 7 1 2870 180n
-preplace netloc cpri_fra_re_0_i2 1 7 1 2890 220n
-preplace netloc cpri_fra_re_0_i3 1 7 1 2910 260n
-preplace netloc cpri_fra_re_0_iq_valid 1 7 1 2840 120n
-preplace netloc cpri_fra_re_0_q0 1 7 1 2860 160n
-preplace netloc cpri_fra_re_0_q1 1 7 1 2880 200n
-preplace netloc cpri_fra_re_0_q2 1 7 1 2900 240n
-preplace netloc cpri_fra_re_0_q3 1 7 1 2920 280n
-preplace netloc cpri_fra_re_0_rx_w_index 1 7 1 2810 60n
-preplace netloc cpri_fra_re_0_rx_x_index 1 7 1 2820 80n
-preplace netloc cpri_fra_re_0_rx_z_index 1 7 1 2830 100n
-preplace netloc cpri_fra_re_0_sync_locked 1 7 1 2800 40n
-preplace netloc cpri_rd_state_0_rd_state 1 3 1 930 850n
-preplace netloc cpri_rd_state_1_rd_state 1 5 3 1690 280 2140 470 2950
-preplace netloc cpri_rx_80to160_0_data_out 1 1 2 250 180 550
-preplace netloc cpri_rx_80to160_0_data_valid 1 1 2 260 190 540
-preplace netloc cpri_tx_160to80_0_data_out 1 8 3 NJ 780 3600 770 N
-preplace netloc cpri_tx_160to80_0_data_valid_out 1 8 3 NJ 800 3580 800 N
-preplace netloc cpri_tx_160to80_0_fifo_rd_en 1 4 6 1330 990 NJ 990 NJ 990 2980J 930 3380 940 3560
-preplace netloc cpri_word_8b10b_deco_0_data_out 1 6 2 2150 490 2940
-preplace netloc cpri_word_8b10b_deco_0_rd_out 1 4 4 1330 530 NJ 530 2080 540 3020
-preplace netloc cpri_word_8b10b_enco_0_code_out 1 4 1 1300 630n
-preplace netloc cpri_word_8b10b_enco_0_rd_out 1 2 3 580 940 NJ 940 1270
-preplace netloc data_in_1 1 0 2 NJ 100 220J
-preplace netloc data_valid_in_1 1 0 2 NJ 130 210J
-preplace netloc fifo_generator_0_dout 1 4 6 1340 960 NJ 960 NJ 960 2820J 940 3370 950 3570
-preplace netloc fifo_generator_0_empty 1 4 6 1310 970 NJ 970 NJ 970 2940J 920 N 920 3590
-preplace netloc fifo_generator_0_full 1 4 2 1320 880 NJ
-preplace netloc fifo_generator_0_wr_rst_busy 1 5 1 NJ 680
-preplace netloc fifo_generator_1_dout 1 2 6 570 500 NJ 500 NJ 500 1700 570 N 570 3010
-preplace netloc fifo_generator_1_empty 1 2 2 560 320 930
-preplace netloc fifo_generator_1_prog_empty 1 3 1 940 130n
-preplace netloc fifo_read_ctrl_0_rd_en 1 2 6 580 300 960J 260 1280 270 NJ 270 2110J 550 2960
-preplace netloc rst_n_1 1 0 7 20 280 210 400 550 520 NJ 520 NJ 520 NJ 520 2060J
-preplace netloc util_vector_logic_0_Res 1 2 3 570 650 NJ 650 NJ
-preplace netloc util_vector_logic_3_Res 1 1 8 260 1000 NJ 1000 NJ 1000 NJ 1000 NJ 1000 NJ 1000 2870 960 3350
-preplace netloc util_vector_logic_4_Res 1 6 1 2050 680n
-preplace netloc util_vector_logic_5_Res 1 6 1 2100J 880n
-preplace netloc fifo_reset_sync_0_srst 1 1 2 N 200 NJ
-preplace netloc fifo_reset_sync_1_srst 1 2 3 N 750 NJ 750 NJ
-preplace netloc fifo_reset_sync_2_srst_n 1 7 1 2810 740n
-preplace netloc fifo_reset_sync_1_srst_n 1 2 6 540 1090 NJ 1090 NJ 1090 NJ 1090 NJ 1090 NJ
-preplace netloc fifo_reset_sync_0_srst_n 1 1 1 230 80n
-preplace netloc fifo_reset_sync_3_srst_n 1 3 5 950 250 1330 260 NJ 260 2120J 560 2980
-preplace netloc cpri_word_8b10b_deco_0_k_char 1 6 2 2100 530 2990J
-preplace netloc cpri_word_8b10b_deco_0_code_error 1 6 2 2090 510 2970J
-preplace netloc cpri_word_8b10b_deco_0_disparity_error 1 6 2 2070 520 3000J
-preplace netloc cpri_word_8b10b_deco_0_any_code_error 1 6 2 2130 480 NJ
-preplace netloc cpri_word_8b10b_deco_0_any_disparity_error 1 6 2 2060 500 NJ
-levelinfo -pg 1 0 120 400 760 1120 1520 1890 2630 3170 3470 3750 3870
-pagesize -pg 1 -db -bbox -sgen -130 -200 4010 1450
+preplace port port-id_clk_12288_rx -pg 1 -lvl 0 -x -50 -y 160 -defaultsOSRD
+preplace port port-id_clk_12288_tx -pg 1 -lvl 0 -x -50 -y 710 -defaultsOSRD
+preplace port port-id_data_valid_in -pg 1 -lvl 0 -x -50 -y 130 -defaultsOSRD
+preplace port port-id_data_valid_out -pg 1 -lvl 12 -x 3930 -y 800 -defaultsOSRD
+preplace port port-id_gtx_rx_ready -pg 1 -lvl 0 -x -50 -y 20 -defaultsOSRD
+preplace port port-id_rst_n -pg 1 -lvl 0 -x -50 -y 220 -defaultsOSRD
+preplace portBus data_in -pg 1 -lvl 0 -x -50 -y 100 -defaultsOSRD
+preplace portBus data_out -pg 1 -lvl 12 -x 3930 -y 770 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 3 -x 690 -y 280 -defaultsOSRD
+preplace inst clk_wiz_1 -pg 1 -lvl 1 -x 70 -y 920 -defaultsOSRD
+preplace inst cpri_fra_gen_0 -pg 1 -lvl 9 -x 3230 -y 1090 -defaultsOSRD
+preplace inst cpri_fra_re_0 -pg 1 -lvl 8 -x 2680 -y 280 -defaultsOSRD
+preplace inst cpri_rd_state_0 -pg 1 -lvl 4 -x 1030 -y 850 -defaultsOSRD
+preplace inst cpri_rd_state_1 -pg 1 -lvl 6 -x 1760 -y 410 -defaultsOSRD
+preplace inst cpri_rx_80to160_0 -pg 1 -lvl 3 -x 690 -y 120 -defaultsOSRD
+preplace inst cpri_tx_160to80_0 -pg 1 -lvl 9 -x 3230 -y 780 -defaultsOSRD
+preplace inst cpri_word_8b10b_deco_0 -pg 1 -lvl 7 -x 2110 -y 400 -defaultsOSRD
+preplace inst cpri_word_8b10b_enco_0 -pg 1 -lvl 5 -x 1380 -y 840 -defaultsOSRD
+preplace inst fifo_generator_0 -pg 1 -lvl 6 -x 1760 -y 690 -defaultsOSRD
+preplace inst fifo_generator_1 -pg 1 -lvl 4 -x 1030 -y 150 -defaultsOSRD
+preplace inst fifo_read_ctrl_0 -pg 1 -lvl 5 -x 1380 -y 350 -defaultsOSRD
+preplace inst system_ila_0 -pg 1 -lvl 9 -x 3230 -y 270 -defaultsOSRD
+preplace inst util_vector_logic_0 -pg 1 -lvl 3 -x 690 -y 910 -defaultsOSRD
+preplace inst util_vector_logic_3 -pg 1 -lvl 8 -x 2680 -y 880 -defaultsOSRD
+preplace inst util_vector_logic_4 -pg 1 -lvl 7 -x 2110 -y 680 -defaultsOSRD
+preplace inst util_vector_logic_5 -pg 1 -lvl 7 -x 2110 -y 880 -defaultsOSRD
+preplace inst fifo_reset_sync_0 -pg 1 -lvl 1 -x 70 -y 210 -defaultsOSRD
+preplace inst fifo_reset_sync_1 -pg 1 -lvl 3 -x 690 -y 760 -defaultsOSRD
+preplace inst fifo_reset_sync_2 -pg 1 -lvl 8 -x 2680 -y 730 -defaultsOSRD
+preplace inst fifo_reset_sync_3 -pg 1 -lvl 4 -x 1030 -y 390 -defaultsOSRD
+preplace inst system_ila_1 -pg 1 -lvl 10 -x 3540 -y 1050 -defaultsOSRD
+preplace inst system_ila_2 -pg 1 -lvl 11 -x 3820 -y 1090 -defaultsOSRD
+preplace inst system_ila_3 -pg 1 -lvl 3 -x 690 -y -90 -defaultsOSRD
+preplace inst cpri_rx_bit_align_0 -pg 1 -lvl 2 -x 330 -y -210 -defaultsOSRD
+preplace netloc clk_12288_1 1 0 4 -20 130 170 100 510 220 NJ
+preplace netloc clk_12288_rx_1 1 0 11 -30 980 NJ 980 N 980 NJ 980 NJ 980 1550 870 1930J 800 2300 660 3010 690 N 690 3680
+preplace netloc clk_wiz_0_clk_out1 1 3 6 830 310 1230 250 1580 250 NJ 250 2370 20 N
+preplace netloc clk_wiz_1_clk_out1 1 1 9 N 920 490 830 850 940 NJ 940 1540 940 NJ 940 2320J 980 2850J 1210 3410
+preplace netloc cpri_fra_gen_0_tx_k_char 1 4 6 1230 1230 NJ 1230 NJ 1230 NJ 1230 NJ 1230 3380
+preplace netloc cpri_fra_gen_0_tx_valid 1 2 8 540 1240 NJ 1240 NJ 1240 NJ 1240 NJ 1240 NJ 1240 NJ 1240 3400
+preplace netloc cpri_fra_gen_0_tx_word 1 4 6 1220 1250 NJ 1250 NJ 1250 NJ 1250 NJ 1250 3390
+preplace netloc cpri_fra_re_0_frame_error_count 1 8 1 2980 300n
+preplace netloc cpri_fra_re_0_i0 1 8 1 2900 140n
+preplace netloc cpri_fra_re_0_i1 1 8 1 2920 180n
+preplace netloc cpri_fra_re_0_i2 1 8 1 2940 220n
+preplace netloc cpri_fra_re_0_i3 1 8 1 2960 260n
+preplace netloc cpri_fra_re_0_iq_valid 1 8 1 2890 120n
+preplace netloc cpri_fra_re_0_q0 1 8 1 2910 160n
+preplace netloc cpri_fra_re_0_q1 1 8 1 2930 200n
+preplace netloc cpri_fra_re_0_q2 1 8 1 2950 240n
+preplace netloc cpri_fra_re_0_q3 1 8 1 2970 280n
+preplace netloc cpri_fra_re_0_rx_w_index 1 8 1 2860 60n
+preplace netloc cpri_fra_re_0_rx_x_index 1 8 1 2870 80n
+preplace netloc cpri_fra_re_0_rx_z_index 1 8 1 2880 100n
+preplace netloc cpri_fra_re_0_sync_locked 1 8 1 2850 40n
+preplace netloc cpri_rd_state_0_rd_state 1 4 1 1200 850n
+preplace netloc cpri_rd_state_1_rd_state 1 6 3 1940 560 N 560 3060
+preplace netloc cpri_rx_80to160_0_data_out 1 2 2 540 -240 860
+preplace netloc cpri_rx_80to160_0_data_valid 1 2 2 550 -230 830
+preplace netloc cpri_tx_160to80_0_data_out 1 9 3 NJ 780 3670 770 N
+preplace netloc cpri_tx_160to80_0_data_valid_out 1 9 3 NJ 800 3660 800 N
+preplace netloc cpri_tx_160to80_0_fifo_rd_en 1 5 6 1590 850 1950J 820 2370J 810 2850J 870 3420 930 3650
+preplace netloc cpri_word_8b10b_deco_0_any_code_error 1 7 2 2340 480 NJ
+preplace netloc cpri_word_8b10b_deco_0_any_disparity_error 1 7 2 2310 520 3070J
+preplace netloc cpri_word_8b10b_deco_0_code_error 1 7 2 2360 470 3010J
+preplace netloc cpri_word_8b10b_deco_0_data_out 1 7 2 2370 490 2990
+preplace netloc cpri_word_8b10b_deco_0_disparity_error 1 7 2 2320 500 3030J
+preplace netloc cpri_word_8b10b_deco_0_k_char 1 7 2 2330 530 3040J
+preplace netloc cpri_word_8b10b_deco_0_rd_out 1 5 4 1590 520 NJ 520 2290 540 3080
+preplace netloc cpri_word_8b10b_enco_0_code_out 1 5 1 1530 630n
+preplace netloc cpri_word_8b10b_enco_0_rd_out 1 3 3 860 950 NJ 950 1530
+preplace netloc fifo_generator_0_dout 1 5 6 1570 950 NJ 950 NJ 950 3040J 950 N 950 3630
+preplace netloc fifo_generator_0_empty 1 5 6 1580 860 1940J 810 2350J 800 2920J 880 3380 940 3640
+preplace netloc fifo_generator_0_full 1 5 2 1560 880 NJ
+preplace netloc fifo_generator_0_wr_rst_busy 1 6 1 NJ 680
+preplace netloc fifo_generator_1_dout 1 3 6 850 500 NJ 500 NJ 500 1950 570 N 570 3050
+preplace netloc fifo_generator_1_empty 1 3 2 840 460 1220
+preplace netloc fifo_generator_1_prog_empty 1 4 1 1210 130n
+preplace netloc fifo_read_ctrl_0_rd_en 1 3 6 860 300 1200J 260 1530 280 NJ 280 2350J 510 3000
+preplace netloc fifo_reset_sync_0_srst 1 1 3 N 200 480 210 830J
+preplace netloc fifo_reset_sync_0_srst_n 1 1 2 180 110 N
+preplace netloc fifo_reset_sync_1_srst 1 3 3 N 750 NJ 750 NJ
+preplace netloc fifo_reset_sync_1_srst_n 1 3 6 830 970 NJ 970 NJ 970 NJ 970 NJ 970 3030J
+preplace netloc fifo_reset_sync_2_srst_n 1 8 1 2870 740n
+preplace netloc fifo_reset_sync_3_srst_n 1 4 5 1230 440 1580 530 NJ 530 2300J 550 3020
+preplace netloc rst_n_1 1 0 8 -30 140 N 140 470 400 830 510 NJ 510 NJ 510 1930J 540 2280J
+preplace netloc util_vector_logic_0_Res 1 3 3 840 650 NJ 650 NJ
+preplace netloc util_vector_logic_3_Res 1 2 8 550 990 NJ 990 NJ 990 NJ 990 NJ 990 NJ 990 2870 1220 3420
+preplace netloc util_vector_logic_4_Res 1 7 1 2270 680n
+preplace netloc util_vector_logic_5_Res 1 7 1 2330J 880n
+preplace netloc data_in_1 1 0 3 NJ 100 160 -120 470
+preplace netloc data_valid_in_1 1 0 3 -30J 120 190 -110 480
+preplace netloc cpri_rx_bit_align_0_data_out 1 2 1 530 -240n
+preplace netloc cpri_rx_bit_align_0_data_valid_out 1 2 1 500 -220n
+preplace netloc cpri_rx_bit_align_0_bit_locked 1 2 1 520 -200n
+preplace netloc cpri_rx_bit_align_0_bit_offset 1 2 1 490 -180n
+levelinfo -pg 1 -50 70 330 690 1030 1380 1760 2110 2680 3230 3540 3820 3930
+pagesize -pg 1 -db -bbox -sgen -180 -300 4070 1450
 "
 }
-
+0

@@ -1,0 +1,46 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Wed Dec  2 09:59:44 2026
+# Process ID: 21852
+# Current directory: D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent18924 D:\FPGA\Vivaldo Project\INTERFACE\CPRI\10_cpri_rx_bit_align\Vivado\cpri_rx_bit_align.xpr
+# Log file: D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado/vivado.log
+# Journal file: D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado\vivado.jou
+# Running On: LAPTOP-CHCSI1R5, OS: Windows, CPU Frequency: 3194 MHz, CPU Physical cores: 16, Host memory: 21319 MB
+#-----------------------------------------------------------
+start_gui
+open_project {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado/cpri_rx_bit_align.xpr}
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado/cpri_rx_bit_align.srcs/sources_1/new/cpri_word_8b10b_decoder.v}}] -no_script -reset -force -quiet
+remove_files  {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado/cpri_rx_bit_align.srcs/sources_1/new/cpri_word_8b10b_decoder.v}}
+file delete -force {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado/cpri_rx_bit_align.srcs/sources_1/new/cpri_word_8b10b_decoder.v}
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/06_cpri_word_8b10b_encoder/Vivado/cpri_word_8b10b_encoder.srcs/sources_1/new/cpri_word_8b10b_encoder.v}}] -no_script -reset -force -quiet
+remove_files  {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/06_cpri_word_8b10b_encoder/Vivado/cpri_word_8b10b_encoder.srcs/sources_1/new/cpri_word_8b10b_encoder.v}}
+export_ip_user_files -of_objects  [get_files {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/07_cpri_8b10b_decoder/Vivado/decoder_8b10b.srcs/sources_1/new/decoder_8b10b.v}}] -no_script -reset -force -quiet
+remove_files  {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/07_cpri_8b10b_decoder/Vivado/decoder_8b10b.srcs/sources_1/new/decoder_8b10b.v}}
+export_ip_user_files -of_objects  [get_files {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/05_cpri_8b10b/Vivado/cpri_8b10b.srcs/sources_1/new/encoder_8b10b.v}}] -no_script -reset -force -quiet
+remove_files  {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/05_cpri_8b10b/Vivado/cpri_8b10b.srcs/sources_1/new/encoder_8b10b.v}}
+close [ open {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado/cpri_rx_bit_align.srcs/sources_1/new/cpri_rx_bit_align.v} w ]
+add_files {{D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado/cpri_rx_bit_align.srcs/sources_1/new/cpri_rx_bit_align.v}}
+launch_simulation
+source tb_cpri_rx_bit_align.tcl
+close_sim
+launch_simulation
+source tb_cpri_rx_bit_align.tcl
+save_wave_config {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado/tb_cpri_rx_bit_align_behav.wcfg}
+current_wave_config {tb_cpri_rx_bit_align_behav.wcfg}
+add_wave {{/tb_cpri_rx_bit_align/clk}} {{/tb_cpri_rx_bit_align/rst_n}} {{/tb_cpri_rx_bit_align/data_in}} {{/tb_cpri_rx_bit_align/data_valid_in}} {{/tb_cpri_rx_bit_align/data_out}} {{/tb_cpri_rx_bit_align/data_valid_out}} {{/tb_cpri_rx_bit_align/bit_locked}} {{/tb_cpri_rx_bit_align/bit_offset}} {{/tb_cpri_rx_bit_align/tx_data}} {{/tb_cpri_rx_bit_align/tx_window}} {{/tb_cpri_rx_bit_align/i}} {{/tb_cpri_rx_bit_align/offset}} {{/tb_cpri_rx_bit_align/K28_5}} {{/tb_cpri_rx_bit_align/D0_0}} 
+current_wave_config {tb_cpri_rx_bit_align_behav.wcfg}
+add_wave {{/tb_cpri_rx_bit_align/dut/clk}} {{/tb_cpri_rx_bit_align/dut/rst_n}} {{/tb_cpri_rx_bit_align/dut/data_in}} {{/tb_cpri_rx_bit_align/dut/data_valid_in}} {{/tb_cpri_rx_bit_align/dut/data_out}} {{/tb_cpri_rx_bit_align/dut/data_valid_out}} {{/tb_cpri_rx_bit_align/dut/bit_locked}} {{/tb_cpri_rx_bit_align/dut/bit_offset}} {{/tb_cpri_rx_bit_align/dut/prev_data}} {{/tb_cpri_rx_bit_align/dut/prev_valid}} {{/tb_cpri_rx_bit_align/dut/data_window}} {{/tb_cpri_rx_bit_align/dut/sync_match}} {{/tb_cpri_rx_bit_align/dut/window_reg}} {{/tb_cpri_rx_bit_align/dut/match_reg}} {{/tb_cpri_rx_bit_align/dut/window_valid}} {{/tb_cpri_rx_bit_align/dut/sync_found}} {{/tb_cpri_rx_bit_align/dut/found_offset}} {{/tb_cpri_rx_bit_align/dut/i}} {{/tb_cpri_rx_bit_align/dut/offset_sel}} {{/tb_cpri_rx_bit_align/dut/aligned_data}} {{/tb_cpri_rx_bit_align/dut/SYNC_NEG}} {{/tb_cpri_rx_bit_align/dut/SYNC_POS}} 
+save_wave_config {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado/tb_cpri_rx_bit_align_behav.wcfg}
+relaunch_sim
+relaunch_sim
+relaunch_sim
+relaunch_sim
+relaunch_sim
+save_wave_config {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado/tb_cpri_rx_bit_align_behav.wcfg}
+save_wave_config {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado/tb_cpri_rx_bit_align_behav.wcfg}

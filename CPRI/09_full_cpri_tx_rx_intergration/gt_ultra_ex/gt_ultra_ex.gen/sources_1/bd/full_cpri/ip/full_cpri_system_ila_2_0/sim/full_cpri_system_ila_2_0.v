@@ -58,7 +58,11 @@ module full_cpri_system_ila_2_0 (
   probe0,
   probe1,
   probe2,
-  probe3
+  probe3,
+  probe4,
+  probe5,
+  probe6,
+  probe7
 );
 
 (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.clk, FREQ_HZ 122880000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN full_cpri_clk_12288_rx, INSERT_VIP 0" *)
@@ -68,12 +72,20 @@ input wire [79 : 0] probe0;
 input wire [0 : 0] probe1;
 input wire [159 : 0] probe2;
 input wire [0 : 0] probe3;
+input wire [79 : 0] probe4;
+input wire [0 : 0] probe5;
+input wire [0 : 0] probe6;
+input wire [6 : 0] probe7;
 
   bd_8e95 inst (
     .clk(clk),
     .probe0(probe0),
     .probe1(probe1),
     .probe2(probe2),
-    .probe3(probe3)
+    .probe3(probe3),
+    .probe4(probe4),
+    .probe5(probe5),
+    .probe6(probe6),
+    .probe7(probe7)
   );
 endmodule

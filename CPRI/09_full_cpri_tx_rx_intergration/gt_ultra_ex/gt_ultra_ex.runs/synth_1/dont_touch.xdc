@@ -108,6 +108,9 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==bd_8e95 || 
 # IP: d:/FPGA/Vivaldo Project/INTERFACE/CPRI/09_full_cpri_tx_rx_intergration/gt_ultra_ex/gt_ultra_ex.gen/sources_1/bd/full_cpri/ip/full_cpri_system_ila_2_0/bd_0/ip/ip_0/bd_8e95_ila_lib_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==bd_8e95_ila_lib_0 || ORIG_REF_NAME==bd_8e95_ila_lib_0} -quiet] -quiet
 
+# IP: bd/full_cpri/ip/full_cpri_cpri_rx_bit_align_0_0/full_cpri_cpri_rx_bit_align_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==full_cpri_cpri_rx_bit_align_0_0 || ORIG_REF_NAME==full_cpri_cpri_rx_bit_align_0_0} -quiet] -quiet
+
 # IP: ip/clk_wiz_100mhz/clk_wiz_100mhz.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==clk_wiz_100mhz || ORIG_REF_NAME==clk_wiz_100mhz} -quiet] -quiet
 

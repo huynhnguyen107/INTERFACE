@@ -1,49 +1,87 @@
-## 08 - CPRI Word 8B/10B Decoder
+## 09 - Full CPRI TX/RX Integration
 
-This module decodes one 160-bit 8B/10B CPRI word back into the original 128-bit data word.
+This project integrates all previously developed CPRI modules into a complete transmitter and receiver system operating at the CPRI Option 7 line rate of 9.8304 Gbps.
 
-```text
-160 bits = 16 × 10-bit encoded symbols
-```
+The complete TX/RX architecture is implemented on the AMD Kria KR260 using a GTH transceiver in RAW mode and an SFP+ optical loopback.
 
-Each 10-bit symbol is decoded using the 8B/10B decoder developed in Part 07:
+### Transmitter
 
 ```text
-16 × 10-bit
-    ↓
-16 × 8B/10B Decoders
-    ↓
-16 × 8-bit
-    ↓
-128-bit CPRI word
+CPRI Frame Generator
+        ↓ 128-bit
+8B/10B Word Encoder
+        ↓ 160-bit
+TX Asynchronous FIFO
+        ↓ 160-bit
+TX Gearbox (160 → 80 bits)
+        ↓ 80-bit
+GTH Transmitter
 ```
 
-Running disparity is chained through all 16 decoders:
+### Optical Link
 
 ```text
-rd_in
-  ↓
-Symbol15
-  ↓
-Symbol14
-  ↓
-...
-  ↓
-Symbol0
-  ↓
-rd_out
+GTH TX
+   ↓
+SFP+ Optical Transmitter
+   ↓
+Optical Loopback
+   ↓
+SFP+ Optical Receiver
+   ↓
+GTH RX
 ```
 
-The decoder also reconstructs the K-character information for each byte.
-
-Main outputs:
+### Receiver
 
 ```text
-data_out[127:0]
-k_char[15:0]
-rd_out
-code_error[15:0]
-disparity_error[15:0]
+GTH Receiver
+        ↓ 80-bit
+RX Bit and Word Alignment
+        ↓ 80-bit
+RX Gearbox (80 → 160 bits)
+        ↓ 160-bit
+RX Asynchronous FIFO
+        ↓ 160-bit
+8B/10B Word Decoder
+        ↓ 128-bit
+CPRI Frame Receiver
+        ↓
+Recovered IQ Data
 ```
 
-The module was verified using a full 128-bit → 160-bit → 128-bit encoder/decoder loopback with no decoding or disparity errors.
+Asynchronous FIFOs are used to handle clock domain crossing between the CPRI processing logic and the GTH transceiver.
+
+```text
+CPRI processing clock: 61.44 MHz
+GTH user clock:       122.88 MHz
+Serial line rate:       9.8304 Gbps
+```
+
+A custom RX alignment module detects the K28.5 synchronization pattern using a 160-bit sliding window and restores the correct bit and word boundaries before decoding.
+
+### Hardware Verification
+
+The complete system was verified through behavioral simulation and hardware testing using Vivado ILA and VIO.
+
+Hardware verification results:
+
+- Successful SFP+ optical loopback at 9.8304 Gbps.
+- Successful clock domain crossing using asynchronous FIFOs.
+- Successful bit and word alignment with a detected offset of 5 bits(depends).
+- Successful 8B/10B decoding and CPRI frame synchronization.
+- Correct word, basic frame, and hyperframe indices.
+- Zero recorded frame errors during the observed hardware test.
+- Correct recovery of the transmitted IQ test pattern.
+
+```text
+sync_locked       = 1
+frame_error_count = 0
+bit_locked        = 1
+bit_offset        = 5
+
+I = sample_counter
+Q = ~sample_counter
+```
+
+The hardware results demonstrate successful end-to-end CPRI frame transmission, synchronization, decoding, and IQ data recovery over a real optical link.

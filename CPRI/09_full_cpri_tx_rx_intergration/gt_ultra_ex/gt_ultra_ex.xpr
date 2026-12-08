@@ -166,6 +166,13 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
+      <File Path="$PPRDIR/../../10_cpri_rx_bit_align/Vivado/cpri_rx_bit_align.srcs/sources_1/new/cpri_rx_bit_align.v">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
       <File Path="$PSRCDIR/sources_1/ip/gt_ultra/gt_ultra.xci">
         <FileInfo>
           <Attr Name="ImportPath" Val="$PPRDIR/../Vivado/full_cpri_tx_rx_intergration.srcs/sources_1/ip/gt_ultra/gt_ultra.xci"/>

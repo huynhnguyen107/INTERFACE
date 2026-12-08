@@ -35,7 +35,8 @@
       "fifo_reset_sync_3": "",
       "system_ila_1": "",
       "system_ila_2": "",
-      "system_ila_3": ""
+      "system_ila_3": "",
+      "cpri_rx_bit_align_0": ""
     },
     "ports": {
       "clk_12288_rx": {
@@ -1139,7 +1140,68 @@
             "value": "NATIVE"
           },
           "C_NUM_OF_PROBES": {
-            "value": "4"
+            "value": "8"
+          }
+        }
+      },
+      "cpri_rx_bit_align_0": {
+        "vlnv": "xilinx.com:module_ref:cpri_rx_bit_align:1.0",
+        "xci_name": "full_cpri_cpri_rx_bit_align_0_0",
+        "xci_path": "ip\\full_cpri_cpri_rx_bit_align_0_0\\full_cpri_cpri_rx_bit_align_0_0.xci",
+        "inst_hier_path": "cpri_rx_bit_align_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "cpri_rx_bit_align",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "122880000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_cpri_clk_12288_rx",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "data_in": {
+            "direction": "I",
+            "left": "79",
+            "right": "0"
+          },
+          "data_valid_in": {
+            "direction": "I"
+          },
+          "data_out": {
+            "direction": "O",
+            "left": "79",
+            "right": "0"
+          },
+          "data_valid_out": {
+            "direction": "O"
+          },
+          "bit_locked": {
+            "direction": "O"
+          },
+          "bit_offset": {
+            "direction": "O",
+            "left": "6",
+            "right": "0"
           }
         }
       }
@@ -1152,7 +1214,8 @@
           "cpri_rx_80to160_0/clk",
           "fifo_generator_1/wr_clk",
           "fifo_reset_sync_0/clk",
-          "system_ila_3/clk"
+          "system_ila_3/clk",
+          "cpri_rx_bit_align_0/clk"
         ]
       },
       "clk_12288_rx_1": {
@@ -1318,6 +1381,32 @@
           "system_ila_3/probe3"
         ]
       },
+      "cpri_rx_bit_align_0_bit_locked": {
+        "ports": [
+          "cpri_rx_bit_align_0/bit_locked",
+          "system_ila_3/probe6"
+        ]
+      },
+      "cpri_rx_bit_align_0_bit_offset": {
+        "ports": [
+          "cpri_rx_bit_align_0/bit_offset",
+          "system_ila_3/probe7"
+        ]
+      },
+      "cpri_rx_bit_align_0_data_out": {
+        "ports": [
+          "cpri_rx_bit_align_0/data_out",
+          "cpri_rx_80to160_0/data_in",
+          "system_ila_3/probe4"
+        ]
+      },
+      "cpri_rx_bit_align_0_data_valid_out": {
+        "ports": [
+          "cpri_rx_bit_align_0/data_valid_out",
+          "cpri_rx_80to160_0/data_valid_in",
+          "system_ila_3/probe5"
+        ]
+      },
       "cpri_tx_160to80_0_data_out": {
         "ports": [
           "cpri_tx_160to80_0/data_out",
@@ -1398,14 +1487,14 @@
       "data_in_1": {
         "ports": [
           "data_in",
-          "cpri_rx_80to160_0/data_in",
+          "cpri_rx_bit_align_0/data_in",
           "system_ila_3/probe0"
         ]
       },
       "data_valid_in_1": {
         "ports": [
           "data_valid_in",
-          "cpri_rx_80to160_0/data_valid_in",
+          "cpri_rx_bit_align_0/data_valid_in",
           "system_ila_3/probe1"
         ]
       },
@@ -1472,7 +1561,8 @@
       "fifo_reset_sync_0_srst_n": {
         "ports": [
           "fifo_reset_sync_0/srst_n",
-          "cpri_rx_80to160_0/rst_n"
+          "cpri_rx_80to160_0/rst_n",
+          "cpri_rx_bit_align_0/rst_n"
         ]
       },
       "fifo_reset_sync_1_srst": {

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
-<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Thu Nov 26 12:07:59 2026" VIVADOVERSION="2022.2">
+<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Tue Dec  8 09:16:03 2026" VIVADOVERSION="2022.2">
 
   <SYSTEMINFO ARCH="zynquplus" BOARD="xilinx.com:kr260_som:part0:1.1" DEVICE="xck26" NAME="full_cpri" PACKAGE="sfvc784" SPEEDGRADE="-2LV"/>
 
@@ -11,6 +11,7 @@
         <CONNECTION INSTANCE="fifo_generator_1" PORT="wr_clk"/>
         <CONNECTION INSTANCE="fifo_reset_sync_0" PORT="clk"/>
         <CONNECTION INSTANCE="system_ila_3" PORT="clk"/>
+        <CONNECTION INSTANCE="cpri_rx_bit_align_0" PORT="clk"/>
       </CONNECTIONS>
     </PORT>
     <PORT CLKFREQUENCY="122880000" DIR="I" NAME="clk_12288_tx" SIGIS="clk" SIGNAME="External_Ports_clk_12288_tx">
@@ -24,7 +25,7 @@
     </PORT>
     <PORT DIR="I" LEFT="79" NAME="data_in" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_data_in">
       <CONNECTIONS>
-        <CONNECTION INSTANCE="cpri_rx_80to160_0" PORT="data_in"/>
+        <CONNECTION INSTANCE="cpri_rx_bit_align_0" PORT="data_in"/>
         <CONNECTION INSTANCE="system_ila_3" PORT="probe0"/>
       </CONNECTIONS>
     </PORT>
@@ -35,7 +36,7 @@
     </PORT>
     <PORT DIR="I" NAME="data_valid_in" SIGIS="undef" SIGNAME="External_Ports_data_valid_in">
       <CONNECTIONS>
-        <CONNECTION INSTANCE="cpri_rx_80to160_0" PORT="data_valid_in"/>
+        <CONNECTION INSTANCE="cpri_rx_bit_align_0" PORT="data_valid_in"/>
         <CONNECTION INSTANCE="system_ila_3" PORT="probe1"/>
       </CONNECTIONS>
     </PORT>
@@ -1488,14 +1489,14 @@
             <CONNECTION INSTANCE="fifo_reset_sync_0" PORT="srst_n"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" LEFT="79" NAME="data_in" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_data_in">
+        <PORT DIR="I" LEFT="79" NAME="data_in" RIGHT="0" SIGIS="undef" SIGNAME="cpri_rx_bit_align_0_data_out">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="data_in"/>
+            <CONNECTION INSTANCE="cpri_rx_bit_align_0" PORT="data_out"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" NAME="data_valid_in" SIGIS="undef" SIGNAME="External_Ports_data_valid_in">
+        <PORT DIR="I" NAME="data_valid_in" SIGIS="undef" SIGNAME="cpri_rx_bit_align_0_data_valid_out">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="External_Ports" PORT="data_valid_in"/>
+            <CONNECTION INSTANCE="cpri_rx_bit_align_0" PORT="data_valid_out"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" LEFT="159" NAME="data_out" RIGHT="0" SIGIS="undef" SIGNAME="cpri_rx_80to160_0_data_out">
@@ -1508,6 +1509,58 @@
           <CONNECTIONS>
             <CONNECTION INSTANCE="fifo_generator_1" PORT="wr_en"/>
             <CONNECTION INSTANCE="system_ila_3" PORT="probe3"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/cpri_rx_bit_align_0" HWVERSION="1.0" INSTANCE="cpri_rx_bit_align_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="cpri_rx_bit_align" VLNV="xilinx.com:module_ref:cpri_rx_bit_align:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="Component_Name" VALUE="full_cpri_cpri_rx_bit_align_0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT CLKFREQUENCY="122880000" DIR="I" NAME="clk" SIGIS="clk" SIGNAME="External_Ports_clk_12288_rx">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="clk_12288_rx"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="rst_n" POLARITY="ACTIVE_LOW" SIGIS="rst" SIGNAME="fifo_reset_sync_0_srst_n">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fifo_reset_sync_0" PORT="srst_n"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="79" NAME="data_in" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_data_in">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="data_in"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="data_valid_in" SIGIS="undef" SIGNAME="External_Ports_data_valid_in">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="data_valid_in"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="79" NAME="data_out" RIGHT="0" SIGIS="undef" SIGNAME="cpri_rx_bit_align_0_data_out">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="cpri_rx_80to160_0" PORT="data_in"/>
+            <CONNECTION INSTANCE="system_ila_3" PORT="probe4"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="data_valid_out" SIGIS="undef" SIGNAME="cpri_rx_bit_align_0_data_valid_out">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="cpri_rx_80to160_0" PORT="data_valid_in"/>
+            <CONNECTION INSTANCE="system_ila_3" PORT="probe5"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="bit_locked" SIGIS="undef" SIGNAME="cpri_rx_bit_align_0_bit_locked">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="system_ila_3" PORT="probe6"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="6" NAME="bit_offset" RIGHT="0" SIGIS="undef" SIGNAME="cpri_rx_bit_align_0_bit_offset">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="system_ila_3" PORT="probe7"/>
           </CONNECTIONS>
         </PORT>
       </PORTS>
@@ -2610,6 +2663,7 @@
         <PORT DIR="O" NAME="srst_n" SIGIS="undef" SIGNAME="fifo_reset_sync_0_srst_n">
           <CONNECTIONS>
             <CONNECTION INSTANCE="cpri_rx_80to160_0" PORT="rst_n"/>
+            <CONNECTION INSTANCE="cpri_rx_bit_align_0" PORT="rst_n"/>
           </CONNECTIONS>
         </PORT>
       </PORTS>
@@ -16975,7 +17029,7 @@
         <PARAMETER NAME="C_PROBE1_WIDTH" VALUE="1"/>
         <PARAMETER NAME="C_PROBE0_WIDTH" VALUE="1"/>
         <PARAMETER NAME="C_DATA_DEPTH" VALUE="1024"/>
-        <PARAMETER NAME="C_NUM_OF_PROBES" VALUE="4"/>
+        <PARAMETER NAME="C_NUM_OF_PROBES" VALUE="8"/>
         <PARAMETER NAME="C_XLNX_HW_PROBE_INFO" VALUE="DEFAULT"/>
         <PARAMETER NAME="Component_Name" VALUE="full_cpri_system_ila_2_0"/>
         <PARAMETER NAME="C_PROBE70_WIDTH" VALUE="1"/>
@@ -18266,6 +18320,26 @@
         <PORT DIR="I" LEFT="0" NAME="probe3" RIGHT="0" SIGIS="undef" SIGNAME="cpri_rx_80to160_0_data_valid">
           <CONNECTIONS>
             <CONNECTION INSTANCE="cpri_rx_80to160_0" PORT="data_valid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="79" NAME="probe4" RIGHT="0" SIGIS="undef" SIGNAME="cpri_rx_bit_align_0_data_out">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="cpri_rx_bit_align_0" PORT="data_out"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="probe5" RIGHT="0" SIGIS="undef" SIGNAME="cpri_rx_bit_align_0_data_valid_out">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="cpri_rx_bit_align_0" PORT="data_valid_out"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="probe6" RIGHT="0" SIGIS="undef" SIGNAME="cpri_rx_bit_align_0_bit_locked">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="cpri_rx_bit_align_0" PORT="bit_locked"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="6" NAME="probe7" RIGHT="0" SIGIS="undef" SIGNAME="cpri_rx_bit_align_0_bit_offset">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="cpri_rx_bit_align_0" PORT="bit_offset"/>
           </CONNECTIONS>
         </PORT>
       </PORTS>

@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
-| Date             : Fri Nov 27 12:49:42 2026
+| Date             : Tue Dec  8 09:31:56 2026
 | Host             : LAPTOP-CHCSI1R5 running 64-bit major release  (build 9200)
 | Command          : report_power -file gt_ultra_example_top_power_routed.rpt -pb gt_ultra_example_top_power_summary_routed.pb -rpx gt_ultra_example_top_power_routed.rpx
 | Design           : gt_ultra_example_top
@@ -30,10 +30,10 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 0.982        |
+| Total On-Chip Power (W)  | 0.994        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.660        |
+| Dynamic (W)              | 0.673        |
 | Device Static (W)        | 0.322        |
 | Effective TJA (C/W)      | 2.3          |
 | Max Ambient (C)          | 82.7         |
@@ -52,22 +52,22 @@ Table of Contents
 +--------------------------+-----------+----------+-----------+-----------------+
 | On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
 +--------------------------+-----------+----------+-----------+-----------------+
-| Clocks                   |     0.037 |       17 |       --- |             --- |
-| CLB Logic                |     0.009 |    24594 |       --- |             --- |
-|   LUT as Shift Register  |     0.004 |     1485 |     57600 |            2.58 |
-|   LUT as Logic           |     0.004 |     6283 |    117120 |            5.36 |
-|   Register               |    <0.001 |    12455 |    234240 |            5.32 |
+| Clocks                   |     0.040 |       17 |       --- |             --- |
+| CLB Logic                |     0.012 |    27353 |       --- |             --- |
+|   LUT as Logic           |     0.006 |     7559 |    117120 |            6.45 |
+|   LUT as Shift Register  |     0.005 |     1587 |     57600 |            2.76 |
+|   Register               |    <0.001 |    13418 |    234240 |            5.73 |
 |   LUT as Distributed RAM |    <0.001 |       20 |     57600 |            0.03 |
-|   CARRY8                 |    <0.001 |      159 |     14640 |            1.09 |
-|   Others                 |     0.000 |     1286 |       --- |             --- |
-|   F7/F8 Muxes            |     0.000 |      224 |    117120 |            0.19 |
-| Signals                  |     0.008 |    18963 |       --- |             --- |
-| Block RAM                |     0.018 |     45.5 |       144 |           31.60 |
+|   CARRY8                 |    <0.001 |      168 |     14640 |            1.15 |
+|   Others                 |     0.000 |     1346 |       --- |             --- |
+|   F7/F8 Muxes            |     0.000 |      236 |    117120 |            0.20 |
+| Signals                  |     0.012 |    21222 |       --- |             --- |
+| Block RAM                |     0.019 |       48 |       144 |           33.33 |
 | MMCM                     |     0.292 |        0 |       --- |             --- |
 | I/O                      |     0.006 |        2 |       189 |            1.06 |
 | GTH                      |     0.291 |        1 |         4 |           25.00 |
 | Static Power             |     0.322 |          |           |                 |
-| Total                    |     0.982 |          |           |                 |
+| Total                    |     0.994 |          |           |                 |
 +--------------------------+-----------+----------+-----------+-----------------+
 
 
@@ -77,7 +77,7 @@ Table of Contents
 +-----------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source          | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +-----------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint          |       0.720 |     0.202 |       0.130 |      0.072 |       NA    | Unspecified | NA         |
+| Vccint          |       0.720 |     0.219 |       0.147 |      0.073 |       NA    | Unspecified | NA         |
 | Vccint_io       |       0.850 |     0.036 |       0.001 |      0.036 |       NA    | Unspecified | NA         |
 | Vccbram         |       0.850 |     0.004 |       0.003 |      0.001 |       NA    | Unspecified | NA         |
 | Vccaux          |       1.800 |     0.238 |       0.162 |      0.076 |       NA    | Unspecified | NA         |
@@ -176,19 +176,21 @@ Table of Contents
 +----------------------------+-----------+
 | Name                       | Power (W) |
 +----------------------------+-----------+
-| gt_ultra_example_top       |     0.660 |
+| gt_ultra_example_top       |     0.673 |
 |   clk_wiz_100mhz           |     0.097 |
 |     inst                   |     0.097 |
 |   dbg_hub                  |     0.002 |
 |     inst                   |     0.002 |
 |       BSCANID.u_xsdbm_id   |     0.002 |
-|   dut_full_cpri            |     0.258 |
+|   dut_full_cpri            |     0.270 |
 |     clk_wiz_0              |     0.097 |
 |       inst                 |     0.097 |
 |     clk_wiz_1              |     0.097 |
 |       inst                 |     0.097 |
 |     cpri_rx_80to160_0      |     0.002 |
 |       inst                 |     0.002 |
+|     cpri_rx_bit_align_0    |     0.006 |
+|       inst                 |     0.006 |
 |     cpri_word_8b10b_enco_0 |     0.002 |
 |     fifo_generator_0       |     0.002 |
 |       U0                   |     0.002 |
@@ -200,11 +202,11 @@ Table of Contents
 |       inst                 |     0.008 |
 |     system_ila_2           |     0.013 |
 |       inst                 |     0.013 |
-|     system_ila_3           |     0.015 |
-|       inst                 |     0.015 |
+|     system_ila_3           |     0.020 |
+|       inst                 |     0.020 |
 |   example_wrapper_inst     |     0.296 |
-|     gt_ultra_inst          |     0.295 |
-|       inst                 |     0.295 |
+|     gt_ultra_inst          |     0.296 |
+|       inst                 |     0.296 |
 |   gt_ultra_vio_0_inst      |     0.001 |
 |     inst                   |     0.001 |
 +----------------------------+-----------+

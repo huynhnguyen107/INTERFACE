@@ -2,10 +2,10 @@
 <Root MajorVersion="0" MinorVersion="40">
   <CompositeFile CompositeFileTopName="full_cpri" CanBeSetAsTop="true" CanDisplayChildGraph="true">
     <Description>Composite Fileset</Description>
-    <Generation Name="SYNTHESIS" State="GENERATED" Timestamp="1795712879"/>
-    <Generation Name="IMPLEMENTATION" State="GENERATED" Timestamp="1795712879"/>
-    <Generation Name="SIMULATION" State="GENERATED" Timestamp="1795712879"/>
-    <Generation Name="HW_HANDOFF" State="GENERATED" Timestamp="1795712879"/>
+    <Generation Name="SYNTHESIS" State="GENERATED" Timestamp="1796739364"/>
+    <Generation Name="IMPLEMENTATION" State="GENERATED" Timestamp="1796739364"/>
+    <Generation Name="SIMULATION" State="GENERATED" Timestamp="1796739364"/>
+    <Generation Name="HW_HANDOFF" State="GENERATED" Timestamp="1796739364"/>
     <FileCollection Name="SOURCES" Type="SOURCES">
       <File Name="synth\full_cpri.v" Type="Verilog">
         <Properties IsEditable="false" IsVisible="true" IsNetlistSimulation="false" Timestamp="0" IsTrackable="false" IsStatusTracked="false"/>
