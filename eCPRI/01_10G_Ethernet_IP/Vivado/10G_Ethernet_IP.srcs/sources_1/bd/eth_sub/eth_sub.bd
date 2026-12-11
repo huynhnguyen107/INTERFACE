@@ -1,0 +1,35 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x0",
+      "device": "xck26-sfvc784-2LV-c",
+      "gen_directory": "../../../../10G_Ethernet_IP.gen/sources_1/bd/eth_sub",
+      "name": "eth_sub",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2022.2"
+    },
+    "design_tree": {
+      "xxv_ethernet_0": ""
+    },
+    "components": {
+      "xxv_ethernet_0": {
+        "vlnv": "xilinx.com:ip:xxv_ethernet:4.1",
+        "xci_name": "eth_sub_xxv_ethernet_0_0",
+        "xci_path": "ip\\eth_sub_xxv_ethernet_0_0\\eth_sub_xxv_ethernet_0_0.xci",
+        "inst_hier_path": "xxv_ethernet_0",
+        "parameters": {
+          "BASE_R_KR": {
+            "value": "BASE-R"
+          },
+          "INCLUDE_AXI4_INTERFACE": {
+            "value": "0"
+          },
+          "LANE1_GT_LOC": {
+            "value": "X0Y6"
+          }
+        }
+      }
+    }
+  }
+}

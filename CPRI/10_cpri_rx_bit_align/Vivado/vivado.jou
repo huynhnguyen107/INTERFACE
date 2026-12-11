@@ -44,3 +44,4 @@ relaunch_sim
 relaunch_sim
 save_wave_config {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado/tb_cpri_rx_bit_align_behav.wcfg}
 save_wave_config {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado/tb_cpri_rx_bit_align_behav.wcfg}
+close_sim

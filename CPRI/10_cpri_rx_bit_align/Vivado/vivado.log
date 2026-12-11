@@ -392,3 +392,7 @@ Time resolution is 1 ps
 relaunch_sim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:07 . Memory (MB): peak = 1214.289 ; gain = 0.000
 save_wave_config {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado/tb_cpri_rx_bit_align_behav.wcfg}
 save_wave_config {D:/FPGA/Vivaldo Project/INTERFACE/CPRI/10_cpri_rx_bit_align/Vivado/tb_cpri_rx_bit_align_behav.wcfg}
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 10 14:43:12 2026...
