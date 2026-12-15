@@ -1,0 +1,8 @@
+0.7
+2020.2
+Oct 14 2022
+05:20:55
+D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/02_ecpri_packet_generator/Vivado/ecpri_packet_generator.srcs/sources_1/new/eCPRI_Packet_Generator.v,1797266349,verilog,,D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/04_ethernet_encapsulation/Vivado/ethernet_encapsulation.srcs/sources_1/new/ethernet_encapsulation.v,,ecpri_packet_generator,,,,,,,,
+D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/04_ethernet_encapsulation/Vivado/ethernet_encapsulation.sim/sim_1/behav/xsim/glbl.v,1665704903,verilog,,,,glbl,,,,,,,,
+D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/04_ethernet_encapsulation/Vivado/ethernet_encapsulation.srcs/sim_1/new/tb_ethernet_encapsulation.v,1797350758,verilog,,,,tb_ethernet_encapsulation,,,,,,,,
+D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/04_ethernet_encapsulation/Vivado/ethernet_encapsulation.srcs/sources_1/new/ethernet_encapsulation.v,1797350439,verilog,,D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/04_ethernet_encapsulation/Vivado/ethernet_encapsulation.srcs/sim_1/new/tb_ethernet_encapsulation.v,,ethernet_encapsulation,,,,,,,,

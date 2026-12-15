@@ -18,3 +18,27 @@ remove_files  {{D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vi
 file delete -force {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sources_1/new/eCPRI_Packet_Generator.v}
 close [ open {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sources_1/new/ecpri_packet_parser.v} w ]
 add_files {{D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sources_1/new/ecpri_packet_parser.v}}
+export_ip_user_files -of_objects  [get_files {{D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sim_1/new/tb.v}}] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 {{D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sim_1/new/tb.v}}
+file delete -force {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sim_1/new/tb.v}
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sim_1/new/tb_ecpri_packet_parser.v} w ]
+add_files -fileset sim_1 {{D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sim_1/new/tb_ecpri_packet_parser.v}}
+update_compile_order -fileset sim_1
+update_compile_order -fileset sim_1
+launch_simulation
+add_files -norecurse {{D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/02_ecpri_packet_generator/Vivado/ecpri_packet_generator.srcs/sources_1/new/eCPRI_Packet_Generator.v}}
+launch_simulation
+source tb_ecpri_packet_parser.tcl
+update_compile_order -fileset sources_1
+close_sim
+launch_simulation
+source tb_ecpri_packet_parser.tcl
+current_wave_config {Untitled 2}
+add_wave {{/tb_ecpri_packet_parser/generator/clk}} {{/tb_ecpri_packet_parser/generator/rst_n}} {{/tb_ecpri_packet_parser/generator/start}} {{/tb_ecpri_packet_parser/generator/tready}} {{/tb_ecpri_packet_parser/generator/tdata}} {{/tb_ecpri_packet_parser/generator/tkeep}} {{/tb_ecpri_packet_parser/generator/tvalid}} {{/tb_ecpri_packet_parser/generator/tlast}} {{/tb_ecpri_packet_parser/generator/busy}} {{/tb_ecpri_packet_parser/generator/seq_id}} {{/tb_ecpri_packet_parser/generator/sample_counter}} {{/tb_ecpri_packet_parser/generator/beat_index}} {{/tb_ecpri_packet_parser/generator/i0}} {{/tb_ecpri_packet_parser/generator/q0}} {{/tb_ecpri_packet_parser/generator/i1}} {{/tb_ecpri_packet_parser/generator/q1}} {{/tb_ecpri_packet_parser/generator/REVISION}} {{/tb_ecpri_packet_parser/generator/MESSAGE_TYPE}} {{/tb_ecpri_packet_parser/generator/PAYLOAD_SIZE}} {{/tb_ecpri_packet_parser/generator/PC_ID}} 
+current_wave_config {Untitled 2}
+add_wave {{/tb_ecpri_packet_parser/parser/clk}} {{/tb_ecpri_packet_parser/parser/rst_n}} {{/tb_ecpri_packet_parser/parser/tdata}} {{/tb_ecpri_packet_parser/parser/tkeep}} {{/tb_ecpri_packet_parser/parser/tvalid}} {{/tb_ecpri_packet_parser/parser/tlast}} {{/tb_ecpri_packet_parser/parser/tready}} {{/tb_ecpri_packet_parser/parser/iq_ready}} {{/tb_ecpri_packet_parser/parser/iq_valid}} {{/tb_ecpri_packet_parser/parser/pc_id}} {{/tb_ecpri_packet_parser/parser/seq_id}} {{/tb_ecpri_packet_parser/parser/i0}} {{/tb_ecpri_packet_parser/parser/q0}} {{/tb_ecpri_packet_parser/parser/i1}} {{/tb_ecpri_packet_parser/parser/q1}} {{/tb_ecpri_packet_parser/parser/packet_done}} {{/tb_ecpri_packet_parser/parser/packet_count}} {{/tb_ecpri_packet_parser/parser/packet_error_count}} {{/tb_ecpri_packet_parser/parser/state}} {{/tb_ecpri_packet_parser/parser/beat_index}} {{/tb_ecpri_packet_parser/parser/revision}} {{/tb_ecpri_packet_parser/parser/reserved}} {{/tb_ecpri_packet_parser/parser/concatenation}} {{/tb_ecpri_packet_parser/parser/message_type}} {{/tb_ecpri_packet_parser/parser/payload_size}} {{/tb_ecpri_packet_parser/parser/header_ok}} {{/tb_ecpri_packet_parser/parser/payload_ok}} {{/tb_ecpri_packet_parser/parser/HEADER}} {{/tb_ecpri_packet_parser/parser/PAYLOAD}} {{/tb_ecpri_packet_parser/parser/DROP}} 
+save_wave_config {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/tb_ecpri_packet_parser_behav.wcfg}
+relaunch_sim
+save_wave_config {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/tb_ecpri_packet_parser_behav.wcfg}
+close_sim

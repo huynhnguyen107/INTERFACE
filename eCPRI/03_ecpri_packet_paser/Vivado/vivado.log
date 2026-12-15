@@ -75,3 +75,217 @@ remove_files  {{D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vi
 file delete -force {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sources_1/new/eCPRI_Packet_Generator.v}
 close [ open {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sources_1/new/ecpri_packet_parser.v} w ]
 add_files {{D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sources_1/new/ecpri_packet_parser.v}}
+export_ip_user_files -of_objects  [get_files {{D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sim_1/new/tb.v}}] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 {{D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sim_1/new/tb.v}}
+file delete -force {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sim_1/new/tb.v}
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sim_1/new/tb_ecpri_packet_parser.v} w ]
+add_files -fileset sim_1 {{D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sim_1/new/tb_ecpri_packet_parser.v}}
+update_compile_order -fileset sim_1
+update_compile_order -fileset sim_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'tb_ecpri_packet_parser'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+WARNING: [Vivado 12-13277] Compiled library path does not exist: ''
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Xilinx/Vivado/2022.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_ecpri_packet_parser' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_ecpri_packet_parser_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sources_1/new/ecpri_packet_parser.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ecpri_packet_parser
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sim_1/new/tb_ecpri_packet_parser.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_ecpri_packet_parser
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_ecpri_packet_parser_behav xil_defaultlib.tb_ecpri_packet_parser xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_ecpri_packet_parser_behav xil_defaultlib.tb_ecpri_packet_parser xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+ERROR: [VRFC 10-2063] Module <ecpri_packet_generator> not found while processing module instance <generator> [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sim_1/new/tb_ecpri_packet_parser.v:51]
+ERROR: [XSIM 43-3322] Static elaboration of top level Verilog design unit(s) in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+add_files -norecurse {{D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/02_ecpri_packet_generator/Vivado/ecpri_packet_generator.srcs/sources_1/new/eCPRI_Packet_Generator.v}}
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'tb_ecpri_packet_parser'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+WARNING: [Vivado 12-13277] Compiled library path does not exist: ''
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Xilinx/Vivado/2022.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_ecpri_packet_parser' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_ecpri_packet_parser_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/02_ecpri_packet_generator/Vivado/ecpri_packet_generator.srcs/sources_1/new/eCPRI_Packet_Generator.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ecpri_packet_generator
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_ecpri_packet_parser_behav xil_defaultlib.tb_ecpri_packet_parser xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_ecpri_packet_parser_behav xil_defaultlib.tb_ecpri_packet_parser xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.ecpri_packet_generator
+Compiling module xil_defaultlib.ecpri_packet_parser
+Compiling module xil_defaultlib.tb_ecpri_packet_parser
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_ecpri_packet_parser_behav
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:06 . Memory (MB): peak = 1167.312 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '6' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_ecpri_packet_parser_behav -key {Behavioral:sim_1:Functional:tb_ecpri_packet_parser} -tclbatch {tb_ecpri_packet_parser.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb_ecpri_packet_parser.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+$finish called at time : 97500 ps : File "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sim_1/new/tb_ecpri_packet_parser.v" Line 138
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_ecpri_packet_parser_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:08 ; elapsed = 00:00:11 . Memory (MB): peak = 1201.125 ; gain = 33.812
+update_compile_order -fileset sources_1
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'tb_ecpri_packet_parser'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+WARNING: [Vivado 12-13277] Compiled library path does not exist: ''
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Xilinx/Vivado/2022.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_ecpri_packet_parser' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_ecpri_packet_parser_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/02_ecpri_packet_generator/Vivado/ecpri_packet_generator.srcs/sources_1/new/eCPRI_Packet_Generator.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ecpri_packet_generator
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sources_1/new/ecpri_packet_parser.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ecpri_packet_parser
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sim_1/new/tb_ecpri_packet_parser.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_ecpri_packet_parser
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_ecpri_packet_parser_behav xil_defaultlib.tb_ecpri_packet_parser xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_ecpri_packet_parser_behav xil_defaultlib.tb_ecpri_packet_parser xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.ecpri_packet_generator
+Compiling module xil_defaultlib.ecpri_packet_parser
+Compiling module xil_defaultlib.tb_ecpri_packet_parser
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_ecpri_packet_parser_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_ecpri_packet_parser_behav -key {Behavioral:sim_1:Functional:tb_ecpri_packet_parser} -tclbatch {tb_ecpri_packet_parser.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb_ecpri_packet_parser.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_ecpri_packet_parser_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 1201.125 ; gain = 0.000
+current_wave_config {Untitled 2}
+Untitled 2
+add_wave {{/tb_ecpri_packet_parser/generator/clk}} {{/tb_ecpri_packet_parser/generator/rst_n}} {{/tb_ecpri_packet_parser/generator/start}} {{/tb_ecpri_packet_parser/generator/tready}} {{/tb_ecpri_packet_parser/generator/tdata}} {{/tb_ecpri_packet_parser/generator/tkeep}} {{/tb_ecpri_packet_parser/generator/tvalid}} {{/tb_ecpri_packet_parser/generator/tlast}} {{/tb_ecpri_packet_parser/generator/busy}} {{/tb_ecpri_packet_parser/generator/seq_id}} {{/tb_ecpri_packet_parser/generator/sample_counter}} {{/tb_ecpri_packet_parser/generator/beat_index}} {{/tb_ecpri_packet_parser/generator/i0}} {{/tb_ecpri_packet_parser/generator/q0}} {{/tb_ecpri_packet_parser/generator/i1}} {{/tb_ecpri_packet_parser/generator/q1}} {{/tb_ecpri_packet_parser/generator/REVISION}} {{/tb_ecpri_packet_parser/generator/MESSAGE_TYPE}} {{/tb_ecpri_packet_parser/generator/PAYLOAD_SIZE}} {{/tb_ecpri_packet_parser/generator/PC_ID}} 
+current_wave_config {Untitled 2}
+Untitled 2
+add_wave {{/tb_ecpri_packet_parser/parser/clk}} {{/tb_ecpri_packet_parser/parser/rst_n}} {{/tb_ecpri_packet_parser/parser/tdata}} {{/tb_ecpri_packet_parser/parser/tkeep}} {{/tb_ecpri_packet_parser/parser/tvalid}} {{/tb_ecpri_packet_parser/parser/tlast}} {{/tb_ecpri_packet_parser/parser/tready}} {{/tb_ecpri_packet_parser/parser/iq_ready}} {{/tb_ecpri_packet_parser/parser/iq_valid}} {{/tb_ecpri_packet_parser/parser/pc_id}} {{/tb_ecpri_packet_parser/parser/seq_id}} {{/tb_ecpri_packet_parser/parser/i0}} {{/tb_ecpri_packet_parser/parser/q0}} {{/tb_ecpri_packet_parser/parser/i1}} {{/tb_ecpri_packet_parser/parser/q1}} {{/tb_ecpri_packet_parser/parser/packet_done}} {{/tb_ecpri_packet_parser/parser/packet_count}} {{/tb_ecpri_packet_parser/parser/packet_error_count}} {{/tb_ecpri_packet_parser/parser/state}} {{/tb_ecpri_packet_parser/parser/beat_index}} {{/tb_ecpri_packet_parser/parser/revision}} {{/tb_ecpri_packet_parser/parser/reserved}} {{/tb_ecpri_packet_parser/parser/concatenation}} {{/tb_ecpri_packet_parser/parser/message_type}} {{/tb_ecpri_packet_parser/parser/payload_size}} {{/tb_ecpri_packet_parser/parser/header_ok}} {{/tb_ecpri_packet_parser/parser/payload_ok}} {{/tb_ecpri_packet_parser/parser/HEADER}} {{/tb_ecpri_packet_parser/parser/PAYLOAD}} {{/tb_ecpri_packet_parser/parser/DROP}} 
+save_wave_config {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/tb_ecpri_packet_parser_behav.wcfg}
+relaunch_sim
+Command: launch_simulation -step compile -simset sim_1 -mode behavioral
+INFO: [Vivado 12-12493] Simulation top is 'tb_ecpri_packet_parser'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+WARNING: [Vivado 12-13277] Compiled library path does not exist: ''
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Xilinx/Vivado/2022.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_ecpri_packet_parser' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_ecpri_packet_parser_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+Command: launch_simulation -step elaborate -simset sim_1 -mode behavioral
+INFO: [Vivado 12-12493] Simulation top is 'tb_ecpri_packet_parser'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+WARNING: [Vivado 12-13277] Compiled library path does not exist: ''
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_ecpri_packet_parser_behav xil_defaultlib.tb_ecpri_packet_parser xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_ecpri_packet_parser_behav xil_defaultlib.tb_ecpri_packet_parser xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 1205.363 ; gain = 0.820
+save_wave_config {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/tb_ecpri_packet_parser_behav.wcfg}
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 15 10:48:36 2026...
