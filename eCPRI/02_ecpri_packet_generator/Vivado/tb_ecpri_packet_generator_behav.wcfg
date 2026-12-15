@@ -11,9 +11,9 @@
       </db_ref>
    </db_ref_list>
    <zoom_setting>
-      <ZoomStartTime time="999,997 ps"></ZoomStartTime>
-      <ZoomEndTime time="1,000,001 ps"></ZoomEndTime>
-      <Cursor1Time time="1,000,000 ps"></Cursor1Time>
+      <ZoomStartTime time="41.500 ns"></ZoomStartTime>
+      <ZoomEndTime time="92.701 ns"></ZoomEndTime>
+      <Cursor1Time time="51.500 ns"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
       <NameColumnWidth column_width="348"></NameColumnWidth>
@@ -92,33 +92,39 @@
       <obj_property name="ElementShortName">busy</obj_property>
       <obj_property name="ObjectShortName">busy</obj_property>
    </wvobject>
-   <wvobject fp_name="/tb_ecpri_packet_generator/dut/seq_id" type="array">
-      <obj_property name="ElementShortName">seq_id[15:0]</obj_property>
-      <obj_property name="ObjectShortName">seq_id[15:0]</obj_property>
-   </wvobject>
-   <wvobject fp_name="/tb_ecpri_packet_generator/dut/sample_counter" type="array">
-      <obj_property name="ElementShortName">sample_counter[15:0]</obj_property>
-      <obj_property name="ObjectShortName">sample_counter[15:0]</obj_property>
-   </wvobject>
    <wvobject fp_name="/tb_ecpri_packet_generator/dut/beat_index" type="array">
       <obj_property name="ElementShortName">beat_index[3:0]</obj_property>
       <obj_property name="ObjectShortName">beat_index[3:0]</obj_property>
    </wvobject>
+   <wvobject fp_name="/tb_ecpri_packet_generator/dut/seq_id" type="array">
+      <obj_property name="ElementShortName">seq_id[15:0]</obj_property>
+      <obj_property name="ObjectShortName">seq_id[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ecpri_packet_generator/dut/sample_counter" type="array">
+      <obj_property name="ElementShortName">sample_counter[15:0]</obj_property>
+      <obj_property name="ObjectShortName">sample_counter[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
    <wvobject fp_name="/tb_ecpri_packet_generator/dut/i0" type="array">
       <obj_property name="ElementShortName">i0[15:0]</obj_property>
       <obj_property name="ObjectShortName">i0[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
    </wvobject>
    <wvobject fp_name="/tb_ecpri_packet_generator/dut/q0" type="array">
       <obj_property name="ElementShortName">q0[15:0]</obj_property>
       <obj_property name="ObjectShortName">q0[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
    </wvobject>
    <wvobject fp_name="/tb_ecpri_packet_generator/dut/i1" type="array">
       <obj_property name="ElementShortName">i1[15:0]</obj_property>
       <obj_property name="ObjectShortName">i1[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
    </wvobject>
    <wvobject fp_name="/tb_ecpri_packet_generator/dut/q1" type="array">
       <obj_property name="ElementShortName">q1[15:0]</obj_property>
       <obj_property name="ObjectShortName">q1[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
    </wvobject>
    <wvobject fp_name="/tb_ecpri_packet_generator/dut/REVISION" type="array">
       <obj_property name="ElementShortName">REVISION[7:0]</obj_property>

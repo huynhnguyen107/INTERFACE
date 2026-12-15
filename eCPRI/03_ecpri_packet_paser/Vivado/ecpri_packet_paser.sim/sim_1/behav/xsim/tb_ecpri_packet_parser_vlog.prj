@@ -1,0 +1,11 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../../02_ecpri_packet_generator/Vivado/ecpri_packet_generator.srcs/sources_1/new/eCPRI_Packet_Generator.v" \
+"../../../../ecpri_packet_paser.srcs/sources_1/new/ecpri_packet_parser.v" \
+"../../../../ecpri_packet_paser.srcs/sim_1/new/tb_ecpri_packet_parser.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

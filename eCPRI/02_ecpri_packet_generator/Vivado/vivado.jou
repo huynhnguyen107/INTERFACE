@@ -10,3 +10,14 @@
 # Journal file: D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/02_ecpri_packet_generator/Vivado\vivado.jou
 # Running On: LAPTOP-CHCSI1R5, OS: Windows, CPU Frequency: 3194 MHz, CPU Physical cores: 16, Host memory: 21319 MB
 #-----------------------------------------------------------
+start_gui
+open_project {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/02_ecpri_packet_generator/Vivado/ecpri_packet_generator.xpr}
+update_compile_order -fileset sources_1
+launch_simulation
+source tb_ecpri_packet_generator.tcl
+current_wave_config {Untitled 1}
+add_wave {{/tb_ecpri_packet_generator/dut/clk}} {{/tb_ecpri_packet_generator/dut/rst_n}} {{/tb_ecpri_packet_generator/dut/start}} {{/tb_ecpri_packet_generator/dut/tready}} {{/tb_ecpri_packet_generator/dut/tdata}} {{/tb_ecpri_packet_generator/dut/tkeep}} {{/tb_ecpri_packet_generator/dut/tvalid}} {{/tb_ecpri_packet_generator/dut/tlast}} {{/tb_ecpri_packet_generator/dut/busy}} {{/tb_ecpri_packet_generator/dut/seq_id}} {{/tb_ecpri_packet_generator/dut/sample_counter}} {{/tb_ecpri_packet_generator/dut/beat_index}} {{/tb_ecpri_packet_generator/dut/i0}} {{/tb_ecpri_packet_generator/dut/q0}} {{/tb_ecpri_packet_generator/dut/i1}} {{/tb_ecpri_packet_generator/dut/q1}} {{/tb_ecpri_packet_generator/dut/REVISION}} {{/tb_ecpri_packet_generator/dut/MESSAGE_TYPE}} {{/tb_ecpri_packet_generator/dut/PAYLOAD_SIZE}} {{/tb_ecpri_packet_generator/dut/PC_ID}} 
+save_wave_config {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/02_ecpri_packet_generator/Vivado/tb_ecpri_packet_generator_behav.wcfg}
+relaunch_sim
+save_wave_config {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/02_ecpri_packet_generator/Vivado/tb_ecpri_packet_generator_behav.wcfg}
+close_sim
