@@ -33,3 +33,5 @@ update_compile_order -fileset sources_1
 launch_simulation
 source tb_ethernet_encapsulation.tcl
 save_wave_config {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/04_ethernet_encapsulation/Vivado/tb_ethernet_encapsulation_behav.wcfg}
+save_wave_config {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/04_ethernet_encapsulation/Vivado/tb_ethernet_encapsulation_behav.wcfg}
+close_sim

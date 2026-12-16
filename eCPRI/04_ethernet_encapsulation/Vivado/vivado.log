@@ -150,3 +150,8 @@ INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_ethernet_encapsulation_b
 INFO: [USF-XSim-97] XSim simulation ran for 1000ns
 launch_simulation: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1193.637 ; gain = 27.809
 save_wave_config {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/04_ethernet_encapsulation/Vivado/tb_ethernet_encapsulation_behav.wcfg}
+save_wave_config {D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/04_ethernet_encapsulation/Vivado/tb_ethernet_encapsulation_behav.wcfg}
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Dec 16 10:19:02 2026...

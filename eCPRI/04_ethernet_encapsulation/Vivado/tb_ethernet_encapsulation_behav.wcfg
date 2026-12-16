@@ -11,9 +11,9 @@
       </db_ref>
    </db_ref_list>
    <zoom_setting>
-      <ZoomStartTime time="999,997 ps"></ZoomStartTime>
-      <ZoomEndTime time="1,000,001 ps"></ZoomEndTime>
-      <Cursor1Time time="1,000,000 ps"></Cursor1Time>
+      <ZoomStartTime time="47.100 ns"></ZoomStartTime>
+      <ZoomEndTime time="67.581 ns"></ZoomEndTime>
+      <Cursor1Time time="51.500 ns"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
       <NameColumnWidth column_width="348"></NameColumnWidth>
@@ -79,9 +79,11 @@
    <wvobject fp_name="/tb_ethernet_encapsulation/beat_count" type="array">
       <obj_property name="ElementShortName">beat_count[31:0]</obj_property>
       <obj_property name="ObjectShortName">beat_count[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
    </wvobject>
    <wvobject fp_name="/tb_ethernet_encapsulation/packet_count" type="array">
       <obj_property name="ElementShortName">packet_count[31:0]</obj_property>
       <obj_property name="ObjectShortName">packet_count[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
    </wvobject>
 </wave_config>

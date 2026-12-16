@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_ethernet_decapsulation_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_ethernet_decapsulation" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="999,997 ps"></ZoomStartTime>
+      <ZoomEndTime time="1,000,008 ps"></ZoomEndTime>
+      <Cursor1Time time="1,000,000 ps"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="348"></NameColumnWidth>
+      <ValueColumnWidth column_width="164"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="16" />
+   <wvobject fp_name="/tb_ethernet_decapsulation/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ethernet_decapsulation/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ethernet_decapsulation/s_tdata" type="array">
+      <obj_property name="ElementShortName">s_tdata[63:0]</obj_property>
+      <obj_property name="ObjectShortName">s_tdata[63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ethernet_decapsulation/s_tkeep" type="array">
+      <obj_property name="ElementShortName">s_tkeep[7:0]</obj_property>
+      <obj_property name="ObjectShortName">s_tkeep[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ethernet_decapsulation/s_tvalid" type="logic">
+      <obj_property name="ElementShortName">s_tvalid</obj_property>
+      <obj_property name="ObjectShortName">s_tvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ethernet_decapsulation/s_tlast" type="logic">
+      <obj_property name="ElementShortName">s_tlast</obj_property>
+      <obj_property name="ObjectShortName">s_tlast</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ethernet_decapsulation/s_tready" type="logic">
+      <obj_property name="ElementShortName">s_tready</obj_property>
+      <obj_property name="ObjectShortName">s_tready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ethernet_decapsulation/m_tdata" type="array">
+      <obj_property name="ElementShortName">m_tdata[63:0]</obj_property>
+      <obj_property name="ObjectShortName">m_tdata[63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ethernet_decapsulation/m_tkeep" type="array">
+      <obj_property name="ElementShortName">m_tkeep[7:0]</obj_property>
+      <obj_property name="ObjectShortName">m_tkeep[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ethernet_decapsulation/m_tvalid" type="logic">
+      <obj_property name="ElementShortName">m_tvalid</obj_property>
+      <obj_property name="ObjectShortName">m_tvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ethernet_decapsulation/m_tlast" type="logic">
+      <obj_property name="ElementShortName">m_tlast</obj_property>
+      <obj_property name="ObjectShortName">m_tlast</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ethernet_decapsulation/m_tready" type="logic">
+      <obj_property name="ElementShortName">m_tready</obj_property>
+      <obj_property name="ObjectShortName">m_tready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ethernet_decapsulation/packet_count" type="array">
+      <obj_property name="ElementShortName">packet_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">packet_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ethernet_decapsulation/error_count" type="array">
+      <obj_property name="ElementShortName">error_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">error_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ethernet_decapsulation/tx_data" type="array">
+      <obj_property name="ElementShortName">tx_data[0:10][63:0]</obj_property>
+      <obj_property name="ObjectShortName">tx_data[0:10][63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ethernet_decapsulation/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+</wave_config>
