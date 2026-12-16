@@ -1,0 +1,75 @@
+{
+	"version": "1.0",
+	"modules": {
+		"full_ecpri": {
+			"proto_instances": {
+				"/ecpri_packet_generat_0/interface_axis": {
+					"interface": "xilinx.com:interface:axis:1.0",
+					"ports": {
+						"ACLK": { "actual": "clk"},
+						"TDATA": { "actual": "tdata"},
+						"TKEEP": { "actual": "tkeep"},
+						"TLAST": { "actual": "tlast"},
+						"TREADY": { "actual": "tready"},
+						"TVALID": { "actual": "tvalid"}
+					}
+				},
+				"/ecpri_packet_parser_0/interface_axis": {
+					"interface": "xilinx.com:interface:axis:1.0",
+					"ports": {
+						"ACLK": { "actual": "clk"},
+						"TDATA": { "actual": "tdata"},
+						"TKEEP": { "actual": "tkeep"},
+						"TLAST": { "actual": "tlast"},
+						"TREADY": { "actual": "tready"},
+						"TVALID": { "actual": "tvalid"}
+					}
+				},
+				"/ethernet_decapsulati_0/m": {
+					"interface": "xilinx.com:interface:axis:1.0",
+					"ports": {
+						"ACLK": { "actual": "clk"},
+						"TDATA": { "actual": "m_tdata"},
+						"TKEEP": { "actual": "m_tkeep"},
+						"TLAST": { "actual": "m_tlast"},
+						"TREADY": { "actual": "m_tready"},
+						"TVALID": { "actual": "m_tvalid"}
+					}
+				},
+				"/ethernet_decapsulati_0/s": {
+					"interface": "xilinx.com:interface:axis:1.0",
+					"ports": {
+						"ACLK": { "actual": "clk"},
+						"TDATA": { "actual": "s_tdata"},
+						"TKEEP": { "actual": "s_tkeep"},
+						"TLAST": { "actual": "s_tlast"},
+						"TREADY": { "actual": "s_tready"},
+						"TVALID": { "actual": "s_tvalid"}
+					}
+				},
+				"/ethernet_encapsulati_0/m": {
+					"interface": "xilinx.com:interface:axis:1.0",
+					"ports": {
+						"ACLK": { "actual": "clk"},
+						"TDATA": { "actual": "m_tdata"},
+						"TKEEP": { "actual": "m_tkeep"},
+						"TLAST": { "actual": "m_tlast"},
+						"TREADY": { "actual": "m_tready"},
+						"TVALID": { "actual": "m_tvalid"}
+					}
+				},
+				"/ethernet_encapsulati_0/s": {
+					"interface": "xilinx.com:interface:axis:1.0",
+					"ports": {
+						"ACLK": { "actual": "clk"},
+						"TDATA": { "actual": "s_tdata"},
+						"TKEEP": { "actual": "s_tkeep"},
+						"TLAST": { "actual": "s_tlast"},
+						"TREADY": { "actual": "s_tready"},
+						"TVALID": { "actual": "s_tvalid"}
+					}
+				}
+			}
+		}
+	}
+}

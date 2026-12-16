@@ -11,9 +11,9 @@
       </db_ref>
    </db_ref_list>
    <zoom_setting>
-      <ZoomStartTime time="999,997 ps"></ZoomStartTime>
-      <ZoomEndTime time="1,000,008 ps"></ZoomEndTime>
-      <Cursor1Time time="1,000,000 ps"></Cursor1Time>
+      <ZoomStartTime time="193.420 ns"></ZoomStartTime>
+      <ZoomEndTime time="213.901 ns"></ZoomEndTime>
+      <Cursor1Time time="211.480 ns"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
       <NameColumnWidth column_width="348"></NameColumnWidth>
@@ -71,6 +71,7 @@
    <wvobject fp_name="/tb_ethernet_decapsulation/packet_count" type="array">
       <obj_property name="ElementShortName">packet_count[31:0]</obj_property>
       <obj_property name="ObjectShortName">packet_count[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
    </wvobject>
    <wvobject fp_name="/tb_ethernet_decapsulation/error_count" type="array">
       <obj_property name="ElementShortName">error_count[31:0]</obj_property>

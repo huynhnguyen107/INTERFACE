@@ -1,0 +1,283 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="fic21REy2o0xdMUYIWsQ">
+    <mxGraphModel dx="5681" dy="5286" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="joleeAQY1U1YaQWfYvEK-82" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="480" width="895" x="665" y="-3240" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-80" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="480" width="1084" x="-419" y="-3240" as="geometry" />
+        </mxCell>
+        <mxCell id="OjcS6ZTbjxYLpXmX6ilL-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="480" width="1084" x="-1502" y="-3240" as="geometry" />
+        </mxCell>
+        <mxCell id="SG4lGHfNAMvjThBr5Hu4-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="160" width="160" x="-1040" y="-3159.5" as="geometry" />
+        </mxCell>
+        <mxCell id="OjcS6ZTbjxYLpXmX6ilL-10" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.026;exitY=0.804;exitDx=0;exitDy=0;exitPerimeter=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="566.5" y="-3081.75" as="sourcePoint" />
+            <mxPoint x="762.5" y="-3081.75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OjcS6ZTbjxYLpXmX6ilL-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry height="131" width="160" x="922.5" y="-3011" as="geometry" />
+        </mxCell>
+        <mxCell id="OjcS6ZTbjxYLpXmX6ilL-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;TX&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="55" x="1032.5" y="-2981.5" as="geometry" />
+        </mxCell>
+        <mxCell id="9nCauJuNKnKxZQ8AAz3_-1" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;font style=&quot;forced-color-adjust: none; font-size: 20px;&quot;&gt;&lt;b&gt;TX_I/Q[63:0]&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="100" x="-1180" y="-3075.5" as="geometry" />
+        </mxCell>
+        <mxCell id="9nCauJuNKnKxZQ8AAz3_-2" edge="1" parent="1" source="pzSKzlgn1vmd_WX1-9lW-2" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.888;exitY=0.828;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0013" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1156.25" y="-3079.61" />
+            </Array>
+            <mxPoint x="-1215.77" y="-3079.61" as="sourcePoint" />
+            <mxPoint x="-1040" y="-3079.3986363636363" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9nCauJuNKnKxZQ8AAz3_-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry height="90" width="440" x="1082.5" y="-2990.5" as="geometry" />
+        </mxCell>
+        <mxCell id="9nCauJuNKnKxZQ8AAz3_-8" edge="1" parent="1" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0.007;entryY=0.835;entryDx=0;entryDy=0;entryPerimeter=0;" target="9nCauJuNKnKxZQ8AAz3_-7" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.8765" as="geometry">
+            <Array as="points">
+              <mxPoint x="1137.5" y="-2965.5" />
+              <mxPoint x="1237.5" y="-2975.5" />
+              <mxPoint x="1522.5" y="-2960.5" />
+              <mxPoint x="1447.5" y="-2925.5" />
+            </Array>
+            <mxPoint x="1082.5" y="-2965.5" as="sourcePoint" />
+            <mxPoint x="1097.5" y="-2915.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9nCauJuNKnKxZQ8AAz3_-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;Buacoz&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;optical loopback&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="215" x="1212.5" y="-2961.5" as="geometry" />
+        </mxCell>
+        <mxCell id="9nCauJuNKnKxZQ8AAz3_-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;RX&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="55" x="1032.5" y="-2930.5" as="geometry" />
+        </mxCell>
+        <mxCell id="9nCauJuNKnKxZQ8AAz3_-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;10Gtek SFP+&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="55" x="977.5" y="-2961.5" as="geometry" />
+        </mxCell>
+        <mxCell id="9nCauJuNKnKxZQ8AAz3_-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="320.5" width="160" x="762.5" y="-3121.5" as="geometry" />
+        </mxCell>
+        <mxCell id="9nCauJuNKnKxZQ8AAz3_-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;J23&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="55" x="815" y="-2976.25" as="geometry" />
+        </mxCell>
+        <mxCell id="pzSKzlgn1vmd_WX1-9lW-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="160" width="160" x="-1400" y="-3159.5" as="geometry" />
+        </mxCell>
+        <mxCell id="pzSKzlgn1vmd_WX1-9lW-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;IQ Data&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;b style=&quot;font-size: 20px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Generator&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b style=&quot;font-size: 20px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;(I/Q samples)&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="21" width="207.5" x="-1423.75" y="-3096.5" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;eCPRI Packet Generator&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;(Common Header+IQ)&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="21" width="207.5" x="-1063.75" y="-3090" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="160" width="160" x="-676.25" y="-3159.5" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;Ethernet Encapsulation&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;(MAC addresses&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b style=&quot;font-size: 20px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+&lt;/b&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 20px;&quot;&gt;EtherType)&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="21" width="207.5" x="-700" y="-3090" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-9" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;font style=&quot;forced-color-adjust: none; font-size: 20px;&quot;&gt;&lt;b&gt;TX_Packet[63:0]&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="100" x="-850" y="-3079.5" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-10" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.888;exitY=0.828;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0013" as="geometry">
+            <Array as="points">
+              <mxPoint x="-797.25" y="-3079.61" />
+            </Array>
+            <mxPoint x="-880" y="-3079" as="sourcePoint" />
+            <mxPoint x="-681" y="-3079.3986363636363" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-15" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;font style=&quot;forced-color-adjust: none; font-size: 20px;&quot;&gt;&lt;b&gt;Eth_TX_Encap[63:0]&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="100" x="-513.5" y="-3081" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-16" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.888;exitY=0.828;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0013" as="geometry">
+            <Array as="points">
+              <mxPoint x="-431" y="-3081.11" />
+            </Array>
+            <mxPoint x="-513.75" y="-3080.5" as="sourcePoint" />
+            <mxPoint x="-314.75" y="-3080.8986363636363" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="160" width="160" x="-316.75" y="-3160.5" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;TX Ethernet MAC&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;(Padding/&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;FCS/IFG)&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="21" width="207.5" x="-340.5" y="-3091" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-29" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;font style=&quot;forced-color-adjust: none; font-size: 20px;&quot;&gt;&lt;b&gt;Eth_TX_MAC[63:0]&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="100" x="-137.5" y="-3080.5" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-30" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.888;exitY=0.828;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0013" as="geometry">
+            <Array as="points">
+              <mxPoint x="-71" y="-3080.61" />
+            </Array>
+            <mxPoint x="-153.75" y="-3080" as="sourcePoint" />
+            <mxPoint x="45.25" y="-3080.3986363636363" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="160" width="160" x="46.25" y="-3160.5" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;TX PCS&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;(64B/66B&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;+Scrambler)&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="21" width="207.5" x="22.5" y="-3091" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-33" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;font style=&quot;forced-color-adjust: none; font-size: 20px;&quot;&gt;&lt;b&gt;Eth_TX_PCS[65:0]&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="100" x="225.5" y="-3080.5" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-34" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.888;exitY=0.828;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0013" as="geometry">
+            <Array as="points">
+              <mxPoint x="292" y="-3080.61" />
+            </Array>
+            <mxPoint x="209.25" y="-3080" as="sourcePoint" />
+            <mxPoint x="408.25" y="-3080.3986363636363" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="160" width="160" x="406.5" y="-3161" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;PMA/GTH TX&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;(Serializer)&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="21" width="207.5" x="382.75" y="-3091.5" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-41" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;font style=&quot;forced-color-adjust: none; font-size: 20px;&quot;&gt;&lt;b&gt;tx_p/tx_n&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="100" x="605.75" y="-3081" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="160" width="160" x="-1040.25" y="-2959.5" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-44" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.026;exitY=0.804;exitDx=0;exitDy=0;exitPerimeter=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="762.25" y="-2881.75" as="sourcePoint" />
+            <mxPoint x="566.25" y="-2881.75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-45" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;font style=&quot;forced-color-adjust: none; font-size: 20px;&quot;&gt;&lt;b&gt;RX_I/Q[63:0]&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="100" x="-1180.25" y="-2875.5" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-46" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.888;exitY=0.828;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.888;entryY=0.828;entryDx=0;entryDy=0;entryPerimeter=0;" target="joleeAQY1U1YaQWfYvEK-48" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0013" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1156.5" y="-2879.61" />
+            </Array>
+            <mxPoint x="-1040.25" y="-2879.3986363636363" as="sourcePoint" />
+            <mxPoint x="-1216.02" y="-2879.61" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="160" width="160" x="-1400.25" y="-2959.5" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;IQ Data&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;Checker&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b style=&quot;font-size: 20px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;(I/Q recovery)&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="21" width="207.5" x="-1424" y="-2896.5" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-49" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;eCPRI Packet&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;Parser&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;(PC_ID/SEQ_ID&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;/IQ)&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="21" width="207.5" x="-1064" y="-2890" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="160" width="160" x="-676.5" y="-2959.5" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;Ethernet parser&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;(EtherType filter)&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="21" width="207.5" x="-700.25" y="-2890" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-52" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;font style=&quot;forced-color-adjust: none; font-size: 20px;&quot;&gt;&lt;b&gt;RX_Packet[63:0]&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="100" x="-856.25" y="-2880" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-53" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.888;exitY=0.828;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0013" as="geometry">
+            <Array as="points">
+              <mxPoint x="-797.5" y="-2879.61" />
+            </Array>
+            <mxPoint x="-681.25" y="-2879.3986363636363" as="sourcePoint" />
+            <mxPoint x="-880.25" y="-2879" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-58" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;font style=&quot;forced-color-adjust: none; font-size: 20px;&quot;&gt;&lt;b&gt;Eth_RX_MAC[63:0]&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="100" x="-497.75" y="-2881" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-59" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.888;exitY=0.828;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0013" as="geometry">
+            <Array as="points">
+              <mxPoint x="-431.25" y="-2881.11" />
+            </Array>
+            <mxPoint x="-315" y="-2880.8986363636363" as="sourcePoint" />
+            <mxPoint x="-514" y="-2880.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-60" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="160" width="160" x="-317" y="-2960.5" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-61" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;RX Ethernet MAC&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;(Frame/FCS Checking)&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="21" width="207.5" x="-340.75" y="-2891" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-62" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;b style=&quot;font-size: 20px; text-align: center;&quot;&gt;Eth_RX_PCS[63:0]&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="100" x="-137.75" y="-2880.5" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-63" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.888;exitY=0.828;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0013" as="geometry">
+            <Array as="points">
+              <mxPoint x="-71.25" y="-2880.61" />
+            </Array>
+            <mxPoint x="45" y="-2880.3986363636363" as="sourcePoint" />
+            <mxPoint x="-154" y="-2880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-64" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="160" width="160" x="46" y="-2960.5" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-65" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;RX PCS&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;(66B/64B&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;+Descrambler)&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="21" width="207.5" x="22.25" y="-2891" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-70" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;font style=&quot;forced-color-adjust: none; font-size: 20px;&quot;&gt;&lt;b&gt;Deserializer[65:0]&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="100" x="222.25" y="-2881" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-71" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.888;exitY=0.828;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0013" as="geometry">
+            <Array as="points">
+              <mxPoint x="288.75" y="-2881.11" />
+            </Array>
+            <mxPoint x="405" y="-2880.8986363636363" as="sourcePoint" />
+            <mxPoint x="206" y="-2880.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-72" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="160" width="160" x="406.25" y="-2961" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-73" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;PMA/GTH RX&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;(CDR/Deserializer)&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="21" width="207.5" x="382.5" y="-2891.5" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-74" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;font style=&quot;forced-color-adjust: none; font-size: 20px;&quot;&gt;&lt;b&gt;rx_p/rx_n&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="100" x="605.5" y="-2881" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-75" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;font style=&quot;forced-color-adjust: none; font-size: 20px;&quot;&gt;&lt;b&gt;10.3125 Gbps&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="100" x="1115.75" y="-3071.5" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-79" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;font style=&quot;forced-color-adjust: none; font-size: 40px;&quot;&gt;&lt;b style=&quot;&quot;&gt;CUSTOM RTL&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="280" x="-1496.25" y="-3240" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-81" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;font style=&quot;forced-color-adjust: none; font-size: 40px;&quot;&gt;&lt;b style=&quot;&quot;&gt;XILINX 10G ETHERNET SUBSYSTEM&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="762.75" x="-413.5" y="-3240" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-83" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;font style=&quot;forced-color-adjust: none; font-size: 40px;&quot;&gt;&lt;b style=&quot;&quot;&gt;HARDWARE&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="230" x="665" y="-3240" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-84" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;AXI4-Stream&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="130" x="-830.25" y="-3121" as="geometry" />
+        </mxCell>
+        <mxCell id="joleeAQY1U1YaQWfYvEK-85" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;AXI4-Stream&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="130" x="-840" y="-2915.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

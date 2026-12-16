@@ -1,0 +1,28 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/02_ecpri_packet_generator/Vivado/ecpri_packet_generator.srcs/sources_1/new/eCPRI_Packet_Generator.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ecpri_packet_generator
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/04_ethernet_encapsulation/Vivado/ethernet_encapsulation.srcs/sources_1/new/ethernet_encapsulation.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ethernet_encapsulation
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/03_ecpri_packet_paser/Vivado/ecpri_packet_paser.srcs/sources_1/new/ecpri_packet_parser.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ecpri_packet_parser
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/05_ethernet_decapsulation/Vivado/ethernet_decapsulation.srcs/sources_1/new/ethernet_decapsulation.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ethernet_decapsulation
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/06_full_ecpri_tx_rx_integration/Vivado/full_ecpri_tx_rx_integration.srcs/sources_1/new/iq_data_checker.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module iq_data_checker
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/06_full_ecpri_tx_rx_integration/Vivado/full_ecpri_tx_rx_integration.ip_user_files/bd/full_ecpri/ip/full_ecpri_ecpri_packet_generat_0_0/sim/full_ecpri_ecpri_packet_generat_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module full_ecpri_ecpri_packet_generat_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/06_full_ecpri_tx_rx_integration/Vivado/full_ecpri_tx_rx_integration.ip_user_files/bd/full_ecpri/ip/full_ecpri_ethernet_encapsulati_0_0/sim/full_ecpri_ethernet_encapsulati_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module full_ecpri_ethernet_encapsulati_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/06_full_ecpri_tx_rx_integration/Vivado/full_ecpri_tx_rx_integration.ip_user_files/bd/full_ecpri/ip/full_ecpri_ecpri_packet_parser_0_0/sim/full_ecpri_ecpri_packet_parser_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module full_ecpri_ecpri_packet_parser_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/06_full_ecpri_tx_rx_integration/Vivado/full_ecpri_tx_rx_integration.ip_user_files/bd/full_ecpri/ip/full_ecpri_ethernet_decapsulati_0_0/sim/full_ecpri_ethernet_decapsulati_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module full_ecpri_ethernet_decapsulati_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/06_full_ecpri_tx_rx_integration/Vivado/full_ecpri_tx_rx_integration.ip_user_files/bd/full_ecpri/ip/full_ecpri_iq_data_checker_0_0/sim/full_ecpri_iq_data_checker_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module full_ecpri_iq_data_checker_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/06_full_ecpri_tx_rx_integration/Vivado/full_ecpri_tx_rx_integration.ip_user_files/bd/full_ecpri/sim/full_ecpri.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module full_ecpri
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/06_full_ecpri_tx_rx_integration/Vivado/full_ecpri_tx_rx_integration.gen/sources_1/bd/full_ecpri/hdl/full_ecpri_wrapper.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module full_ecpri_wrapper
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/06_full_ecpri_tx_rx_integration/Vivado/full_ecpri_tx_rx_integration.srcs/sim_1/new/tb_full_ecpri.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_full_ecpri
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/06_full_ecpri_tx_rx_integration/Vivado/full_ecpri_tx_rx_integration.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

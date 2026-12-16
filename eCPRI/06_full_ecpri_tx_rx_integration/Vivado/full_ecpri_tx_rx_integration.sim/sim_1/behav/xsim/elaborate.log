@@ -1,0 +1,25 @@
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_full_ecpri_behav xil_defaultlib.tb_full_ecpri xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.ecpri_packet_generator
+Compiling module xil_defaultlib.full_ecpri_ecpri_packet_generat_...
+Compiling module xil_defaultlib.ecpri_packet_parser
+Compiling module xil_defaultlib.full_ecpri_ecpri_packet_parser_0...
+Compiling module xil_defaultlib.ethernet_decapsulation
+Compiling module xil_defaultlib.full_ecpri_ethernet_decapsulati_...
+Compiling module xil_defaultlib.ethernet_encapsulation
+Compiling module xil_defaultlib.full_ecpri_ethernet_encapsulati_...
+Compiling module xil_defaultlib.iq_data_checker
+Compiling module xil_defaultlib.full_ecpri_iq_data_checker_0_0
+Compiling module xil_defaultlib.full_ecpri
+Compiling module xil_defaultlib.full_ecpri_wrapper
+Compiling module xil_defaultlib.tb_full_ecpri
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_full_ecpri_behav
