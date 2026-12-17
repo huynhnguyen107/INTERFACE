@@ -1,0 +1,553 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Thu Dec 17 10:43:29 2026
+| Host         : LAPTOP-CHCSI1R5 running 64-bit major release  (build 9200)
+| Command      : report_methodology -file xxv_ethernet_0_exdes_methodology_drc_routed.rpt -pb xxv_ethernet_0_exdes_methodology_drc_routed.pb -rpx xxv_ethernet_0_exdes_methodology_drc_routed.rpx
+| Design       : xxv_ethernet_0_exdes
+| Device       : xck26-sfvc784-2LV-c
+| Speed File   : -2LV
+| Design State : Fully Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max violations: <unlimited>
+             Violations found: 94
++-----------+------------------+--------------------------------------------------------+------------+
+| Rule      | Severity         | Description                                            | Violations |
++-----------+------------------+--------------------------------------------------------+------------+
+| TIMING-6  | Critical Warning | No common primary clock between related clocks         | 4          |
+| TIMING-7  | Critical Warning | No common node between related clocks                  | 4          |
+| LUTAR-1   | Warning          | LUT drives async reset alert                           | 5          |
+| TIMING-9  | Warning          | Unknown CDC Logic                                      | 1          |
+| TIMING-16 | Warning          | Large setup violation                                  | 73         |
+| TIMING-20 | Warning          | Non-clocked latch                                      | 2          |
+| TIMING-24 | Warning          | Overridden Max delay datapath only                     | 1          |
+| XDCC-1    | Warning          | Scoped Clock constraint overwritten with the same name | 1          |
+| XDCC-7    | Warning          | Scoped Clock constraint overwritten on the same source | 2          |
+| LATCH-1   | Advisory         | Existing latches in the design                         | 1          |
++-----------+------------------+--------------------------------------------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+TIMING-6#1 Critical Warning
+No common primary clock between related clocks  
+The clocks clk_out1_clk_wiz_0 and rx_core_clk_0 are related (timed together) but they have no common primary clock. The design could fail in hardware. To find a timing path between these clocks, run the following command: report_timing -from [get_clocks clk_out1_clk_wiz_0] -to [get_clocks rx_core_clk_0]
+Related violations: <none>
+
+TIMING-6#2 Critical Warning
+No common primary clock between related clocks  
+The clocks clk_out1_clk_wiz_0 and tx_clk_out_0 are related (timed together) but they have no common primary clock. The design could fail in hardware. To find a timing path between these clocks, run the following command: report_timing -from [get_clocks clk_out1_clk_wiz_0] -to [get_clocks tx_clk_out_0]
+Related violations: <none>
+
+TIMING-6#3 Critical Warning
+No common primary clock between related clocks  
+The clocks rx_core_clk_0 and clk_out1_clk_wiz_0 are related (timed together) but they have no common primary clock. The design could fail in hardware. To find a timing path between these clocks, run the following command: report_timing -from [get_clocks rx_core_clk_0] -to [get_clocks clk_out1_clk_wiz_0]
+Related violations: <none>
+
+TIMING-6#4 Critical Warning
+No common primary clock between related clocks  
+The clocks tx_clk_out_0 and clk_out1_clk_wiz_0 are related (timed together) but they have no common primary clock. The design could fail in hardware. To find a timing path between these clocks, run the following command: report_timing -from [get_clocks tx_clk_out_0] -to [get_clocks clk_out1_clk_wiz_0]
+Related violations: <none>
+
+TIMING-7#1 Critical Warning
+No common node between related clocks  
+The clocks clk_out1_clk_wiz_0 and rx_core_clk_0 are related (timed together) but they have no common node. The design could fail in hardware. To find a timing path between these clocks, run the following command: report_timing -from [get_clocks clk_out1_clk_wiz_0] -to [get_clocks rx_core_clk_0]
+Related violations: <none>
+
+TIMING-7#2 Critical Warning
+No common node between related clocks  
+The clocks clk_out1_clk_wiz_0 and tx_clk_out_0 are related (timed together) but they have no common node. The design could fail in hardware. To find a timing path between these clocks, run the following command: report_timing -from [get_clocks clk_out1_clk_wiz_0] -to [get_clocks tx_clk_out_0]
+Related violations: <none>
+
+TIMING-7#3 Critical Warning
+No common node between related clocks  
+The clocks rx_core_clk_0 and clk_out1_clk_wiz_0 are related (timed together) but they have no common node. The design could fail in hardware. To find a timing path between these clocks, run the following command: report_timing -from [get_clocks rx_core_clk_0] -to [get_clocks clk_out1_clk_wiz_0]
+Related violations: <none>
+
+TIMING-7#4 Critical Warning
+No common node between related clocks  
+The clocks tx_clk_out_0 and clk_out1_clk_wiz_0 are related (timed together) but they have no common node. The design could fail in hardware. To find a timing path between these clocks, run the following command: report_timing -from [get_clocks tx_clk_out_0] -to [get_clocks clk_out1_clk_wiz_0]
+Related violations: <none>
+
+LUTAR-1#1 Warning
+LUT drives async reset alert  
+LUT cell DUT/inst/i_core_gtwiz_userclk_tx_inst_0/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk2_inst_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) DUT/inst/i_core_gtwiz_userclk_tx_inst_0/gen_gtwiz_userclk_tx_main.gtwiz_userclk_tx_active_out_reg/CLR
+DUT/inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[1].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/BUFG_GT_SYNC_1/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+LUTAR-1#2 Warning
+LUT drives async reset alert  
+LUT cell DUT/inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_reset_controller_internal.gen_single_instance.gtwiz_reset_inst/reset_synchronizer_gtwiz_reset_rx_any_inst/rst_in_meta_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) DUT/inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_reset_controller_internal.gen_single_instance.gtwiz_reset_inst/reset_synchronizer_gtwiz_reset_rx_any_inst/rst_in_meta_reg/PRE,
+DUT/inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_reset_controller_internal.gen_single_instance.gtwiz_reset_inst/reset_synchronizer_gtwiz_reset_rx_any_inst/rst_in_out_reg/PRE,
+DUT/inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_reset_controller_internal.gen_single_instance.gtwiz_reset_inst/reset_synchronizer_gtwiz_reset_rx_any_inst/rst_in_sync1_reg/PRE,
+DUT/inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_reset_controller_internal.gen_single_instance.gtwiz_reset_inst/reset_synchronizer_gtwiz_reset_rx_any_inst/rst_in_sync2_reg/PRE
+DUT/inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_reset_controller_internal.gen_single_instance.gtwiz_reset_inst/reset_synchronizer_gtwiz_reset_rx_any_inst/rst_in_sync3_reg/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+LUTAR-1#3 Warning
+LUT drives async reset alert  
+LUT cell DUT/inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_reset_controller_internal.gen_single_instance.gtwiz_reset_inst/reset_synchronizer_gtwiz_reset_rx_datapath_inst/rst_in_meta_i_1__0, with 2 or more inputs, drives asynchronous preset/clear pin(s) DUT/inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_reset_controller_internal.gen_single_instance.gtwiz_reset_inst/reset_synchronizer_gtwiz_reset_rx_datapath_inst/rst_in_meta_reg/PRE,
+DUT/inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_reset_controller_internal.gen_single_instance.gtwiz_reset_inst/reset_synchronizer_gtwiz_reset_rx_datapath_inst/rst_in_out_reg/PRE,
+DUT/inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_reset_controller_internal.gen_single_instance.gtwiz_reset_inst/reset_synchronizer_gtwiz_reset_rx_datapath_inst/rst_in_sync1_reg/PRE,
+DUT/inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_reset_controller_internal.gen_single_instance.gtwiz_reset_inst/reset_synchronizer_gtwiz_reset_rx_datapath_inst/rst_in_sync2_reg/PRE
+DUT/inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_reset_controller_internal.gen_single_instance.gtwiz_reset_inst/reset_synchronizer_gtwiz_reset_rx_datapath_inst/rst_in_sync3_reg/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+LUTAR-1#4 Warning
+LUT drives async reset alert  
+LUT cell dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/m_bscan_sel[0]_INST_0, with 2 or more inputs, drives asynchronous preset/clear pin(s) dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.U_ICON/U_CMD/iTARGET_reg[10]/CLR,
+dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.U_ICON/U_CMD/iTARGET_reg[11]/CLR,
+dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.U_ICON/U_CMD/iTARGET_reg[12]/CLR,
+dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.U_ICON/U_CMD/iTARGET_reg[13]/CLR,
+dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.U_ICON/U_CMD/iTARGET_reg[14]/CLR,
+dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.U_ICON/U_CMD/iTARGET_reg[15]/CLR,
+dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.U_ICON/U_CMD/iTARGET_reg[6]/CLR,
+dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.U_ICON/U_CMD/iTARGET_reg[7]/CLR,
+dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.U_ICON/U_CMD/iTARGET_reg[8]/CLR
+dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.U_ICON/U_CMD/iTARGET_reg[9]/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+LUTAR-1#5 Warning
+LUT drives async reset alert  
+LUT cell i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/CRC[31]_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/pct_cntr_reg[44]/CLR,
+i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/pct_cntr_reg[45]/CLR,
+i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/pct_cntr_reg[46]/CLR,
+i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/pct_cntr_reg[47]/CLR,
+i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/pct_cntr_reg[48]/CLR,
+i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/pct_cntr_reg[4]/CLR,
+i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/pct_cntr_reg[5]/CLR,
+i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/pct_cntr_reg[6]/CLR,
+i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/pct_cntr_reg[7]/CLR,
+i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/pct_cntr_reg[8]/CLR,
+i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/pct_cntr_reg[9]/CLR,
+i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/q_en_reg[0]/CLR,
+i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/q_en_reg[1]/CLR,
+i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/state_reg[0]/CLR,
+i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/state_reg[1]/CLR
+ (the first 15 of 336 listed). The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+TIMING-9#1 Warning
+Unknown CDC Logic  
+One or more asynchronous Clock Domain Crossing has been detected between 2 clock domains through a set_false_path or a set_clock_groups or set_max_delay -datapath_only constraint but no double-registers logic synchronizer has been found on the side of the capture clock. It is recommended to run report_cdc for a complete and detailed CDC coverage. Please consider using XPM_CDC to avoid Critical severities
+Related violations: <none>
+
+TIMING-16#1 Warning
+Large setup violation  
+There is a large setup violation of -1.814 ns between i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_reg/C (clocked by rx_core_clk_0) and vio_0/inst/PROBE_IN_INST/probe_in_reg_reg[0]/D (clocked by clk_out1_clk_wiz_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#2 Warning
+Large setup violation  
+There is a large setup violation of -2.037 ns between DUT/inst/i_xxv_ethernet_0_top_0/i_xxv_ethernet_0_CORE/i_RX_TOP/i_RX_CORE/i_RX_DESTRIPER/i_RX_DECODER/stat_rx_valid_ctrl_code_reg/C (clocked by rx_core_clk_0) and vio_0/inst/PROBE_IN_INST/probe_in_reg_reg[1]/D (clocked by clk_out1_clk_wiz_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#3 Warning
+Large setup violation  
+There is a large setup violation of -2.063 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_1d_reg/R (clocked by rx_core_clk_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#4 Warning
+Large setup violation  
+There is a large setup violation of -2.063 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_2d_reg/R (clocked by rx_core_clk_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#5 Warning
+Large setup violation  
+There is a large setup violation of -2.063 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_3d_reg/R (clocked by rx_core_clk_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#6 Warning
+Large setup violation  
+There is a large setup violation of -2.063 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_1d_reg/R (clocked by rx_core_clk_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#7 Warning
+Large setup violation  
+There is a large setup violation of -2.063 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_2d_reg/R (clocked by rx_core_clk_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#8 Warning
+Large setup violation  
+There is a large setup violation of -2.063 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_3d_reg/R (clocked by rx_core_clk_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#9 Warning
+Large setup violation  
+There is a large setup violation of -2.252 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[0]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#10 Warning
+Large setup violation  
+There is a large setup violation of -2.255 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[9]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#11 Warning
+Large setup violation  
+There is a large setup violation of -2.264 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[5]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#12 Warning
+Large setup violation  
+There is a large setup violation of -2.269 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[10]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#13 Warning
+Large setup violation  
+There is a large setup violation of -2.270 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[26]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#14 Warning
+Large setup violation  
+There is a large setup violation of -2.273 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[3]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#15 Warning
+Large setup violation  
+There is a large setup violation of -2.278 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[3].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and r_start_reg/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#16 Warning
+Large setup violation  
+There is a large setup violation of -2.309 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[31]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#17 Warning
+Large setup violation  
+There is a large setup violation of -2.312 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[30]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#18 Warning
+Large setup violation  
+There is a large setup violation of -2.313 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[8]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#19 Warning
+Large setup violation  
+There is a large setup violation of -2.315 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[1]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#20 Warning
+Large setup violation  
+There is a large setup violation of -2.319 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[7]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#21 Warning
+Large setup violation  
+There is a large setup violation of -2.321 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[19]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#22 Warning
+Large setup violation  
+There is a large setup violation of -2.324 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_core_send_continuous_pkts_syncer/s_out_d2_cdc_to_reg/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#23 Warning
+Large setup violation  
+There is a large setup violation of -2.326 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[14]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#24 Warning
+Large setup violation  
+There is a large setup violation of -2.330 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[18]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#25 Warning
+Large setup violation  
+There is a large setup violation of -2.344 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/en_stop_reg/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#26 Warning
+Large setup violation  
+There is a large setup violation of -2.347 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[25]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#27 Warning
+Large setup violation  
+There is a large setup violation of -2.348 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[23]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#28 Warning
+Large setup violation  
+There is a large setup violation of -2.351 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[22]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#29 Warning
+Large setup violation  
+There is a large setup violation of -2.351 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[24]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#30 Warning
+Large setup violation  
+There is a large setup violation of -2.356 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[12]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#31 Warning
+Large setup violation  
+There is a large setup violation of -2.359 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[27]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#32 Warning
+Large setup violation  
+There is a large setup violation of -2.360 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[17]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#33 Warning
+Large setup violation  
+There is a large setup violation of -2.361 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[16]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#34 Warning
+Large setup violation  
+There is a large setup violation of -2.366 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[15]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#35 Warning
+Large setup violation  
+There is a large setup violation of -2.369 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[6]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#36 Warning
+Large setup violation  
+There is a large setup violation of -2.370 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[29]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#37 Warning
+Large setup violation  
+There is a large setup violation of -2.376 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[28]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#38 Warning
+Large setup violation  
+There is a large setup violation of -2.413 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[13]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#39 Warning
+Large setup violation  
+There is a large setup violation of -2.423 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[11]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#40 Warning
+Large setup violation  
+There is a large setup violation of -2.448 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[21]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#41 Warning
+Large setup violation  
+There is a large setup violation of -2.450 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[3].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and full_ecpri_i/system_ila_0/inst/ila_lib/inst/ila_core_inst/u_trig/U_TM/N_DDR_MODE.G_NMU[7].U_M/allx_typeA_match_detection.ltlib_v1_0_0_allx_typeA_inst/probeDelay1_reg[0]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#42 Warning
+Large setup violation  
+There is a large setup violation of -2.455 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[2].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/packet_counter_reg[20]/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#43 Warning
+Large setup violation  
+There is a large setup violation of -2.477 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[3].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and full_ecpri_i/ecpri_packet_generat_0/inst/busy_reg/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#44 Warning
+Large setup violation  
+There is a large setup violation of -2.508 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[3].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and full_ecpri_i/system_ila_0/inst/ila_lib/inst/ila_core_inst/shifted_data_in_reg[7][77]_srl8_srlopt/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#45 Warning
+Large setup violation  
+There is a large setup violation of -2.522 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/tx_rdyout_reg/D (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#46 Warning
+Large setup violation  
+There is a large setup violation of -2.625 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/pkt_len_reg[13]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#47 Warning
+Large setup violation  
+There is a large setup violation of -2.625 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/pkt_len_reg[14]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#48 Warning
+Large setup violation  
+There is a large setup violation of -2.625 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/pkt_len_reg[15]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#49 Warning
+Large setup violation  
+There is a large setup violation of -2.625 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/pkt_len_reg[16]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#50 Warning
+Large setup violation  
+There is a large setup violation of -2.636 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/pkt_len_reg[0]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#51 Warning
+Large setup violation  
+There is a large setup violation of -2.636 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/pkt_len_reg[2]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#52 Warning
+Large setup violation  
+There is a large setup violation of -2.636 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/pkt_len_reg[4]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#53 Warning
+Large setup violation  
+There is a large setup violation of -2.638 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/busy_reg/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#54 Warning
+Large setup violation  
+There is a large setup violation of -2.638 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/pkt_len_reg[1]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#55 Warning
+Large setup violation  
+There is a large setup violation of -2.638 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/pkt_len_reg[3]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#56 Warning
+Large setup violation  
+There is a large setup violation of -2.639 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/pkt_len_reg[10]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#57 Warning
+Large setup violation  
+There is a large setup violation of -2.639 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/pkt_len_reg[11]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#58 Warning
+Large setup violation  
+There is a large setup violation of -2.639 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/pkt_len_reg[12]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#59 Warning
+Large setup violation  
+There is a large setup violation of -2.639 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/pkt_len_reg[9]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#60 Warning
+Large setup violation  
+There is a large setup violation of -2.640 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/pkt_len_reg[5]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#61 Warning
+Large setup violation  
+There is a large setup violation of -2.640 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/pkt_len_reg[6]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#62 Warning
+Large setup violation  
+There is a large setup violation of -2.640 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/pkt_len_reg[7]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#63 Warning
+Large setup violation  
+There is a large setup violation of -2.640 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/pkt_len_reg[8]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#64 Warning
+Large setup violation  
+There is a large setup violation of -2.653 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[3].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and full_ecpri_i/ecpri_packet_generat_0/inst/beat_index_reg[1]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#65 Warning
+Large setup violation  
+There is a large setup violation of -2.653 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[3].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and full_ecpri_i/ecpri_packet_generat_0/inst/beat_index_reg[3]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#66 Warning
+Large setup violation  
+There is a large setup violation of -2.655 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[3].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and full_ecpri_i/ecpri_packet_generat_0/inst/beat_index_reg[2]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#67 Warning
+Large setup violation  
+There is a large setup violation of -2.705 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[3].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and full_ecpri_i/ecpri_packet_generat_0/inst/beat_index_reg[0]/CE (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#68 Warning
+Large setup violation  
+There is a large setup violation of -2.711 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/waddr_p1_reg[1]/R (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#69 Warning
+Large setup violation  
+There is a large setup violation of -2.711 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/waddr_p1_reg[2]/R (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#70 Warning
+Large setup violation  
+There is a large setup violation of -2.711 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/waddr_reg[1]/R (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#71 Warning
+Large setup violation  
+There is a large setup violation of -2.711 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/waddr_reg[2]/R (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#72 Warning
+Large setup violation  
+There is a large setup violation of -2.713 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/waddr_p1_reg[0]/S (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#73 Warning
+Large setup violation  
+There is a large setup violation of -2.713 ns between vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/Probe_out_reg[0]/C (clocked by clk_out1_clk_wiz_0) and i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/waddr_reg[0]/R (clocked by tx_clk_out_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-20#1 Warning
+Non-clocked latch  
+The latch full_ecpri_i/ethernet_encapsulati_0/inst/FSM_sequential_next_state_reg[0] cannot be properly analyzed as its control pin full_ecpri_i/ethernet_encapsulati_0/inst/FSM_sequential_next_state_reg[0]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-20#2 Warning
+Non-clocked latch  
+The latch full_ecpri_i/ethernet_encapsulati_0/inst/FSM_sequential_next_state_reg[1] cannot be properly analyzed as its control pin full_ecpri_i/ethernet_encapsulati_0/inst/FSM_sequential_next_state_reg[1]/G is not reached by a timing clock
+Related violations: <none>
+
+TIMING-24#1 Warning
+Overridden Max delay datapath only  
+An asynchronous set_clock_groups or a set_false path (see constraint position 138 in the Timing Constraints window in Vivado IDE) between clocks rx_core_clk_0 and tx_clk_out_0 overrides a set_max_delay -datapath_only (position 141). It is not recommended to override a set_max_delay -datapath_only constraint. Replace the set_clock_groups or set_false_path between clocks with point-to-point set_false_path constraints
+Related violations: <none>
+
+XDCC-1#1 Warning
+Scoped Clock constraint overwritten with the same name  
+A new clock constraint create_clock overrides a previous scoped clock constraint with the same name. It is not recommended to override a scoped (typically an IP) clock constraint and could result in unexpected behaviors.
+New: create_clock -period 40.000 -name clk_25mhz [get_ports clk_25mhz] (Source: D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc (Line: 75))
+Previous: create_clock -period 40.000 [get_ports clk_25mhz] (Source: d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc (Line: 56))
+Related violations: <none>
+
+XDCC-7#1 Warning
+Scoped Clock constraint overwritten on the same source  
+A new clock constraint create_clock overrides a previous scoped clock constraint defined on the same source. It is not recommended to override a scoped (typically an IP) clock constraint and could result in unexpected behaviors.
+New: create_clock -period 40.000 -name clk_25mhz [get_ports clk_25mhz] (Source: D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc (Line: 75))
+Previous: create_clock -period 40.000 [get_ports clk_25mhz] (Source: d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc (Line: 56))
+Related violations: <none>
+
+XDCC-7#2 Warning
+Scoped Clock constraint overwritten on the same source  
+A new clock constraint create_clock overrides a previous scoped clock constraint defined on the same source. It is not recommended to override a scoped (typically an IP) clock constraint and could result in unexpected behaviors.
+New: create_clock -period 6.400 -name gt_refclk [get_ports gt_refclk_p] (Source: D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc (Line: 82))
+Previous: create_clock -period 6.400 [get_ports gt_refclk_p] (Source: d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/synth/xxv_ethernet_0.xdc (Line: 65))
+Related violations: <none>
+
+LATCH-1#1 Advisory
+Existing latches in the design  
+There are 2 latches found in the design. Inferred latches are often the result of HDL coding mistakes, such as incomplete if or case statements.
+Related violations: <none>
+
+

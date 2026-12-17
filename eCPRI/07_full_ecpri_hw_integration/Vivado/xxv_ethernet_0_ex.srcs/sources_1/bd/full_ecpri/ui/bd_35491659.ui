@@ -1,0 +1,69 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.843629",
+   "Default View_TopLeft":"-269,-181",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+#  -string -flagsOSRD
+preplace port port-id_clk_tx -pg 1 -lvl 0 -x -140 -y 310 -defaultsOSRD
+preplace port port-id_rst_n_tx -pg 1 -lvl 0 -x -140 -y 380 -defaultsOSRD
+preplace port port-id_start -pg 1 -lvl 0 -x -140 -y 410 -defaultsOSRD
+preplace port port-id_m_tlast_tx -pg 1 -lvl 5 -x 1440 -y 410 -defaultsOSRD
+preplace port port-id_m_tvalid_tx -pg 1 -lvl 5 -x 1440 -y 440 -defaultsOSRD
+preplace port port-id_m_tready_tx -pg 1 -lvl 0 -x -140 -y 510 -defaultsOSRD
+preplace port port-id_busy_tx -pg 1 -lvl 5 -x 1440 -y 290 -defaultsOSRD
+preplace port port-id_clk_rx -pg 1 -lvl 0 -x -140 -y 0 -defaultsOSRD
+preplace port port-id_rst_n_rx -pg 1 -lvl 0 -x -140 -y 30 -defaultsOSRD
+preplace port port-id_s_tlast_rx -pg 1 -lvl 0 -x -140 -y 120 -defaultsOSRD
+preplace port port-id_s_tvalid_rx -pg 1 -lvl 0 -x -140 -y 210 -defaultsOSRD
+preplace port port-id_s_tready_rx -pg 1 -lvl 5 -x 1440 -y 0 -defaultsOSRD
+preplace port port-id_packet_done -pg 1 -lvl 5 -x 1440 -y 30 -defaultsOSRD
+preplace portBus error_count -pg 1 -lvl 5 -x 1440 -y 180 -defaultsOSRD
+preplace portBus sample_count -pg 1 -lvl 5 -x 1440 -y 150 -defaultsOSRD
+preplace portBus m_tdata_tx -pg 1 -lvl 5 -x 1440 -y 350 -defaultsOSRD
+preplace portBus m_tkeep_tx -pg 1 -lvl 5 -x 1440 -y 380 -defaultsOSRD
+preplace portBus s_tdata_rx -pg 1 -lvl 0 -x -140 -y 60 -defaultsOSRD
+preplace portBus s_tkeep_rx -pg 1 -lvl 0 -x -140 -y 90 -defaultsOSRD
+preplace portBus packet_count -pg 1 -lvl 5 -x 1440 -y 60 -defaultsOSRD
+preplace portBus packet_error_count -pg 1 -lvl 5 -x 1440 -y 90 -defaultsOSRD
+preplace inst ecpri_packet_generat_0 -pg 1 -lvl 2 -x 460 -y 390 -defaultsOSRD
+preplace inst ecpri_packet_parser_0 -pg 1 -lvl 2 -x 460 -y 160 -defaultsOSRD
+preplace inst ethernet_decapsulati_0 -pg 1 -lvl 1 -x 100 -y 200 -defaultsOSRD
+preplace inst ethernet_encapsulati_0 -pg 1 -lvl 3 -x 910 -y 480 -defaultsOSRD
+preplace inst iq_data_checker_0 -pg 1 -lvl 3 -x 910 -y -50 -defaultsOSRD
+preplace inst system_ila_0 -pg 1 -lvl 4 -x 1280 -y 220 -defaultsOSRD
+preplace inst system_ila_1 -pg 1 -lvl 3 -x 910 -y 220 -defaultsOSRD
+preplace netloc ecpri_packet_parser_0_i0 1 2 1 680 -70n
+preplace netloc ecpri_packet_parser_0_i1 1 2 1 730 -30n
+preplace netloc ecpri_packet_parser_0_iq_valid 1 2 1 720 10n
+preplace netloc ecpri_packet_parser_0_q0 1 2 1 690 -50n
+preplace netloc ecpri_packet_parser_0_q1 1 2 1 650 -10n
+preplace netloc iq_data_checker_0_error_count 1 2 3 770 620 1070J 80 1370
+preplace netloc iq_data_checker_0_iq_ready 1 1 3 290 -20 760J -180 1070
+preplace netloc iq_data_checker_0_sample_count 1 2 3 770 -170 1150J -50 1380
+preplace netloc start_1 1 0 4 NJ 410 280J 650 N 650 1150
+preplace netloc clk_tx_1 1 0 4 -120J 340 290 470 650 590 1080
+preplace netloc rst_n_tx_1 1 0 4 NJ 380 260 500 750J 640 1140
+preplace netloc ethernet_encapsulati_0_m_tdata 1 3 2 1050J 370 1400
+preplace netloc ethernet_encapsulati_0_m_tkeep 1 3 2 1060J 380 N
+preplace netloc ethernet_encapsulati_0_m_tlast 1 3 2 1100J 410 N
+preplace netloc ethernet_encapsulati_0_m_tvalid 1 3 2 1110J 440 N
+preplace netloc m_tready_tx_1 1 0 4 NJ 510 NJ 510 630J 630 1130
+preplace netloc ecpri_packet_generat_0_busy 1 2 3 660J 600 1120J 360 1380
+preplace netloc clk_rx_1 1 0 3 -110 50 280 -30 640
+preplace netloc rst_n_rx_1 1 0 3 -120 40 270 -90 N
+preplace netloc s_tdata_rx_1 1 0 3 -90 -40 N -40 750
+preplace netloc s_tkeep_rx_1 1 0 3 -80 -10 N -10 630
+preplace netloc s_tlast_rx_1 1 0 3 -70 0 N 0 740
+preplace netloc s_tvalid_1 1 0 3 -100 10 N 10 700
+preplace netloc ethernet_decapsulati_0_s_tready 1 0 5 -90 330 280J 310 680J 610 1090 0 N
+preplace netloc ecpri_packet_parser_0_packet_done 1 2 3 660 -200 NJ -200 1400
+preplace netloc ecpri_packet_parser_0_packet_count 1 2 3 670 -210 NJ -210 1410
+preplace netloc ecpri_packet_parser_0_packet_error_count 1 2 3 710 -190 NJ -190 1390
+preplace netloc ecpri_packet_generat_0_interface_axis 1 2 1 750 380n
+preplace netloc ethernet_decapsulati_0_m 1 1 1 260J 130n
+levelinfo -pg 1 -140 100 460 910 1280 1440
+pagesize -pg 1 -db -bbox -sgen -290 -220 1650 790
+"
+}
+

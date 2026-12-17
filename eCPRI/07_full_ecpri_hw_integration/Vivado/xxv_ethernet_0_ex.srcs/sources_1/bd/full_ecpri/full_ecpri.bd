@@ -1,0 +1,1167 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0xB100B2D9C56A143D",
+      "device": "xck26-sfvc784-2LV-c",
+      "gen_directory": "../../../../xxv_ethernet_0_ex.gen/sources_1/bd/full_ecpri",
+      "name": "full_ecpri",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2022.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "ecpri_packet_generat_0": "",
+      "ecpri_packet_parser_0": "",
+      "ethernet_decapsulati_0": "",
+      "ethernet_encapsulati_0": "",
+      "iq_data_checker_0": "",
+      "system_ila_0": "",
+      "system_ila_1": ""
+    },
+    "ports": {
+      "clk_tx": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "full_ecpri_clk",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "156250000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "error_count": {
+        "direction": "O",
+        "left": "31",
+        "right": "0"
+      },
+      "rst_n_tx": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
+      },
+      "sample_count": {
+        "direction": "O",
+        "left": "31",
+        "right": "0"
+      },
+      "start": {
+        "direction": "I"
+      },
+      "m_tdata_tx": {
+        "direction": "O",
+        "left": "63",
+        "right": "0"
+      },
+      "m_tkeep_tx": {
+        "direction": "O",
+        "left": "7",
+        "right": "0"
+      },
+      "m_tlast_tx": {
+        "direction": "O"
+      },
+      "m_tvalid_tx": {
+        "direction": "O"
+      },
+      "m_tready_tx": {
+        "direction": "I"
+      },
+      "busy_tx": {
+        "direction": "O"
+      },
+      "clk_rx": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "full_ecpri_clk_rx",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "156250000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "rst_n_rx": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
+      },
+      "s_tdata_rx": {
+        "type": "data",
+        "direction": "I",
+        "left": "63",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "s_tkeep_rx": {
+        "type": "data",
+        "direction": "I",
+        "left": "7",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "s_tlast_rx": {
+        "direction": "I"
+      },
+      "s_tvalid_rx": {
+        "direction": "I"
+      },
+      "s_tready_rx": {
+        "direction": "O"
+      },
+      "packet_done": {
+        "direction": "O"
+      },
+      "packet_count": {
+        "direction": "O",
+        "left": "31",
+        "right": "0"
+      },
+      "packet_error_count": {
+        "direction": "O",
+        "left": "31",
+        "right": "0"
+      }
+    },
+    "components": {
+      "ecpri_packet_generat_0": {
+        "vlnv": "xilinx.com:module_ref:ecpri_packet_generator:1.0",
+        "xci_name": "full_ecpri_ecpri_packet_generat_0_0",
+        "xci_path": "ip\\full_ecpri_ecpri_packet_generat_0_0\\full_ecpri_ecpri_packet_generat_0_0.xci",
+        "inst_hier_path": "ecpri_packet_generat_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "ecpri_packet_generator",
+          "boundary_crc": "0x0"
+        },
+        "interface_ports": {
+          "interface_axis": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "TDATA_NUM_BYTES": {
+                "value": "8",
+                "value_src": "constant"
+              },
+              "TDEST_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TID_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TUSER_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TREADY": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TSTRB": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TKEEP": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TLAST": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "156250000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_ecpri_clk",
+                "value_src": "default_prop"
+              }
+            },
+            "port_maps": {
+              "TDATA": {
+                "physical_name": "tdata",
+                "direction": "O",
+                "left": "63",
+                "right": "0"
+              },
+              "TKEEP": {
+                "physical_name": "tkeep",
+                "direction": "O",
+                "left": "7",
+                "right": "0"
+              },
+              "TLAST": {
+                "physical_name": "tlast",
+                "direction": "O"
+              },
+              "TVALID": {
+                "physical_name": "tvalid",
+                "direction": "O"
+              },
+              "TREADY": {
+                "physical_name": "tready",
+                "direction": "I"
+              }
+            }
+          }
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_BUSIF": {
+                "value": "interface_axis",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "156250000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_ecpri_clk",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "start": {
+            "direction": "I"
+          },
+          "busy": {
+            "direction": "O"
+          }
+        }
+      },
+      "ecpri_packet_parser_0": {
+        "vlnv": "xilinx.com:module_ref:ecpri_packet_parser:1.0",
+        "xci_name": "full_ecpri_ecpri_packet_parser_0_0",
+        "xci_path": "ip\\full_ecpri_ecpri_packet_parser_0_0\\full_ecpri_ecpri_packet_parser_0_0.xci",
+        "inst_hier_path": "ecpri_packet_parser_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "ecpri_packet_parser",
+          "boundary_crc": "0x0"
+        },
+        "interface_ports": {
+          "interface_axis": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "TDATA_NUM_BYTES": {
+                "value": "8",
+                "value_src": "constant"
+              },
+              "TDEST_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TID_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TUSER_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TREADY": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TSTRB": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TKEEP": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TLAST": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "156250000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_ecpri_clk_rx",
+                "value_src": "default_prop"
+              }
+            },
+            "port_maps": {
+              "TDATA": {
+                "physical_name": "tdata",
+                "direction": "I",
+                "left": "63",
+                "right": "0"
+              },
+              "TKEEP": {
+                "physical_name": "tkeep",
+                "direction": "I",
+                "left": "7",
+                "right": "0"
+              },
+              "TLAST": {
+                "physical_name": "tlast",
+                "direction": "I"
+              },
+              "TVALID": {
+                "physical_name": "tvalid",
+                "direction": "I"
+              },
+              "TREADY": {
+                "physical_name": "tready",
+                "direction": "O"
+              }
+            }
+          }
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_BUSIF": {
+                "value": "interface_axis",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "156250000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_ecpri_clk_rx",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "iq_ready": {
+            "direction": "I"
+          },
+          "iq_valid": {
+            "direction": "O"
+          },
+          "pc_id": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "seq_id": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "i0": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "q0": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "i1": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "q1": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "packet_done": {
+            "direction": "O"
+          },
+          "packet_count": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "packet_error_count": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          }
+        }
+      },
+      "ethernet_decapsulati_0": {
+        "vlnv": "xilinx.com:module_ref:ethernet_decapsulation:1.0",
+        "xci_name": "full_ecpri_ethernet_decapsulati_0_0",
+        "xci_path": "ip\\full_ecpri_ethernet_decapsulati_0_0\\full_ecpri_ethernet_decapsulati_0_0.xci",
+        "inst_hier_path": "ethernet_decapsulati_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "ethernet_decapsulation",
+          "boundary_crc": "0x0"
+        },
+        "interface_ports": {
+          "m": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "TDATA_NUM_BYTES": {
+                "value": "8",
+                "value_src": "constant"
+              },
+              "TDEST_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TID_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TUSER_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TREADY": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TSTRB": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TKEEP": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TLAST": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "156250000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_ecpri_clk_rx",
+                "value_src": "default_prop"
+              }
+            },
+            "port_maps": {
+              "TDATA": {
+                "physical_name": "m_tdata",
+                "direction": "O",
+                "left": "63",
+                "right": "0"
+              },
+              "TKEEP": {
+                "physical_name": "m_tkeep",
+                "direction": "O",
+                "left": "7",
+                "right": "0"
+              },
+              "TLAST": {
+                "physical_name": "m_tlast",
+                "direction": "O"
+              },
+              "TVALID": {
+                "physical_name": "m_tvalid",
+                "direction": "O"
+              },
+              "TREADY": {
+                "physical_name": "m_tready",
+                "direction": "I"
+              }
+            }
+          },
+          "s": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "TDATA_NUM_BYTES": {
+                "value": "8",
+                "value_src": "constant"
+              },
+              "TDEST_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TID_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TUSER_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TREADY": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TSTRB": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TKEEP": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TLAST": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "156250000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_ecpri_clk_rx",
+                "value_src": "default_prop"
+              }
+            },
+            "port_maps": {
+              "TDATA": {
+                "physical_name": "s_tdata",
+                "direction": "I",
+                "left": "63",
+                "right": "0"
+              },
+              "TKEEP": {
+                "physical_name": "s_tkeep",
+                "direction": "I",
+                "left": "7",
+                "right": "0"
+              },
+              "TLAST": {
+                "physical_name": "s_tlast",
+                "direction": "I"
+              },
+              "TVALID": {
+                "physical_name": "s_tvalid",
+                "direction": "I"
+              },
+              "TREADY": {
+                "physical_name": "s_tready",
+                "direction": "O"
+              }
+            }
+          }
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_BUSIF": {
+                "value": "m:s",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "156250000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_ecpri_clk_rx",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "packet_count": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "error_count": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          }
+        }
+      },
+      "ethernet_encapsulati_0": {
+        "vlnv": "xilinx.com:module_ref:ethernet_encapsulation:1.0",
+        "xci_name": "full_ecpri_ethernet_encapsulati_0_0",
+        "xci_path": "ip\\full_ecpri_ethernet_encapsulati_0_0\\full_ecpri_ethernet_encapsulati_0_0.xci",
+        "inst_hier_path": "ethernet_encapsulati_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "ethernet_encapsulation",
+          "boundary_crc": "0x0"
+        },
+        "interface_ports": {
+          "m": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "TDATA_NUM_BYTES": {
+                "value": "8",
+                "value_src": "constant"
+              },
+              "TDEST_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TID_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TUSER_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TREADY": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TSTRB": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TKEEP": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TLAST": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "156250000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_ecpri_clk",
+                "value_src": "default_prop"
+              }
+            },
+            "port_maps": {
+              "TDATA": {
+                "physical_name": "m_tdata",
+                "direction": "O",
+                "left": "63",
+                "right": "0"
+              },
+              "TKEEP": {
+                "physical_name": "m_tkeep",
+                "direction": "O",
+                "left": "7",
+                "right": "0"
+              },
+              "TLAST": {
+                "physical_name": "m_tlast",
+                "direction": "O"
+              },
+              "TVALID": {
+                "physical_name": "m_tvalid",
+                "direction": "O"
+              },
+              "TREADY": {
+                "physical_name": "m_tready",
+                "direction": "I"
+              }
+            }
+          },
+          "s": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "TDATA_NUM_BYTES": {
+                "value": "8",
+                "value_src": "constant"
+              },
+              "TDEST_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TID_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TUSER_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TREADY": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TSTRB": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TKEEP": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TLAST": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "156250000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_ecpri_clk",
+                "value_src": "default_prop"
+              }
+            },
+            "port_maps": {
+              "TDATA": {
+                "physical_name": "s_tdata",
+                "direction": "I",
+                "left": "63",
+                "right": "0"
+              },
+              "TKEEP": {
+                "physical_name": "s_tkeep",
+                "direction": "I",
+                "left": "7",
+                "right": "0"
+              },
+              "TLAST": {
+                "physical_name": "s_tlast",
+                "direction": "I"
+              },
+              "TVALID": {
+                "physical_name": "s_tvalid",
+                "direction": "I"
+              },
+              "TREADY": {
+                "physical_name": "s_tready",
+                "direction": "O"
+              }
+            }
+          }
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_BUSIF": {
+                "value": "m:s",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "156250000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_ecpri_clk",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          }
+        }
+      },
+      "iq_data_checker_0": {
+        "vlnv": "xilinx.com:module_ref:iq_data_checker:1.0",
+        "xci_name": "full_ecpri_iq_data_checker_0_0",
+        "xci_path": "ip\\full_ecpri_iq_data_checker_0_0\\full_ecpri_iq_data_checker_0_0.xci",
+        "inst_hier_path": "iq_data_checker_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "iq_data_checker",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "156250000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "full_ecpri_clk_rx",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "rst_n": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
+          },
+          "i0": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "q0": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "i1": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "q1": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "iq_valid": {
+            "direction": "I"
+          },
+          "iq_ready": {
+            "direction": "O"
+          },
+          "sample_count": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "error_count": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          }
+        }
+      },
+      "system_ila_0": {
+        "vlnv": "xilinx.com:ip:system_ila:1.1",
+        "xci_name": "full_ecpri_system_ila_0_0",
+        "xci_path": "ip\\full_ecpri_system_ila_0_0\\full_ecpri_system_ila_0_0.xci",
+        "inst_hier_path": "system_ila_0",
+        "parameters": {
+          "C_MON_TYPE": {
+            "value": "NATIVE"
+          },
+          "C_NUM_OF_PROBES": {
+            "value": "8"
+          }
+        }
+      },
+      "system_ila_1": {
+        "vlnv": "xilinx.com:ip:system_ila:1.1",
+        "xci_name": "full_ecpri_system_ila_0_1",
+        "xci_path": "ip\\full_ecpri_system_ila_0_1\\full_ecpri_system_ila_0_1.xci",
+        "inst_hier_path": "system_ila_1",
+        "parameters": {
+          "C_MON_TYPE": {
+            "value": "NATIVE"
+          },
+          "C_NUM_OF_PROBES": {
+            "value": "11"
+          }
+        }
+      }
+    },
+    "interface_nets": {
+      "ecpri_packet_generat_0_interface_axis": {
+        "interface_ports": [
+          "ecpri_packet_generat_0/interface_axis",
+          "ethernet_encapsulati_0/s"
+        ]
+      },
+      "ethernet_decapsulati_0_m": {
+        "interface_ports": [
+          "ecpri_packet_parser_0/interface_axis",
+          "ethernet_decapsulati_0/m"
+        ]
+      }
+    },
+    "nets": {
+      "clk_rx_1": {
+        "ports": [
+          "clk_rx",
+          "ethernet_decapsulati_0/clk",
+          "ecpri_packet_parser_0/clk",
+          "iq_data_checker_0/clk",
+          "system_ila_1/clk"
+        ]
+      },
+      "clk_tx_1": {
+        "ports": [
+          "clk_tx",
+          "ecpri_packet_generat_0/clk",
+          "ethernet_encapsulati_0/clk",
+          "system_ila_0/clk"
+        ]
+      },
+      "ecpri_packet_generat_0_busy": {
+        "ports": [
+          "ecpri_packet_generat_0/busy",
+          "busy_tx",
+          "system_ila_0/probe6"
+        ]
+      },
+      "ecpri_packet_parser_0_i0": {
+        "ports": [
+          "ecpri_packet_parser_0/i0",
+          "iq_data_checker_0/i0"
+        ]
+      },
+      "ecpri_packet_parser_0_i1": {
+        "ports": [
+          "ecpri_packet_parser_0/i1",
+          "iq_data_checker_0/i1"
+        ]
+      },
+      "ecpri_packet_parser_0_iq_valid": {
+        "ports": [
+          "ecpri_packet_parser_0/iq_valid",
+          "iq_data_checker_0/iq_valid"
+        ]
+      },
+      "ecpri_packet_parser_0_packet_count": {
+        "ports": [
+          "ecpri_packet_parser_0/packet_count",
+          "packet_count",
+          "system_ila_1/probe4"
+        ]
+      },
+      "ecpri_packet_parser_0_packet_done": {
+        "ports": [
+          "ecpri_packet_parser_0/packet_done",
+          "packet_done",
+          "system_ila_1/probe3"
+        ]
+      },
+      "ecpri_packet_parser_0_packet_error_count": {
+        "ports": [
+          "ecpri_packet_parser_0/packet_error_count",
+          "packet_error_count",
+          "system_ila_1/probe5"
+        ]
+      },
+      "ecpri_packet_parser_0_q0": {
+        "ports": [
+          "ecpri_packet_parser_0/q0",
+          "iq_data_checker_0/q0"
+        ]
+      },
+      "ecpri_packet_parser_0_q1": {
+        "ports": [
+          "ecpri_packet_parser_0/q1",
+          "iq_data_checker_0/q1"
+        ]
+      },
+      "ethernet_decapsulati_0_s_tready": {
+        "ports": [
+          "ethernet_decapsulati_0/s_tready",
+          "s_tready_rx",
+          "system_ila_1/probe10"
+        ]
+      },
+      "ethernet_encapsulati_0_m_tdata": {
+        "ports": [
+          "ethernet_encapsulati_0/m_tdata",
+          "m_tdata_tx",
+          "system_ila_0/probe0"
+        ]
+      },
+      "ethernet_encapsulati_0_m_tkeep": {
+        "ports": [
+          "ethernet_encapsulati_0/m_tkeep",
+          "m_tkeep_tx",
+          "system_ila_0/probe1"
+        ]
+      },
+      "ethernet_encapsulati_0_m_tlast": {
+        "ports": [
+          "ethernet_encapsulati_0/m_tlast",
+          "m_tlast_tx",
+          "system_ila_0/probe2"
+        ]
+      },
+      "ethernet_encapsulati_0_m_tvalid": {
+        "ports": [
+          "ethernet_encapsulati_0/m_tvalid",
+          "m_tvalid_tx",
+          "system_ila_0/probe3"
+        ]
+      },
+      "iq_data_checker_0_error_count": {
+        "ports": [
+          "iq_data_checker_0/error_count",
+          "error_count",
+          "system_ila_1/probe2"
+        ]
+      },
+      "iq_data_checker_0_iq_ready": {
+        "ports": [
+          "iq_data_checker_0/iq_ready",
+          "ecpri_packet_parser_0/iq_ready",
+          "system_ila_1/probe0"
+        ]
+      },
+      "iq_data_checker_0_sample_count": {
+        "ports": [
+          "iq_data_checker_0/sample_count",
+          "sample_count",
+          "system_ila_1/probe1"
+        ]
+      },
+      "m_tready_tx_1": {
+        "ports": [
+          "m_tready_tx",
+          "ethernet_encapsulati_0/m_tready",
+          "system_ila_0/probe4"
+        ]
+      },
+      "rst_n_rx_1": {
+        "ports": [
+          "rst_n_rx",
+          "ethernet_decapsulati_0/rst_n",
+          "ecpri_packet_parser_0/rst_n",
+          "iq_data_checker_0/rst_n"
+        ]
+      },
+      "rst_n_tx_1": {
+        "ports": [
+          "rst_n_tx",
+          "ecpri_packet_generat_0/rst_n",
+          "ethernet_encapsulati_0/rst_n",
+          "system_ila_0/probe5"
+        ]
+      },
+      "s_tdata_rx_1": {
+        "ports": [
+          "s_tdata_rx",
+          "ethernet_decapsulati_0/s_tdata",
+          "system_ila_1/probe6"
+        ]
+      },
+      "s_tkeep_rx_1": {
+        "ports": [
+          "s_tkeep_rx",
+          "ethernet_decapsulati_0/s_tkeep",
+          "system_ila_1/probe7"
+        ]
+      },
+      "s_tlast_rx_1": {
+        "ports": [
+          "s_tlast_rx",
+          "ethernet_decapsulati_0/s_tlast",
+          "system_ila_1/probe8"
+        ]
+      },
+      "s_tvalid_1": {
+        "ports": [
+          "s_tvalid_rx",
+          "ethernet_decapsulati_0/s_tvalid",
+          "system_ila_1/probe9"
+        ]
+      },
+      "start_1": {
+        "ports": [
+          "start",
+          "ecpri_packet_generat_0/start",
+          "system_ila_0/probe7"
+        ]
+      }
+    }
+  }
+}

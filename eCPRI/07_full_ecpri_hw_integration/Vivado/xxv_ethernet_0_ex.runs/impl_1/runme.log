@@ -1,0 +1,1269 @@
+
+*** Running vivado
+    with args -log xxv_ethernet_0_exdes.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source xxv_ethernet_0_exdes.tcl -notrace
+
+
+
+****** Vivado v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source xxv_ethernet_0_exdes.tcl -notrace
+create_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 376.859 ; gain = 61.125
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2022.2/data/ip'.
+add_files: Time (s): cpu = 00:00:05 ; elapsed = 00:00:08 . Memory (MB): peak = 459.133 ; gain = 77.566
+Command: link_design -top xxv_ethernet_0_exdes -part xck26-sfvc784-2LV-c
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+INFO: [Project 1-454] Reading design checkpoint 'd:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_0.dcp' for cell 'DUT'
+INFO: [Project 1-454] Reading design checkpoint 'd:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/bd/full_ecpri/ip/full_ecpri_ecpri_packet_generat_0_0/full_ecpri_ecpri_packet_generat_0_0.dcp' for cell 'full_ecpri_i/ecpri_packet_generat_0'
+INFO: [Project 1-454] Reading design checkpoint 'd:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/bd/full_ecpri/ip/full_ecpri_ecpri_packet_parser_0_0/full_ecpri_ecpri_packet_parser_0_0.dcp' for cell 'full_ecpri_i/ecpri_packet_parser_0'
+INFO: [Project 1-454] Reading design checkpoint 'd:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/bd/full_ecpri/ip/full_ecpri_ethernet_decapsulati_0_0/full_ecpri_ethernet_decapsulati_0_0.dcp' for cell 'full_ecpri_i/ethernet_decapsulati_0'
+INFO: [Project 1-454] Reading design checkpoint 'd:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/bd/full_ecpri/ip/full_ecpri_ethernet_encapsulati_0_0/full_ecpri_ethernet_encapsulati_0_0.dcp' for cell 'full_ecpri_i/ethernet_encapsulati_0'
+INFO: [Project 1-454] Reading design checkpoint 'd:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/bd/full_ecpri/ip/full_ecpri_iq_data_checker_0_0/full_ecpri_iq_data_checker_0_0.dcp' for cell 'full_ecpri_i/iq_data_checker_0'
+INFO: [Project 1-454] Reading design checkpoint 'd:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/bd/full_ecpri/ip/full_ecpri_system_ila_0_0/full_ecpri_system_ila_0_0.dcp' for cell 'full_ecpri_i/system_ila_0'
+INFO: [Project 1-454] Reading design checkpoint 'd:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/bd/full_ecpri/ip/full_ecpri_system_ila_0_1/full_ecpri_system_ila_0_1.dcp' for cell 'full_ecpri_i/system_ila_1'
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.266 . Memory (MB): peak = 1498.375 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 530 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2022.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Chipscope 16-324] Core: full_ecpri_i/system_ila_0/inst/ila_lib UUID: 8ebdb13e-842d-5935-bc4f-77fe82e8cd67 
+INFO: [Chipscope 16-324] Core: full_ecpri_i/system_ila_1/inst/ila_lib UUID: 6295ffbc-2b32-5b6c-98ce-f96a13290559 
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/bd/full_ecpri/ip/full_ecpri_system_ila_0_0/bd_0/ip/ip_0/ila_v6_2/constraints/ila_impl.xdc] for cell 'full_ecpri_i/system_ila_0/inst/ila_lib/inst'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/bd/full_ecpri/ip/full_ecpri_system_ila_0_0/bd_0/ip/ip_0/ila_v6_2/constraints/ila_impl.xdc] for cell 'full_ecpri_i/system_ila_0/inst/ila_lib/inst'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/bd/full_ecpri/ip/full_ecpri_system_ila_0_0/bd_0/ip/ip_0/ila_v6_2/constraints/ila.xdc] for cell 'full_ecpri_i/system_ila_0/inst/ila_lib/inst'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/bd/full_ecpri/ip/full_ecpri_system_ila_0_0/bd_0/ip/ip_0/ila_v6_2/constraints/ila.xdc] for cell 'full_ecpri_i/system_ila_0/inst/ila_lib/inst'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/bd/full_ecpri/ip/full_ecpri_system_ila_0_1/bd_0/ip/ip_0/ila_v6_2/constraints/ila_impl.xdc] for cell 'full_ecpri_i/system_ila_1/inst/ila_lib/inst'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/bd/full_ecpri/ip/full_ecpri_system_ila_0_1/bd_0/ip/ip_0/ila_v6_2/constraints/ila_impl.xdc] for cell 'full_ecpri_i/system_ila_1/inst/ila_lib/inst'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/bd/full_ecpri/ip/full_ecpri_system_ila_0_1/bd_0/ip/ip_0/ila_v6_2/constraints/ila.xdc] for cell 'full_ecpri_i/system_ila_1/inst/ila_lib/inst'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/bd/full_ecpri/ip/full_ecpri_system_ila_0_1/bd_0/ip/ip_0/ila_v6_2/constraints/ila.xdc] for cell 'full_ecpri_i/system_ila_1/inst/ila_lib/inst'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/vio_0/vio_0.xdc] for cell 'vio_0'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/vio_0/vio_0.xdc] for cell 'vio_0'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc] for cell 'clk_wiz_0/inst'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc] for cell 'clk_wiz_0/inst'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc] for cell 'clk_wiz_0/inst'
+INFO: [Timing 38-35] Done setting XDC timing constraints. [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc:57]
+INFO: [Timing 38-2] Deriving generated clocks [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc:57]
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc] for cell 'clk_wiz_0/inst'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/synth/xxv_ethernet_0_gt.xdc] for cell 'DUT/inst/i_xxv_ethernet_0_gt/inst'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/synth/xxv_ethernet_0_gt.xdc] for cell 'DUT/inst/i_xxv_ethernet_0_gt/inst'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/synth/xxv_ethernet_0_board.xdc] for cell 'DUT/inst'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/synth/xxv_ethernet_0_board.xdc] for cell 'DUT/inst'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/synth/xxv_ethernet_0.xdc] for cell 'DUT/inst'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/synth/xxv_ethernet_0.xdc] for cell 'DUT/inst'
+Parsing XDC File [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc]
+WARNING: [Constraints 18-619] A clock with name 'clk_25mhz' already exists, overwriting the previous clock with the same name. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:75]
+CRITICAL WARNING: [Constraints 18-1056] Clock 'gt_refclk' completely overrides clock 'gt_refclk_p'.
+New: create_clock -period 6.400 -name gt_refclk [get_ports gt_refclk_p], [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:82]
+Previous: create_clock -period 6.400 [get_ports gt_refclk_p], [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/synth/xxv_ethernet_0.xdc:65]
+Resolution: Review the constraint files and remove the redundant clock definition(s). If the clock constraints are not saved in a file, you can first save the constraints to an XDC file and reload the design once the constraints have been corrected.
+INFO: [Timing 38-2] Deriving generated clocks [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:91]
+WARNING: [Vivado 12-180] No cells matched 'get_cells -hier -filter { name =~ */rx_errors_int_reg*}'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:99]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of [get_cells -hier -filter { name =~ */rx_errors_int_reg*}] -filter { name =~ *C }'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:99]
+WARNING: [Vivado 12-180] No cells matched 'get_cells -hier -filter { name =~ */rx_packet_count_int_reg[*]*}'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:103]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of [get_cells -hier -filter { name =~ */rx_packet_count_int_reg[*]*}] -filter { name =~ *C }'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:103]
+WARNING: [Vivado 12-180] No cells matched 'get_cells -hier -filter { name =~ */rx_total_bytes_int_reg*}'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:107]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of [get_cells -hier -filter { name =~ */rx_total_bytes_int_reg*}] -filter { name =~ *C }'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:107]
+WARNING: [Vivado 12-180] No cells matched 'get_cells -hier -filter { name =~ */rx_data_err_reg_reg*}'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:116]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of [get_cells -hier -filter { name =~ */rx_data_err_reg_reg*}] -filter { name =~ *C }'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:116]
+WARNING: [Vivado 12-180] No cells matched 'get_cells -hier -filter { name =~ */mode_switch_reg*}'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:118]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of [get_cells -hier -filter { name =~ */mode_switch_reg*}] -filter { name =~ *C }'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:118]
+WARNING: [Vivado 12-180] No cells matched 'get_cells -hier -filter { name =~ */pipe_reg*}'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:119]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of [get_cells -hier -filter { name =~ */pipe_reg*}] -filter { name =~ *C }'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:119]
+WARNING: [Vivado 12-180] No cells matched 'get_cells -hier -filter {name =~ */rx_reset_done_async_r*}'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:130]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of [get_cells -hier -filter {name =~ */rx_reset_done_async_r*}] -filter {name =~ *C}'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:130]
+WARNING: [Vivado 12-180] No cells matched 'get_cells -hier -filter {name =~ */i_*_TRAF_CHK*/rx_block_lock_led_*d_reg*}'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:146]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of [get_cells -hier -filter {name =~ */i_*_TRAF_CHK*/rx_block_lock_led_*d_reg*}] -filter {name =~ *D}'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:146]
+WARNING: [Vivado 12-180] No cells matched 'get_cells -hier -filter {name =~ */i_*_TRAF_CHK*/rx_block_lock_led_*d_reg*}'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:150]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of [get_cells -hier -filter {name =~ */i_*_TRAF_CHK*/rx_block_lock_led_*d_reg*}] -filter {name =~ *D}'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:150]
+WARNING: [Vivado 12-180] No cells matched 'get_cells -hier -filter {name =~ */i_*_TRAF_CHK*/rx_block_lock_led_*d_reg*}'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:154]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of [get_cells -hier -filter {name =~ */i_*_TRAF_CHK*/rx_block_lock_led_*d_reg*}] -filter {name =~ *D}'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:154]
+WARNING: [Vivado 12-180] No cells matched 'get_cells -hier -filter { name =~ */*_axi_if_top/i_pif_registers/ctl_rsfec_enable_r_reg*}'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:167]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of [get_cells -hier -filter { name =~ */*_axi_if_top/i_pif_registers/ctl_rsfec_enable_r_reg*}] -filter { name =~ *C }'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:167]
+WARNING: [Vivado 12-180] No cells matched 'get_cells -hier -filter { name =~ */*_axi_if_top/i_pif_registers/ctl_*x_max_packet_len_out_reg*}'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:169]
+WARNING: [Vivado 12-508] No pins matched 'get_pins -of [get_cells -hier -filter { name =~ */*_axi_if_top/i_pif_registers/ctl_*x_max_packet_len_out_reg*}] -filter { name =~ *C }'. [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc:169]
+Finished Parsing XDC File [D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/imports/xxv_ethernet_0_example_top.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-1687] 56 scoped IP constraints or related sub-commands were skipped due to synthesis logic optimizations usually triggered by constant connectivity or unconnected output pins. To review the skipped constraints and messages, run the command 'set_param netlist.IPMsgFiltering false' before opening the design.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 2001.035 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 266 instances were transformed.
+  CFGLUT5 => CFGLUT5 (SRL16E, SRLC32E): 240 instances
+  IBUF => IBUF (IBUFCTRL, INBUF): 1 instance 
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 22 instances
+  RAM64M => RAM64M (RAMD64E(x4)): 1 instance 
+  RAM64X1S => RAM64X1S (RAMS64E): 2 instances
+
+24 Infos, 25 Warnings, 1 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 2001.035 ; gain = 1519.727
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xck26'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2001.035 ; gain = 0.000
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: 1af2f57bf
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.874 . Memory (MB): peak = 2001.035 ; gain = 0.000
+
+Starting Logic Optimization Task
+
+Phase 1 Generate And Synthesize Debug Cores
+INFO: [Chipscope 16-329] Generating Script for core instance : dbg_hub 
+INFO: [IP_Flow 19-3806] Processing IP xilinx.com:ip:xsdbm:3.0 for cell dbg_hub_CV.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.041 . Memory (MB): peak = 2328.332 ; gain = 0.000
+Phase 1 Generate And Synthesize Debug Cores | Checksum: 15dc00103
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:02:06 . Memory (MB): peak = 2328.332 ; gain = 19.512
+
+Phase 2 Retarget
+INFO: [Opt 31-1287] Pulled Inverter DUT/inst/i_xxv_ethernet_0_top_0/i_xxv_ethernet_0_CORE/i_RX_TOP/i_RX_CORE/i_RX_CORE_LANE/i_RX_WD_ALIGN/bitslip_counter[7]_i_2 into driver instance DUT/inst/i_xxv_ethernet_0_top_0/i_xxv_ethernet_0_CORE/i_RX_TOP/i_RX_CORE/i_RX_CORE_LANE/i_RX_WD_ALIGN/bitslip_i_2, which resulted in an inversion of 9 pins
+INFO: [Opt 31-1287] Pulled Inverter DUT/inst/i_xxv_ethernet_0_top_0/i_xxv_ethernet_0_CORE/i_RX_TOP/i_RX_CORE/i_RX_DESTRIPER/i_RX_DECODER/packet_size_small[1]_i_5 into driver instance DUT/inst/i_xxv_ethernet_0_top_0/i_xxv_ethernet_0_CORE/i_RX_TOP/i_RX_CORE/i_RX_DESTRIPER/i_RX_DECODER/stat_rx_bad_preamble_i_3, which resulted in an inversion of 3 pins
+INFO: [Opt 31-1287] Pulled Inverter DUT/inst/i_xxv_ethernet_0_top_0/i_xxv_ethernet_0_CORE/i_RX_TOP/i_RX_CORE/i_RX_DESTRIPER/i_RX_FCS/err_d1_i_3 into driver instance DUT/inst/i_xxv_ethernet_0_top_0/i_xxv_ethernet_0_CORE/i_RX_TOP/i_RX_CORE/i_RX_DESTRIPER/i_RX_FCS/o_truncated_i_2, which resulted in an inversion of 15 pins
+INFO: [Opt 31-1287] Pulled Inverter full_ecpri_i/system_ila_0/inst/ila_lib/inst/ila_core_inst/xsdb_memory_read_inst/current_state[0]_i_1 into driver instance full_ecpri_i/system_ila_0/inst/ila_lib/inst/ila_core_inst/xsdb_memory_read_inst/read_addr[9]_i_3, which resulted in an inversion of 13 pins
+INFO: [Opt 31-1287] Pulled Inverter full_ecpri_i/system_ila_1/inst/ila_lib/inst/ila_core_inst/xsdb_memory_read_inst/current_state[0]_i_1 into driver instance full_ecpri_i/system_ila_1/inst/ila_lib/inst/ila_core_inst/xsdb_memory_read_inst/read_addr[9]_i_4, which resulted in an inversion of 14 pins
+INFO: [Opt 31-138] Pushed 20 inverter(s) to 671 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 2 Retarget | Checksum: 1ae413874
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:02:07 . Memory (MB): peak = 2328.332 ; gain = 19.512
+INFO: [Opt 31-389] Phase Retarget created 494 cells and removed 588 cells
+INFO: [Opt 31-1021] In phase Retarget, 212 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 3 Constant propagation
+INFO: [Opt 31-138] Pushed 1 inverter(s) to 1 load pin(s).
+Phase 3 Constant propagation | Checksum: 1d19e9d3c
+
+Time (s): cpu = 00:00:06 ; elapsed = 00:02:08 . Memory (MB): peak = 2328.332 ; gain = 19.512
+INFO: [Opt 31-389] Phase Constant propagation created 481 cells and removed 1129 cells
+INFO: [Opt 31-1021] In phase Constant propagation, 60 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 4 Sweep
+Phase 4 Sweep | Checksum: 1dadda3c6
+
+Time (s): cpu = 00:00:06 ; elapsed = 00:02:09 . Memory (MB): peak = 2328.332 ; gain = 19.512
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 2195 cells
+INFO: [Opt 31-1021] In phase Sweep, 1848 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 5 BUFG optimization
+INFO: [Opt 31-1077] Phase BUFG optimization inserted 0 global clock buffer(s) for CLOCK_LOW_FANOUT.
+Phase 5 BUFG optimization | Checksum: 1dadda3c6
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:02:09 . Memory (MB): peak = 2328.332 ; gain = 19.512
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 6 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 6 Shift Register Optimization | Checksum: 1dadda3c6
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:02:09 . Memory (MB): peak = 2328.332 ; gain = 19.512
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 7 Post Processing Netlist
+Phase 7 Post Processing Netlist | Checksum: 1dadda3c6
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:02:09 . Memory (MB): peak = 2328.332 ; gain = 19.512
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+INFO: [Opt 31-1021] In phase Post Processing Netlist, 68 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |             494  |             588  |                                            212  |
+|  Constant propagation         |             481  |            1129  |                                             60  |
+|  Sweep                        |               0  |            2195  |                                           1848  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                             68  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.069 . Memory (MB): peak = 2328.332 ; gain = 0.000
+Ending Logic Optimization Task | Checksum: 119421a03
+
+Time (s): cpu = 00:00:08 ; elapsed = 00:02:10 . Memory (MB): peak = 2328.332 ; gain = 19.512
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+INFO: [Pwropt 34-9] Applying IDT optimizations ...
+INFO: [Pwropt 34-10] Applying ODC optimizations ...
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+
+
+Starting PowerOpt Patch Enables Task
+INFO: [Pwropt 34-162] WRITE_MODE attribute of 9 BRAM(s) out of a total of 9 has been updated to save power. Run report_power_opt to get a complete listing of the BRAMs updated.
+INFO: [Pwropt 34-201] Structural ODC has moved 0 WE to EN ports
+Number of BRAM Ports augmented: 9 newly gated: 0 Total Ports: 18
+Ending PowerOpt Patch Enables Task | Checksum: 1e29bb825
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.182 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Ending Power Optimization Task | Checksum: 1e29bb825
+
+Time (s): cpu = 00:00:41 ; elapsed = 00:00:40 . Memory (MB): peak = 4191.402 ; gain = 1863.070
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 1e29bb825
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Starting Netlist Obfuscation Task
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Ending Netlist Obfuscation Task | Checksum: 17693805a
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+61 Infos, 25 Warnings, 1 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:00:56 ; elapsed = 00:02:56 . Memory (MB): peak = 4191.402 ; gain = 2190.367
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.134 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.runs/impl_1/xxv_ethernet_0_exdes_opt.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_drc -file xxv_ethernet_0_exdes_drc_opted.rpt -pb xxv_ethernet_0_exdes_drc_opted.pb -rpx xxv_ethernet_0_exdes_drc_opted.rpx
+Command: report_drc -file xxv_ethernet_0_exdes_drc_opted.rpt -pb xxv_ethernet_0_exdes_drc_opted.pb -rpx xxv_ethernet_0_exdes_drc_opted.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.runs/impl_1/xxv_ethernet_0_exdes_drc_opted.rpt.
+report_drc completed successfully
+INFO: [Chipscope 16-240] Debug cores have already been implemented
+Command: place_design
+Attempting to get a license for feature 'Implementation' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xck26'
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+
+Starting Placer Task
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 2 CPUs
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: 10b650fb1
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.033 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: 6c718df7
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 1.3 Build Placer Netlist Model
+Phase 1.3 Build Placer Netlist Model | Checksum: 15f9c61fa
+
+Time (s): cpu = 00:00:09 ; elapsed = 00:00:07 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 1.4 Constrain Clocks/Macros
+Phase 1.4 Constrain Clocks/Macros | Checksum: 15f9c61fa
+
+Time (s): cpu = 00:00:09 ; elapsed = 00:00:07 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Phase 1 Placer Initialization | Checksum: 15f9c61fa
+
+Time (s): cpu = 00:00:09 ; elapsed = 00:00:07 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 2 Global Placement
+
+Phase 2.1 Floorplanning
+
+Phase 2.1.1 Partition Driven Placement
+
+Phase 2.1.1.1 PBP: Partition Driven Placement
+Phase 2.1.1.1 PBP: Partition Driven Placement | Checksum: 128f7e92f
+
+Time (s): cpu = 00:00:17 ; elapsed = 00:00:11 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 2.1.1.2 PBP: Clock Region Placement
+Phase 2.1.1.2 PBP: Clock Region Placement | Checksum: 17a4ec132
+
+Time (s): cpu = 00:00:17 ; elapsed = 00:00:12 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 2.1.1.3 PBP: Compute Congestion
+Phase 2.1.1.3 PBP: Compute Congestion | Checksum: 17a4ec132
+
+Time (s): cpu = 00:00:17 ; elapsed = 00:00:12 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 2.1.1.4 PBP: UpdateTiming
+Phase 2.1.1.4 PBP: UpdateTiming | Checksum: 1881c3b85
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:13 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 2.1.1.5 PBP: Add part constraints
+Phase 2.1.1.5 PBP: Add part constraints | Checksum: 1881c3b85
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:13 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Phase 2.1.1 Partition Driven Placement | Checksum: 1881c3b85
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:13 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Phase 2.1 Floorplanning | Checksum: 1881c3b85
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:13 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 2.2 Update Timing before SLR Path Opt
+Phase 2.2 Update Timing before SLR Path Opt | Checksum: 1881c3b85
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:13 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 2.3 Post-Processing in Floorplanning
+Phase 2.3 Post-Processing in Floorplanning | Checksum: 11b6abb4c
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:13 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 2.4 Global Placement Core
+
+Phase 2.4.1 UpdateTiming Before Physical Synthesis
+Phase 2.4.1 UpdateTiming Before Physical Synthesis | Checksum: 1f18e4842
+
+Time (s): cpu = 00:00:55 ; elapsed = 00:00:39 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 2.4.2 Physical Synthesis In Placer
+INFO: [Physopt 32-1035] Found 0 LUTNM shape to break, 526 LUT instances to create LUTNM shape
+INFO: [Physopt 32-1044] Break lutnm for timing: one critical 0, two critical 0, total 0, new lutff created 0
+INFO: [Physopt 32-1138] End 1 Pass. Optimized 236 nets or LUTs. Breaked 0 LUT, combined 236 existing LUTs and moved 0 existing LUT
+INFO: [Physopt 32-1030] Pass 1. Identified 3 candidate driver sets for equivalent driver rewiring.
+INFO: [Physopt 32-661] Optimized 0 net.  Re-placed 0 instance.
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-65] No nets found for high-fanout optimization.
+INFO: [Physopt 32-232] Optimized 0 net. Created 0 new instance.
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-456] No candidate cells for DSP register optimization found in the design.
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-1123] No candidate cells found for Shift Register to Pipeline optimization
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-775] End 1 Pass. Optimized 1 net or cell. Created 2 new cells, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Physopt 32-526] No candidate cells for BRAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-846] No candidate cells for URAM register optimization found in the design
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-949] No candidate nets found for dynamic/static region interface net replication
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization                                     |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  LUT Combining                                    |            0  |            236  |                   236  |           0  |           1  |  00:00:00  |
+|  Retime                                           |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Equivalent Driver Rewiring                       |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Very High Fanout                                 |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  DSP Register                                     |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Shift Register to Pipeline                       |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Shift Register                                   |            2  |              0  |                     1  |           0  |           1  |  00:00:00  |
+|  BRAM Register                                    |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  URAM Register                                    |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Dynamic/Static Region Interface Net Replication  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Total                                            |            2  |            236  |                   237  |           0  |          10  |  00:00:01  |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Phase 2.4.2 Physical Synthesis In Placer | Checksum: 21075deb6
+
+Time (s): cpu = 00:00:57 ; elapsed = 00:00:41 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Phase 2.4 Global Placement Core | Checksum: 134bebf79
+
+Time (s): cpu = 00:00:58 ; elapsed = 00:00:42 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Phase 2 Global Placement | Checksum: 134bebf79
+
+Time (s): cpu = 00:00:58 ; elapsed = 00:00:42 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 3 Detail Placement
+
+Phase 3.1 Commit Multi Column Macros
+Phase 3.1 Commit Multi Column Macros | Checksum: 17643dfce
+
+Time (s): cpu = 00:01:00 ; elapsed = 00:00:43 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 3.2 Commit Most Macros & LUTRAMs
+Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: b839b8ba
+
+Time (s): cpu = 00:01:01 ; elapsed = 00:00:44 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 3.3 Small Shape DP
+
+Phase 3.3.1 Small Shape Clustering
+Phase 3.3.1 Small Shape Clustering | Checksum: 1300db8b1
+
+Time (s): cpu = 00:01:07 ; elapsed = 00:00:49 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 3.3.2 Flow Legalize Slice Clusters
+Phase 3.3.2 Flow Legalize Slice Clusters | Checksum: e76a1cc5
+
+Time (s): cpu = 00:01:07 ; elapsed = 00:00:49 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 3.3.3 Slice Area Swap
+
+Phase 3.3.3.1 Slice Area Swap Initial
+Phase 3.3.3.1 Slice Area Swap Initial | Checksum: d0b78545
+
+Time (s): cpu = 00:01:09 ; elapsed = 00:00:50 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Phase 3.3.3 Slice Area Swap | Checksum: d0b78545
+
+Time (s): cpu = 00:01:09 ; elapsed = 00:00:50 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Phase 3.3 Small Shape DP | Checksum: f9cf0403
+
+Time (s): cpu = 00:01:13 ; elapsed = 00:00:53 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 3.4 Re-assign LUT pins
+Phase 3.4 Re-assign LUT pins | Checksum: 1357d793d
+
+Time (s): cpu = 00:01:15 ; elapsed = 00:00:55 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 3.5 Pipeline Register Optimization
+Phase 3.5 Pipeline Register Optimization | Checksum: 13a9f4494
+
+Time (s): cpu = 00:01:15 ; elapsed = 00:00:55 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 3.6 Fast Optimization
+Phase 3.6 Fast Optimization | Checksum: 166b37d90
+
+Time (s): cpu = 00:01:25 ; elapsed = 00:01:02 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Phase 3 Detail Placement | Checksum: 166b37d90
+
+Time (s): cpu = 00:01:25 ; elapsed = 00:01:02 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 4 Post Placement Optimization and Clean-Up
+
+Phase 4.1 Post Commit Optimization
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+
+Phase 4.1.1 Post Placement Optimization
+Post Placement Optimization Initialization | Checksum: 1b8228270
+
+Phase 4.1.1.1 BUFG Insertion
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 2 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.875 | TNS=-1428.820 |
+Phase 1 Physical Synthesis Initialization | Checksum: 1f07d7494
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.517 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Place 46-56] BUFG insertion identified 0 candidate nets. Inserted BUFG: 0, Replicated BUFG Driver: 0, Skipped due to Placement/Routing Conflicts: 0, Skipped due to Timing Degradation: 0, Skipped due to Illegal Netlist: 0.
+Ending Physical Synthesis Task | Checksum: 18847dd56
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.692 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Phase 4.1.1.1 BUFG Insertion | Checksum: 1b8228270
+
+Time (s): cpu = 00:01:35 ; elapsed = 00:01:09 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 4.1.1.2 Post Placement Timing Optimization
+INFO: [Place 30-746] Post Placement Timing Summary WNS=-2.956. For the most accurate timing information please run report_timing.
+Phase 4.1.1.2 Post Placement Timing Optimization | Checksum: ed8e4df7
+
+Time (s): cpu = 00:02:30 ; elapsed = 00:02:08 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Time (s): cpu = 00:02:30 ; elapsed = 00:02:08 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Phase 4.1 Post Commit Optimization | Checksum: ed8e4df7
+
+Time (s): cpu = 00:02:30 ; elapsed = 00:02:08 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 4.2 Post Placement Cleanup
+Phase 4.2 Post Placement Cleanup | Checksum: 1061c71c3
+
+Time (s): cpu = 00:02:35 ; elapsed = 00:02:13 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 4.3 Placer Reporting
+
+Phase 4.3.1 Print Estimated Congestion
+INFO: [Place 30-612] Post-Placement Estimated Congestion 
+ ________________________________________________________________________
+|           | Global Congestion | Long Congestion   | Short Congestion  |
+| Direction | Region Size       | Region Size       | Region Size       |
+|___________|___________________|___________________|___________________|
+|      North|                1x1|                1x1|                2x2|
+|___________|___________________|___________________|___________________|
+|      South|                1x1|                1x1|                1x1|
+|___________|___________________|___________________|___________________|
+|       East|                1x1|                1x1|                2x2|
+|___________|___________________|___________________|___________________|
+|       West|                1x1|                1x1|                2x2|
+|___________|___________________|___________________|___________________|
+
+Phase 4.3.1 Print Estimated Congestion | Checksum: 1061c71c3
+
+Time (s): cpu = 00:02:35 ; elapsed = 00:02:13 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Phase 4.3 Placer Reporting | Checksum: 1061c71c3
+
+Time (s): cpu = 00:02:35 ; elapsed = 00:02:13 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 4.4 Final Placement Cleanup
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Time (s): cpu = 00:02:35 ; elapsed = 00:02:13 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Phase 4 Post Placement Optimization and Clean-Up | Checksum: 84f0a9bf
+
+Time (s): cpu = 00:02:35 ; elapsed = 00:02:13 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Ending Placer Task | Checksum: 3f64f542
+
+Time (s): cpu = 00:02:35 ; elapsed = 00:02:13 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+104 Infos, 25 Warnings, 1 Critical Warnings and 0 Errors encountered.
+place_design completed successfully
+place_design: Time (s): cpu = 00:02:40 ; elapsed = 00:02:16 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:05 ; elapsed = 00:00:02 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.runs/impl_1/xxv_ethernet_0_exdes_placed.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_io -file xxv_ethernet_0_exdes_io_placed.rpt
+report_io: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.144 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [runtcl-4] Executing : report_utilization -file xxv_ethernet_0_exdes_utilization_placed.rpt -pb xxv_ethernet_0_exdes_utilization_placed.pb
+INFO: [runtcl-4] Executing : report_control_sets -verbose -file xxv_ethernet_0_exdes_control_sets_placed.rpt
+report_control_sets: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.079 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Command: phys_opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xck26'
+
+Starting Initial Update Timing Task
+
+Time (s): cpu = 00:00:06 ; elapsed = 00:00:04 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Vivado_Tcl 4-1435] PhysOpt_Tcl_Interface Runtime Before Starting Physical Synthesis Task | CPU: 6.00s |  WALL: 3.89s
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 2 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.163 | TNS=-1490.562 |
+Phase 1 Physical Synthesis Initialization | Checksum: e8b32551
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.163 | TNS=-1490.562 |
+
+Phase 2 DSP Register Optimization
+INFO: [Physopt 32-456] No candidate cells for DSP register optimization found in the design.
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Phase 2 DSP Register Optimization | Checksum: e8b32551
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 3 Critical Path Optimization
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.163 | TNS=-1490.562 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[11].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0][11]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[11]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.163 | TNS=-1490.155 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[12].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0][12]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[12]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.163 | TNS=-1489.751 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[13].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0][13]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[13]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.163 | TNS=-1489.344 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[14].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0][14]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[14]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.160 | TNS=-1488.940 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[15].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0][15]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[15]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.160 | TNS=-1488.539 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[16].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0][16]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[16]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.160 | TNS=-1488.141 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[17].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0][17]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[17]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.120 | TNS=-1487.746 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/counter[11].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/counter_reg[11]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/counter[11]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.113 | TNS=-1487.385 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[4].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0][4]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[4]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.113 | TNS=-1487.034 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[5].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0][5]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[5]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.113 | TNS=-1486.683 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[6].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0][6]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[6]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.110 | TNS=-1486.332 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[10].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0][10]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[10]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.110 | TNS=-1485.987 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[7].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0][7]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[7]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.110 | TNS=-1485.685 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[8].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0][8]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[8]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.110 | TNS=-1485.383 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[9].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0][9]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[0]_12[9]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.080 | TNS=-1485.081 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[2]_8[10].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[2][10]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[2]_8[10]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.080 | TNS=-1484.818 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[2]_8[11].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[2][11]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[2]_8[11]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.080 | TNS=-1484.555 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[2]_8[12].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[2][12]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[2]_8[12]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.080 | TNS=-1484.289 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[2]_8[13].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[2][13]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[2]_8[13]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.078 | TNS=-1484.026 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[4]_4[14].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[4][14]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[4]_4[14]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.078 | TNS=-1483.762 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[4]_4[15].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[4][15]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[4]_4[15]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.078 | TNS=-1483.498 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[4]_4[16].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[4][16]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[4]_4[16]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.078 | TNS=-1483.237 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[4]_4[17].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[4][17]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[4]_4[17]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.077 | TNS=-1482.976 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[2]_8[14].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[2][14]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[2]_8[14]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.077 | TNS=-1482.713 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[2]_8[15].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[2][15]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[2]_8[15]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1482.453 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_1d.  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_1d_reg
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_1d. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1482.243 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_2d.  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_2d_reg
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_2d. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1482.035 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_2d.  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_2d_reg
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_2d. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1481.825 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_3d.  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_3d_reg
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_3d. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1481.619 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_1d.  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_1d_reg
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_1d. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1481.411 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_3d.  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_3d_reg
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_3d. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1481.203 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/sel0[4].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/waddr_p1_reg[1]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/sel0[4]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1481.138 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/sel0[5].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/waddr_p1_reg[2]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/sel0[5]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1481.073 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/sel0[1].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/waddr_reg[1]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/sel0[1]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1481.008 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/sel0[2].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/waddr_reg[2]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/sel0[2]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1480.943 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_2d.  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_2d_reg
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_2d. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1480.858 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_3d.  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_3d_reg
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_3d. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1480.773 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_1d.  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_1d_reg
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_1d. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1480.690 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_1d.  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_1d_reg
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_1d. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1480.607 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_2d.  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_2d_reg
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_2d. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1480.524 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_3d.  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_3d_reg
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_gt_locked_led_3d. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1480.441 |
+INFO: [Physopt 32-702] Processed net full_ecpri_i/ecpri_packet_generat_0/inst/beat_index[2]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[3].PROBE_OUT0_INST/probe_out3[0].  Re-placed instance vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[3].PROBE_OUT0_INST/Probe_out_reg[0]
+INFO: [Physopt 32-735] Processed net vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[3].PROBE_OUT0_INST/probe_out3[0]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1480.327 |
+INFO: [Physopt 32-702] Processed net vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[3].PROBE_OUT0_INST/probe_out3[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net start.  Re-placed instance full_ecpri_i_i_3
+INFO: [Physopt 32-735] Processed net start. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1480.360 |
+INFO: [Physopt 32-702] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/sel0[3]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/probe_out1[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/AR[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_1d. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_resetn0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[4]_4[18].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[4][18]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[4]_4[18]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.075 | TNS=-1480.048 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[4]_4[19].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[4][19]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[4]_4[19]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.022 | TNS=-1479.736 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[1]_10[10].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[1][10]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[1]_10[10]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.022 | TNS=-1479.480 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[1]_10[11].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[1][11]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[1]_10[11]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.022 | TNS=-1479.224 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[1]_10[8].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[1][8]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[1]_10[8]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.022 | TNS=-1479.019 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[1]_10[9].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[1][9]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[1]_10[9]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.019 | TNS=-1478.814 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[1]_10[12].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[1][12]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[1]_10[12]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.019 | TNS=-1478.617 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[1]_10[13].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[1][13]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p2_reg[1]_10[13]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.012 | TNS=-1478.420 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr[0].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr_reg[0]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr[0]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.012 | TNS=-1478.233 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr[1].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr_reg[1]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr[1]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.012 | TNS=-1478.046 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr[2].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr_reg[2]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr[2]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.012 | TNS=-1477.856 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr[3].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr_reg[3]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr[3]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-3.009 | TNS=-1477.666 |
+INFO: [Physopt 32-702] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/sel0[3]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/probe_out1[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/AR[0].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/CRC[31]_i_1
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/AR[0]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.997 | TNS=-1478.014 |
+INFO: [Physopt 32-702] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/AR[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_1d. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_resetn0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.997 | TNS=-1478.014 |
+Phase 3 Critical Path Optimization | Checksum: 10b46588d
+
+Time (s): cpu = 00:00:23 ; elapsed = 00:00:18 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 4 Critical Path Optimization
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.997 | TNS=-1478.014 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr[4].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr_reg[4]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr[4]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.997 | TNS=-1477.827 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr[5].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr_reg[5]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr[5]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.997 | TNS=-1477.637 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr[6].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr_reg[6]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr[6]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.997 | TNS=-1477.447 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr[7].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr_reg[7]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr[7]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.955 | TNS=-1477.260 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[15].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1][15]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[15]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.955 | TNS=-1477.115 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[16].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1][16]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[16]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.955 | TNS=-1476.967 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[17].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1][17]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[17]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.955 | TNS=-1476.819 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[18].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1][18]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[18]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.955 | TNS=-1476.674 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2]_5[19].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2][19]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2]_5[19]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.955 | TNS=-1476.529 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2]_5[20].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2][20]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2]_5[20]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.955 | TNS=-1476.384 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2]_5[21].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2][21]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2]_5[21]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.955 | TNS=-1476.286 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2]_5[22].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2][22]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2]_5[22]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.952 | TNS=-1476.185 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[19].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1][19]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[19]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.952 | TNS=-1476.090 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[20].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1][20]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[20]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.952 | TNS=-1475.992 |
+INFO: [Physopt 32-702] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/sel0[3]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/probe_out1[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/AR[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_1d. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_resetn0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[21].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1][21]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[21]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.952 | TNS=-1475.897 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2]_5[23].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2][23]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2]_5[23]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.952 | TNS=-1475.799 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2]_5[24].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2][24]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2]_5[24]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.952 | TNS=-1475.701 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2]_5[25].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2][25]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2]_5[25]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.952 | TNS=-1475.606 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[10].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1][10]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[10]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.952 | TNS=-1475.508 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[7].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1][7]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[7]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.952 | TNS=-1475.410 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[8].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1][8]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[8]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.952 | TNS=-1475.315 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[9].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1][9]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[1]_9[9]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.952 | TNS=-1475.217 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2]_5[11].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2][11]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2]_5[11]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.952 | TNS=-1475.119 |
+INFO: [Physopt 32-663] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2]_5[12].  Re-placed instance i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2][12]
+INFO: [Physopt 32-735] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/p3_reg[2]_5[12]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.952 | TNS=-1475.024 |
+INFO: [Physopt 32-702] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/sel0[3]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/probe_out1[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/AR[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_1d. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_resetn0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-2.952 | TNS=-1475.024 |
+Phase 4 Critical Path Optimization | Checksum: b3b6a084
+
+Time (s): cpu = 00:00:31 ; elapsed = 00:00:24 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Physopt 32-603] Post Physical Optimization Timing Summary | WNS=-2.952 | TNS=-1475.024 |
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization   |  WNS Gain (ns)  |  TNS Gain (ns)  |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+|  DSP Register   |          0.000  |          0.000  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Critical Path  |          0.211  |         15.538  |            0  |              0  |                    80  |           0  |           2  |  00:00:21  |
+|  Total          |          0.211  |         15.538  |            0  |              0  |                    80  |           0  |           3  |  00:00:21  |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Ending Physical Synthesis Task | Checksum: 29ea90234
+
+Time (s): cpu = 00:00:31 ; elapsed = 00:00:24 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+384 Infos, 25 Warnings, 1 Critical Warnings and 0 Errors encountered.
+phys_opt_design completed successfully
+phys_opt_design: Time (s): cpu = 00:00:37 ; elapsed = 00:00:28 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:05 ; elapsed = 00:00:02 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.runs/impl_1/xxv_ethernet_0_exdes_physopt.dcp' has been generated.
+Command: route_design
+Attempting to get a license for feature 'Implementation' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xck26'
+Running DRC as a precondition to command route_design
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+
+
+Starting Routing Task
+INFO: [Route 35-254] Multithreading enabled for route_design using a maximum of 2 CPUs
+
+Phase 1 Build RT Design
+Checksum: PlaceDB: 7e6d5cac ConstDB: 0 ShapeSum: d5d9afe1 RouteDB: b914df99
+Nodegraph reading from file.  Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Post Restoration Checksum: NetGraph: 7aea9002 NumContArr: 666e547d Constraints: 8ec16834 Timing: 0
+Phase 1 Build RT Design | Checksum: 1701a4cb3
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:09 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 2 Router Initialization
+
+Phase 2.1 Fix Topology Constraints
+Phase 2.1 Fix Topology Constraints | Checksum: 1701a4cb3
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:09 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 2.2 Pre Route Cleanup
+Phase 2.2 Pre Route Cleanup | Checksum: 1701a4cb3
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:09 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 2.3 Global Clock Net Routing
+ Number of Nodes with overlaps = 0
+Phase 2.3 Global Clock Net Routing | Checksum: 2011826c6
+
+Time (s): cpu = 00:00:14 ; elapsed = 00:00:11 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 2.4 Update Timing
+Phase 2.4 Update Timing | Checksum: 1252db327
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:15 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-2.803 | TNS=-1403.326| WHS=-1.471 | THS=-12.950|
+
+
+Phase 2.5 Update Timing for Bus Skew
+
+Phase 2.5.1 Update Timing
+Phase 2.5.1 Update Timing | Checksum: 15825384e
+
+Time (s): cpu = 00:00:30 ; elapsed = 00:00:21 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-2.803 | TNS=-1466.781| WHS=N/A    | THS=N/A    |
+
+Phase 2.5 Update Timing for Bus Skew | Checksum: 134c7a643
+
+Time (s): cpu = 00:00:30 ; elapsed = 00:00:21 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0.00539618 %
+  Global Horizontal Routing Utilization  = 0.00250151 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 15102
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 12731
+  Number of Partially Routed Nets     = 2371
+  Number of Node Overlaps             = 2
+
+Phase 2 Router Initialization | Checksum: 18344b663
+
+Time (s): cpu = 00:00:31 ; elapsed = 00:00:22 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 3 Initial Routing
+
+Phase 3.1 Global Routing
+Phase 3.1 Global Routing | Checksum: 18344b663
+
+Time (s): cpu = 00:00:31 ; elapsed = 00:00:22 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Phase 3 Initial Routing | Checksum: 199f0b73c
+
+Time (s): cpu = 00:00:52 ; elapsed = 00:00:34 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Route 35-580] Design has 2 pins with tight setup and hold constraints.
+
+The top 5 pins with tight setup and hold constraints:
+
++====================+===================+================================================+
+| Launch Setup Clock | Launch Hold Clock | Pin                                            |
++====================+===================+================================================+
+| rx_core_clk_0      | rx_core_clk_0     | vio_0/inst/PROBE_IN_INST/probe_in_reg_reg[1]/D |
+| tx_clk_out_0       | rx_core_clk_0     | vio_0/inst/PROBE_IN_INST/probe_in_reg_reg[0]/D |
++--------------------+-------------------+------------------------------------------------+
+
+File with complete list of pins: tight_setup_hold_pins.txt
+
+
+Phase 4 Rip-up And Reroute
+
+Phase 4.1 Global Iteration 0
+ Number of Nodes with overlaps = 2490
+ Number of Nodes with overlaps = 175
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-2.936 | TNS=-1442.957| WHS=-0.046 | THS=-0.245 |
+
+Phase 4.1 Global Iteration 0 | Checksum: 12c4c44a2
+
+Time (s): cpu = 00:01:26 ; elapsed = 00:00:58 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 4.2 Global Iteration 1
+ Number of Nodes with overlaps = 9
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-2.910 | TNS=-1443.859| WHS=N/A    | THS=N/A    |
+
+Phase 4.2 Global Iteration 1 | Checksum: 255262267
+
+Time (s): cpu = 00:01:30 ; elapsed = 00:01:01 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 4.3 Global Iteration 2
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-2.907 | TNS=-1442.674| WHS=N/A    | THS=N/A    |
+
+Phase 4.3 Global Iteration 2 | Checksum: 299624f59
+
+Time (s): cpu = 00:01:31 ; elapsed = 00:01:02 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Phase 4 Rip-up And Reroute | Checksum: 299624f59
+
+Time (s): cpu = 00:01:31 ; elapsed = 00:01:02 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 5 Delay and Skew Optimization
+
+Phase 5.1 Delay CleanUp
+
+Phase 5.1.1 Update Timing
+Phase 5.1.1 Update Timing | Checksum: 2a84e5f38
+
+Time (s): cpu = 00:01:36 ; elapsed = 00:01:05 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-2.907 | TNS=-1442.674| WHS=0.010  | THS=0.000  |
+
+
+Phase 5.1.2 Update Timing
+Phase 5.1.2 Update Timing | Checksum: 247135b44
+
+Time (s): cpu = 00:01:39 ; elapsed = 00:01:07 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-2.907 | TNS=-1442.674| WHS=0.010  | THS=0.000  |
+
+ Number of Nodes with overlaps = 0
+Phase 5.1 Delay CleanUp | Checksum: 2c1e29ef9
+
+Time (s): cpu = 00:01:40 ; elapsed = 00:01:08 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 5.2 Clock Skew Optimization
+Phase 5.2 Clock Skew Optimization | Checksum: 2c1e29ef9
+
+Time (s): cpu = 00:01:41 ; elapsed = 00:01:08 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Phase 5 Delay and Skew Optimization | Checksum: 2c1e29ef9
+
+Time (s): cpu = 00:01:41 ; elapsed = 00:01:08 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 6 Post Hold Fix
+
+Phase 6.1 Hold Fix Iter
+
+Phase 6.1.1 Update Timing
+Phase 6.1.1 Update Timing | Checksum: 2af0c1586
+
+Time (s): cpu = 00:01:43 ; elapsed = 00:01:10 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-2.907 | TNS=-1442.640| WHS=0.010  | THS=0.000  |
+
+Phase 6.1 Hold Fix Iter | Checksum: 2b54add4b
+
+Time (s): cpu = 00:01:43 ; elapsed = 00:01:10 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Phase 6 Post Hold Fix | Checksum: 2b54add4b
+
+Time (s): cpu = 00:01:43 ; elapsed = 00:01:10 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 7 Route finalize
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 1.24542 %
+  Global Horizontal Routing Utilization  = 1.41019 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 0
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 0
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+Congestion Report
+North Dir 1x1 Area, Max Cong = 59.6244%, No Congested Regions.
+South Dir 1x1 Area, Max Cong = 45.7547%, No Congested Regions.
+East Dir 1x1 Area, Max Cong = 49.0385%, No Congested Regions.
+West Dir 1x1 Area, Max Cong = 41.3462%, No Congested Regions.
+
+------------------------------
+Reporting congestion hotspots
+------------------------------
+Direction: North
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+Direction: South
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+Direction: East
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+Direction: West
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 0 Aspect Ratio: 1 Sparse Ratio: 0
+
+Phase 7 Route finalize | Checksum: 2e502a7f9
+
+Time (s): cpu = 00:01:44 ; elapsed = 00:01:11 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 8 Verifying routed nets
+
+ Verification completed successfully
+Phase 8 Verifying routed nets | Checksum: 2e502a7f9
+
+Time (s): cpu = 00:01:44 ; elapsed = 00:01:11 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 9 Depositing Routes
+Phase 9 Depositing Routes | Checksum: 2e502a7f9
+
+Time (s): cpu = 00:01:45 ; elapsed = 00:01:13 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 10 Resolve XTalk
+Phase 10 Resolve XTalk | Checksum: 2e502a7f9
+
+Time (s): cpu = 00:01:46 ; elapsed = 00:01:13 . Memory (MB): peak = 4191.402 ; gain = 0.000
+
+Phase 11 Post Router Timing
+INFO: [Route 35-57] Estimated Timing Summary | WNS=-2.907 | TNS=-1442.640| WHS=0.010  | THS=0.000  |
+
+WARNING: [Route 35-328] Router estimated timing not met.
+Resolution: For a complete and accurate timing signoff, report_timing_summary must be run after route_design. Alternatively, route_design can be run with the -timing_summary option to enable a complete timing signoff at the end of route_design.
+Phase 11 Post Router Timing | Checksum: 2e502a7f9
+
+Time (s): cpu = 00:01:47 ; elapsed = 00:01:13 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Time taken to check if laguna hold fix is required (in secs): 0
+
+Phase 12 Physical Synthesis in Router
+
+Phase 12.1 Physical Synthesis Initialization
+INFO: [Physopt 32-668] Current Timing Summary | WNS=-2.906 | TNS=-1442.479 | WHS=0.010 | THS=0.000 |
+Phase 12.1 Physical Synthesis Initialization | Checksum: 2e502a7f9
+
+Time (s): cpu = 00:01:58 ; elapsed = 00:01:21 . Memory (MB): peak = 4191.402 ; gain = 0.000
+WARNING: [Physopt 32-745] Physical Optimization has determined that the magnitude of the negative slack is too large and it is highly unlikely that slack will be improved. Post-Route Physical Optimization is most effective when WNS is above -0.5ns
+
+Phase 12.2 Critical Path Optimization
+INFO: [Physopt 32-668] Current Timing Summary | WNS=-2.906 | TNS=-1442.479 | WHS=0.010 | THS=0.000 |
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: **async_default**. Processed net: i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_TRAF_CHK2/byte_cntr[10].
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: **async_default**. Processed net: vio_0/inst/PROBE_OUT_ALL_INST/G_PROBE_OUT[1].PROBE_OUT0_INST/probe_out1[0].
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: **async_default**. Processed net: i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_GEN/i_xxv_ethernet_0_PKT_LEN_GEN/AR[0].
+INFO: [Physopt 32-952] Improved path group WNS = -2.713. Path group: tx_clk_out_0. Processed net: full_ecpri_i/ecpri_packet_generat_0/inst/beat_index[2].
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: tx_clk_out_0. Processed net: i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_axi_fifo/sel0[3].
+INFO: [Physopt 32-952] Improved path group WNS = -2.581. Path group: rx_core_clk_0. Processed net: i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_1d.
+INFO: [Physopt 32-952] Improved path group WNS = -2.473. Path group: rx_core_clk_0. Processed net: i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_1d.
+INFO: [Physopt 32-952] Improved path group WNS = -2.325. Path group: rx_core_clk_0. Processed net: i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_1d.
+INFO: [Physopt 32-952] Improved path group WNS = -2.063. Path group: rx_core_clk_0. Processed net: i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_1d.
+INFO: [Physopt 32-952] Improved path group WNS = -2.037. Path group: clk_out1_clk_wiz_0. Processed net: vio_0/inst/PROBE_IN_INST/probe_in_reg[1].
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: rx_core_clk_0. Processed net: i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_block_lock_led_1d.
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: rx_core_clk_0. Processed net: i_xxv_ethernet_0_pkt_gen_mon_0/i_xxv_ethernet_0_TRAFFIC_GENERATOR/i_xxv_ethernet_0_PKT_CHK/rx_resetn0.
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_out1_clk_wiz_0. Processed net: vio_0/inst/PROBE_IN_INST/probe_in_reg[1].
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_out1_clk_wiz_0. Processed net: DUT/inst/i_xxv_ethernet_0_top_0/i_xxv_ethernet_0_CORE/i_RX_TOP/i_RX_CORE/i_RX_DESTRIPER/i_RX_DECODER/stat_rx_valid_ctrl_code.
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_out1_clk_wiz_0. Processed net: DUT/inst/i_xxv_ethernet_0_top_0/stat_rx_status_0.
+INFO: [Physopt 32-668] Current Timing Summary | WNS=-2.906 | TNS=-1438.515 | WHS=0.010 | THS=0.000 |
+Phase 12.2 Critical Path Optimization | Checksum: 2408b584e
+
+Time (s): cpu = 00:02:00 ; elapsed = 00:01:23 . Memory (MB): peak = 4191.402 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Physopt 32-669] Post Physical Optimization Timing Summary | WNS=-2.906 | TNS=-1438.515 | WHS=0.010 | THS=0.000 |
+Phase 12 Physical Synthesis in Router | Checksum: 1bef9be53
+
+Time (s): cpu = 00:02:01 ; elapsed = 00:01:24 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Route 35-16] Router Completed Successfully
+
+Time (s): cpu = 00:02:01 ; elapsed = 00:01:24 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+422 Infos, 27 Warnings, 1 Critical Warnings and 0 Errors encountered.
+route_design completed successfully
+route_design: Time (s): cpu = 00:02:07 ; elapsed = 00:01:27 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:05 ; elapsed = 00:00:02 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.runs/impl_1/xxv_ethernet_0_exdes_routed.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:08 ; elapsed = 00:00:06 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [runtcl-4] Executing : report_drc -file xxv_ethernet_0_exdes_drc_routed.rpt -pb xxv_ethernet_0_exdes_drc_routed.pb -rpx xxv_ethernet_0_exdes_drc_routed.rpx
+Command: report_drc -file xxv_ethernet_0_exdes_drc_routed.rpt -pb xxv_ethernet_0_exdes_drc_routed.pb -rpx xxv_ethernet_0_exdes_drc_routed.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.runs/impl_1/xxv_ethernet_0_exdes_drc_routed.rpt.
+report_drc completed successfully
+INFO: [runtcl-4] Executing : report_methodology -file xxv_ethernet_0_exdes_methodology_drc_routed.rpt -pb xxv_ethernet_0_exdes_methodology_drc_routed.pb -rpx xxv_ethernet_0_exdes_methodology_drc_routed.rpx
+Command: report_methodology -file xxv_ethernet_0_exdes_methodology_drc_routed.rpt -pb xxv_ethernet_0_exdes_methodology_drc_routed.pb -rpx xxv_ethernet_0_exdes_methodology_drc_routed.rpx
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [DRC 23-133] Running Methodology with 2 threads
+INFO: [Vivado_Tcl 2-1520] The results of Report Methodology are in file D:/FPGA/Vivaldo Project/INTERFACE/eCPRI/07_full_ecpri_hw_integration/Vivado/xxv_ethernet_0_ex.runs/impl_1/xxv_ethernet_0_exdes_methodology_drc_routed.rpt.
+report_methodology completed successfully
+report_methodology: Time (s): cpu = 00:00:11 ; elapsed = 00:00:06 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [runtcl-4] Executing : report_power -file xxv_ethernet_0_exdes_power_routed.rpt -pb xxv_ethernet_0_exdes_power_summary_routed.pb -rpx xxv_ethernet_0_exdes_power_routed.rpx
+Command: report_power -file xxv_ethernet_0_exdes_power_routed.rpt -pb xxv_ethernet_0_exdes_power_summary_routed.pb -rpx xxv_ethernet_0_exdes_power_routed.rpx
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+WARNING: [Power 33-332] Found switching activity that implies high-fanout reset nets being asserted for excessive periods of time which may result in inaccurate power analysis.
+Resolution: To review and fix problems, please run Power Constraints Advisor in the GUI from Tools > Power Constraints Advisor or run report_power with the -advisory option to generate a text report.
+434 Infos, 28 Warnings, 1 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+report_power: Time (s): cpu = 00:00:18 ; elapsed = 00:00:15 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [runtcl-4] Executing : report_route_status -file xxv_ethernet_0_exdes_route_status.rpt -pb xxv_ethernet_0_exdes_route_status.pb
+INFO: [runtcl-4] Executing : report_timing_summary -max_paths 10 -report_unconstrained -file xxv_ethernet_0_exdes_timing_summary_routed.rpt -pb xxv_ethernet_0_exdes_timing_summary_routed.pb -rpx xxv_ethernet_0_exdes_timing_summary_routed.rpx -warn_on_violation 
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+INFO: [runtcl-4] Executing : report_incremental_reuse -file xxv_ethernet_0_exdes_incremental_reuse_routed.rpt
+INFO: [Vivado_Tcl 4-1062] Incremental flow is disabled. No incremental reuse Info to report.
+INFO: [runtcl-4] Executing : report_clock_utilization -file xxv_ethernet_0_exdes_clock_utilization_routed.rpt
+INFO: [runtcl-4] Executing : report_bus_skew -warn_on_violation -file xxv_ethernet_0_exdes_bus_skew_routed.rpt -pb xxv_ethernet_0_exdes_bus_skew_routed.pb -rpx xxv_ethernet_0_exdes_bus_skew_routed.rpx
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2LV, Temperature grade: C, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+
+WARNING::74 - Unsupported FPGA device name 'xck26-sfvc784-2LV-c'. Verify that the specified device is a valid customer supported device.
+-p xck26-sfvc784-2LV-c
+   ^
+
+
+WARNING::74 - Unsupported FPGA device name 'xck26-sfvc784-2LV-c'. Verify that the specified device is a valid customer supported device.
+-p xck26-sfvc784-2LV-c
+   ^
+
+
+WARNING::74 - Unsupported FPGA device name 'xck26-sfvc784-2LV-c'. Verify that the specified device is a valid customer supported device.
+-p xck26-sfvc784-2LV-c
+   ^
+
+Command: write_bitstream -force xxv_ethernet_0_exdes.bit
+Attempting to get a license for feature 'Implementation' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xck26'
+CRITICAL WARNING: [Vivado 12-1790] Evaluation License Warning: This design contains one or more IP cores that use separately licensed features. If the design has been configured to make use of evaluation features, please note that these features will cease to function after a certain period of time. Please consult the core datasheet to determine whether the core which you have configured will be affected. Evaluation features should NOT be used in production systems.
+
+Evaluation cores found in this design:
+    IP core 'xxv_ethernet_0' (xxv_ethernet_v4_1_1) was generated with multiple features:
+        IP feature 'x_eth_mac@2022.04' was enabled using a hardware_evaluation license.
+        IP feature 'xxv_eth_basekr@2022.04' was enabled using a design_linking license.
+        IP feature 'xxv_eth_mac_pcs@2022.04' was enabled using a hardware_evaluation license.
+        IP feature 'xxv_tsn_802d1cm@2022.04' was enabled using a design_linking license.
+
+Resolution: If a new IP Core license was added, in order for the new license to be picked up, the current netlist needs to be updated by resetting and re-generating the IP output products before bitstream generation.
+Running DRC as a precondition to command write_bitstream
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+WARNING: [DRC PDCN-1569] LUT equation term check: Used physical LUT pin 'A1' of cell dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/temp_curid[31]_i_1 (pin dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/temp_curid[31]_i_1/I0) is not included in the LUT equation: 'O5=(A4*A3)+(A4*(~A3)*(~A5))+((~A4))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+WARNING: [DRC PDCN-1569] LUT equation term check: Used physical LUT pin 'A2' of cell dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/temp_curid[31]_i_1 (pin dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/temp_curid[31]_i_1/I1) is not included in the LUT equation: 'O5=(A4*A3)+(A4*(~A3)*(~A5))+((~A4))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+WARNING: [DRC PDCN-1569] LUT equation term check: Used physical LUT pin 'A3' of cell dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.id_state[0]_i_1 (pin dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.id_state[0]_i_1/I0) is not included in the LUT equation: 'O6=(A6+~A6)*((A1))'. If this cell is a user instantiated LUT in the design, please remove connectivity to the pin or change the equation and/or INIT string of the LUT to prevent this issue. If the cell is inferred or IP created LUT, please regenerate the IP and/or resynthesize the design to attempt to correct the issue.
+WARNING: [DRC PDRC-153] Gated clock check: Net full_ecpri_i/ethernet_encapsulati_0/inst/next_state_inferred__0/i__n_0 is a gated clock net sourced by a combinational pin full_ecpri_i/ethernet_encapsulati_0/inst/next_state_inferred__0/i_/O, cell full_ecpri_i/ethernet_encapsulati_0/inst/next_state_inferred__0/i_. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+WARNING: [DRC RTSTAT-10] No routable loads: 31 net(s) have no routable loads. The problem bus(es) and/or net(s) are dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/TMS, dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD6_RD/U_RD_FIFO/SUBCORE_FIFO.xsdbm_v3_0_0_rdfifo_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/aempty_fwft_i, dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD7_CTL/ctl_reg[2:0], dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD1/ctl_reg_en_2[1], dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD7_CTL/ctl_reg_en_2[1], dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/m_bscan_capture[0], dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/m_bscan_drck[0], dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/m_bscan_runtest[0], dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD6_WR/U_WR_FIFO/SUBCORE_FIFO.xsdbm_v3_0_0_wrfifo_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/ngwrdrst.grst.rd_rst_reg[0], dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD6_WR/U_WR_FIFO/SUBCORE_FIFO.xsdbm_v3_0_0_wrfifo_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/ngwrdrst.grst.wr_rst_reg[2], dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD6_RD/U_RD_FIFO/SUBCORE_FIFO.xsdbm_v3_0_0_rdfifo_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/ngwrdrst.grst.wr_rst_reg[2], dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD6_RD/U_RD_FIFO/SUBCORE_FIFO.xsdbm_v3_0_0_rdfifo_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwhf.whf/overflow, dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD6_WR/U_WR_FIFO/SUBCORE_FIFO.xsdbm_v3_0_0_wrfifo_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwhf.whf/overflow, dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD6_RD/U_RD_FIFO/SUBCORE_FIFO.xsdbm_v3_0_0_rdfifo_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gras.rsts/ram_empty_i, dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD6_WR/U_WR_FIFO/SUBCORE_FIFO.xsdbm_v3_0_0_wrfifo_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwas.wsts/ram_full_i... and (the first 15 of 29 listed).
+INFO: [Vivado 12-3199] DRC finished with 0 Errors, 5 Warnings
+INFO: [Vivado 12-3200] Please refer to the DRC report (report_drc) for more information.
+INFO: [Designutils 20-2272] Running write_bitstream with 2 threads.
+Loading data files...
+Loading site data...
+Loading route data...
+Processing options...
+Creating bitmap...
+Creating bitstream...
+Writing bitstream ./xxv_ethernet_0_exdes.bit...
+INFO: [Vivado 12-1842] Bitgen Completed Successfully.
+INFO: [Project 1-1876] WebTalk data collection is mandatory when using a ULT device. To see the specific WebTalk data collected for your design, open the usage_statistics_webtalk.html or usage_statistics_webtalk.xml file in the implementation directory.
+INFO: [Common 17-83] Releasing license: Implementation
+12 Infos, 5 Warnings, 1 Critical Warnings and 0 Errors encountered.
+write_bitstream completed successfully
+write_bitstream: Time (s): cpu = 00:00:34 ; elapsed = 00:00:31 . Memory (MB): peak = 4191.402 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 17 10:44:27 2026...

@@ -1,0 +1,675 @@
+
+*** Running vivado
+    with args -log xxv_ethernet_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source xxv_ethernet_0.tcl
+
+
+
+****** Vivado v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source xxv_ethernet_0.tcl -notrace
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: xxv_ethernet_0
+Command: synth_design -top xxv_ethernet_0 -part xck26-sfvc784-2LV-c -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 17336
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [D:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+INFO: [Synth 8-11241] undeclared symbol 'fcs2stats_ena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:12968]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ovfout', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:12981]
+INFO: [Synth 8-11241] undeclared symbol 'fcs_ena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:15114]
+INFO: [Synth 8-11241] undeclared symbol 'rx_reset_comb', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:17829]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ovfout', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:32429]
+INFO: [Synth 8-11241] undeclared symbol 'fcs2stats_ena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:32615]
+INFO: [Synth 8-11241] undeclared symbol 'fcs2gmii_ptp_2step', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:32623]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ptp_pcslane_out', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:32822]
+INFO: [Synth 8-11241] undeclared symbol 'tx_axis_e_tready_i', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:41082]
+INFO: [Synth 8-11241] undeclared symbol 'tx_axis_p_tready_i', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:41083]
+INFO: [Synth 8-11241] undeclared symbol 'rx_axis_mac_tvalid_re', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:41977]
+INFO: [Synth 8-11241] undeclared symbol 'rx_sop_in', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:41978]
+INFO: [Synth 8-11241] undeclared symbol 'bram_addr_no_rollover', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:44142]
+INFO: [Synth 8-11241] undeclared symbol 'bram_empty', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:44143]
+INFO: [Synth 8-11241] undeclared symbol 'decoder2comp_ena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:45711]
+INFO: [Synth 8-11241] undeclared symbol 'enaout', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:45755]
+INFO: [Synth 8-11241] undeclared symbol 'tx_serdes_seq0', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:49559]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ptp_pcslane_out', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:49620]
+INFO: [Synth 8-11241] undeclared symbol 'decoder2comp_ena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:54708]
+INFO: [Synth 8-11241] undeclared symbol 'enaout', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:54752]
+INFO: [Synth 8-11241] undeclared symbol 'tx_serdes_seq0', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:58572]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ptp_pcslane_out', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:58640]
+INFO: [Synth 8-11241] undeclared symbol 'tx_mii_reset_clk_comp', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:58879]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ptp_pcslane_out', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:81576]
+INFO: [Synth 8-11241] undeclared symbol 'lba2encod_fcsena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:81979]
+INFO: [Synth 8-11241] undeclared symbol 'lba2stats_fcserr', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:81993]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ovfout', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:81994]
+INFO: [Synth 8-11241] undeclared symbol 'fcs_ena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:85521]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ptp_pcslane_out', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:105752]
+INFO: [Synth 8-11241] undeclared symbol 'mframer2lba_alignmarker', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:106170]
+INFO: [Synth 8-11241] undeclared symbol 'lba2encod_fcsena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:106227]
+INFO: [Synth 8-11241] undeclared symbol 'lba2stats_fcserr', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:106241]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ovfout', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:106242]
+INFO: [Synth 8-11241] undeclared symbol 'fcs_ena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:109847]
+INFO: [Synth 8-11241] undeclared symbol 'ctl_data_rate', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:125226]
+INFO: [Synth 8-11241] undeclared symbol 'lba2encod_fcsena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:125671]
+INFO: [Synth 8-11241] undeclared symbol 'lba2stats_fcserr', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:125680]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ovfout', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:125681]
+INFO: [Synth 8-11241] undeclared symbol 'fcs_ena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:128965]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ptp_pcslane_out', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:147490]
+INFO: [Synth 8-11241] undeclared symbol 'mframer2lba_alignmarker', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:147915]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ovfout', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:147987]
+INFO: [Synth 8-11241] undeclared symbol 'fcs2stats_ena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:148132]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ptp_pcslane_out', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:175311]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ovfout', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:175736]
+INFO: [Synth 8-11241] undeclared symbol 'fcs2stats_ena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:175881]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ptp_pcslane_out', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:196998]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ovfout', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:197350]
+INFO: [Synth 8-11241] undeclared symbol 'fcs2stats_ena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:197494]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ptp_pcslane_out', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:218190]
+INFO: [Synth 8-11241] undeclared symbol 'lba2encod_fcsena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:218524]
+INFO: [Synth 8-11241] undeclared symbol 'lba2stats_fcserr', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:218534]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ovfout', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:218535]
+INFO: [Synth 8-11241] undeclared symbol 'fcs_ena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:222003]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ptp_pcslane_out', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:237596]
+INFO: [Synth 8-11241] undeclared symbol 'mframer2lba_alignmarker', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:237977]
+INFO: [Synth 8-11241] undeclared symbol 'lba2encod_fcsena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:238003]
+INFO: [Synth 8-11241] undeclared symbol 'lba2stats_fcserr', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:238013]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ovfout', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:238014]
+INFO: [Synth 8-11241] undeclared symbol 'fcs_ena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:241562]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ptp_pcslane_out', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:258131]
+INFO: [Synth 8-11241] undeclared symbol 'mframer2lba_alignmarker', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:258519]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ovfout', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:258557]
+INFO: [Synth 8-11241] undeclared symbol 'fcs2stats_ena', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:258701]
+INFO: [Synth 8-11241] undeclared symbol 'ability_match', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:270815]
+INFO: [Synth 8-11241] undeclared symbol 'acknowledge_match', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:270816]
+WARNING: [Synth 8-11065] parameter 'S0' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:270987]
+WARNING: [Synth 8-11065] parameter 'S1' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:270988]
+WARNING: [Synth 8-11065] parameter 'S2' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:270989]
+WARNING: [Synth 8-11065] parameter 'S3' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:270990]
+WARNING: [Synth 8-11065] parameter 'S4' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:270991]
+WARNING: [Synth 8-11065] parameter 'S5' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:270992]
+WARNING: [Synth 8-11065] parameter 'S6' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:270993]
+WARNING: [Synth 8-11065] parameter 'S7' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:270994]
+WARNING: [Synth 8-11065] parameter 'S8' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:270995]
+WARNING: [Synth 8-11065] parameter 'S9' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:270996]
+WARNING: [Synth 8-11065] parameter 'S10' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:270997]
+WARNING: [Synth 8-11065] parameter 'S11' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:270998]
+WARNING: [Synth 8-11065] parameter 'S12' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:270999]
+WARNING: [Synth 8-11065] parameter 'S13' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:271000]
+WARNING: [Synth 8-11065] parameter 'S14' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:271001]
+WARNING: [Synth 8-11065] parameter 'S15' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:271002]
+WARNING: [Synth 8-11065] parameter 'SELECTOR' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:271021]
+WARNING: [Synth 8-11065] parameter 'LINK_DISABLE' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:271022]
+WARNING: [Synth 8-11065] parameter 'SCAN_FOR_CARRIER' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:271023]
+WARNING: [Synth 8-11065] parameter 'LINK_ENABLE' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:271024]
+INFO: [Synth 8-11241] undeclared symbol 'ability_match', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274624]
+INFO: [Synth 8-11241] undeclared symbol 'acknowledge_match', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274625]
+WARNING: [Synth 8-11065] parameter 'S0' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274796]
+WARNING: [Synth 8-11065] parameter 'S1' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274797]
+WARNING: [Synth 8-11065] parameter 'S2' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274798]
+WARNING: [Synth 8-11065] parameter 'S3' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274799]
+WARNING: [Synth 8-11065] parameter 'S4' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274800]
+WARNING: [Synth 8-11065] parameter 'S5' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274801]
+WARNING: [Synth 8-11065] parameter 'S6' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274802]
+WARNING: [Synth 8-11065] parameter 'S7' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274803]
+WARNING: [Synth 8-11065] parameter 'S8' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274804]
+WARNING: [Synth 8-11065] parameter 'S9' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274805]
+WARNING: [Synth 8-11065] parameter 'S10' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274806]
+WARNING: [Synth 8-11065] parameter 'S11' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274807]
+WARNING: [Synth 8-11065] parameter 'S12' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274808]
+WARNING: [Synth 8-11065] parameter 'S13' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274809]
+WARNING: [Synth 8-11065] parameter 'S14' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274810]
+WARNING: [Synth 8-11065] parameter 'S15' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274811]
+WARNING: [Synth 8-11065] parameter 'SELECTOR' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274830]
+WARNING: [Synth 8-11065] parameter 'LINK_DISABLE' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274831]
+WARNING: [Synth 8-11065] parameter 'SCAN_FOR_CARRIER' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274832]
+WARNING: [Synth 8-11065] parameter 'LINK_ENABLE' becomes localparam in 'xxv_ethernet_v4_1_1_cl73autoneg_10G_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:274833]
+INFO: [Synth 8-11241] undeclared symbol 'descrambler2decoder_headervalid', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:278425]
+WARNING: [Synth 8-11014] non-net output port 'gearbox_fifo_latency_in_ns_q10_16' cannot be initialized at declaration in SystemVerilog mode [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:286250]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ptp_pcslane_out', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:287598]
+INFO: [Synth 8-11241] undeclared symbol 'ctl_fcs_insert_pause', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:288126]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ovfout', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:288170]
+INFO: [Synth 8-11241] undeclared symbol 'stat_tx_local_fault', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:288185]
+INFO: [Synth 8-11241] undeclared symbol 'lba2stats_fcserr', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:288186]
+INFO: [Synth 8-11241] undeclared symbol 'descrambler2decoder_headervalid', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:293877]
+WARNING: [Synth 8-11014] non-net output port 'gearbox_fifo_latency_in_ns_q10_16' cannot be initialized at declaration in SystemVerilog mode [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:301703]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ptp_pcslane_out', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:303071]
+INFO: [Synth 8-11241] undeclared symbol 'ctl_fcs_insert_pause', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:303613]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ovfout', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:303657]
+INFO: [Synth 8-11241] undeclared symbol 'stat_tx_local_fault', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:303672]
+INFO: [Synth 8-11241] undeclared symbol 'its2stats_fcserr', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:303673]
+INFO: [Synth 8-11241] undeclared symbol 'ability_match', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:308938]
+INFO: [Synth 8-11241] undeclared symbol 'acknowledge_match', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:308939]
+WARNING: [Synth 8-11065] parameter 'S0' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309093]
+WARNING: [Synth 8-11065] parameter 'S1' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309094]
+WARNING: [Synth 8-11065] parameter 'S2' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309095]
+WARNING: [Synth 8-11065] parameter 'S3' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309096]
+WARNING: [Synth 8-11065] parameter 'S4' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309097]
+WARNING: [Synth 8-11065] parameter 'S5' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309098]
+WARNING: [Synth 8-11065] parameter 'S6' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309099]
+WARNING: [Synth 8-11065] parameter 'S7' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309100]
+WARNING: [Synth 8-11065] parameter 'S8' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309101]
+WARNING: [Synth 8-11065] parameter 'S9' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309102]
+WARNING: [Synth 8-11065] parameter 'S10' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309103]
+WARNING: [Synth 8-11065] parameter 'S11' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309104]
+WARNING: [Synth 8-11065] parameter 'S12' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309105]
+WARNING: [Synth 8-11065] parameter 'S13' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309106]
+WARNING: [Synth 8-11065] parameter 'S14' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309107]
+WARNING: [Synth 8-11065] parameter 'S15' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309108]
+WARNING: [Synth 8-11065] parameter 'SELECTOR' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309125]
+WARNING: [Synth 8-11065] parameter 'LINK_DISABLE' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309126]
+WARNING: [Synth 8-11065] parameter 'SCAN_FOR_CARRIER' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309127]
+WARNING: [Synth 8-11065] parameter 'LINK_ENABLE' becomes localparam in 'xxv_ethernet_v4_1_1_32b_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:309128]
+INFO: [Synth 8-11241] undeclared symbol 'test_pattern_mismatch', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:313690]
+WARNING: [Synth 8-11014] non-net output port 'gearbox_fifo_latency_in_ns_q10_16' cannot be initialized at declaration in SystemVerilog mode [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:313701]
+INFO: [Synth 8-11241] undeclared symbol 'tx_serdes_seq0', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:314581]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ptp_pcslane_out', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:314641]
+INFO: [Synth 8-11241] undeclared symbol 'encod2scrambler_ena_msb', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:314802]
+INFO: [Synth 8-11241] undeclared symbol 'encod2scrambler_ena_lsb', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:314803]
+INFO: [Synth 8-11241] undeclared symbol 'encod2scrambler_ctrl', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:314805]
+INFO: [Synth 8-11241] undeclared symbol 'test_pattern_mismatch', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:320050]
+WARNING: [Synth 8-11014] non-net output port 'gearbox_fifo_latency_in_ns_q10_16' cannot be initialized at declaration in SystemVerilog mode [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:320061]
+INFO: [Synth 8-11241] undeclared symbol 'tx_serdes_seq0', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:320941]
+INFO: [Synth 8-11241] undeclared symbol 'tx_ptp_pcslane_out', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:321001]
+INFO: [Synth 8-11241] undeclared symbol 'encod2scrambler_ena_msb', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:321162]
+INFO: [Synth 8-11241] undeclared symbol 'encod2scrambler_ena_lsb', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:321163]
+INFO: [Synth 8-11241] undeclared symbol 'encod2scrambler_ctrl', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:321165]
+WARNING: [Synth 8-10507] attribute 'DowngradeIPIdentifiedWarnings' is already specified; last one will take precedence [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:323538]
+INFO: [Synth 8-11241] undeclared symbol 'tx_axis_e_tready_i', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:325552]
+INFO: [Synth 8-11241] undeclared symbol 'tx_axis_p_tready_i', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:325553]
+INFO: [Synth 8-11241] undeclared symbol 'rx_axis_mac_tvalid_re', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:326417]
+INFO: [Synth 8-11241] undeclared symbol 'rx_sop_in', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:326418]
+INFO: [Synth 8-11241] undeclared symbol 'ctl_rx_max_packet_len_out', assumed default net type 'wire' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:327770]
+INFO: [Common 17-14] Message 'Synth 8-11241' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Synth 8-11065] parameter 'S0' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363251]
+WARNING: [Synth 8-11065] parameter 'S1' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363252]
+WARNING: [Synth 8-11065] parameter 'S2' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363253]
+WARNING: [Synth 8-11065] parameter 'S3' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363254]
+WARNING: [Synth 8-11065] parameter 'S4' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363255]
+WARNING: [Synth 8-11065] parameter 'S5' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363256]
+WARNING: [Synth 8-11065] parameter 'S6' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363257]
+WARNING: [Synth 8-11065] parameter 'S7' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363258]
+WARNING: [Synth 8-11065] parameter 'S8' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363259]
+WARNING: [Synth 8-11065] parameter 'S9' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363260]
+WARNING: [Synth 8-11065] parameter 'S10' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363261]
+WARNING: [Synth 8-11065] parameter 'S11' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363262]
+WARNING: [Synth 8-11065] parameter 'S12' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363263]
+WARNING: [Synth 8-11065] parameter 'S13' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363264]
+WARNING: [Synth 8-11065] parameter 'S14' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363265]
+WARNING: [Synth 8-11065] parameter 'S15' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363266]
+WARNING: [Synth 8-11065] parameter 'SELECTOR' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363274]
+WARNING: [Synth 8-11065] parameter 'LINK_DISABLE' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363275]
+WARNING: [Synth 8-11065] parameter 'SCAN_FOR_CARRIER' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363276]
+WARNING: [Synth 8-11065] parameter 'LINK_ENABLE' becomes localparam in 'xxv_ethernet_v1_0_xilinx_cl73autoneg_an_pcontrol' with formal parameter declaration list [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ipshared/1fc7/hdl/xxv_ethernet_v4_1_vl_rfs.sv:363277]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2071.004 ; gain = 608.367
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'xxv_ethernet_0' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_0.v:63]
+INFO: [Synth 8-6157] synthesizing module 'xxv_ethernet_0_wrapper' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_wrapper.v:63]
+INFO: [Synth 8-6157] synthesizing module 'IBUFDS_GTE4' [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:71527]
+INFO: [Synth 8-6155] done synthesizing module 'IBUFDS_GTE4' (0#1) [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:71527]
+INFO: [Synth 8-6157] synthesizing module 'xxv_ethernet_0_common_wrapper' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_common_wrapper.v:61]
+INFO: [Synth 8-6157] synthesizing module 'xxv_ethernet_0_gt_gthe4_common_wrapper' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_0/xxv_ethernet_0_gt_gthe4_common_wrapper.v:4]
+INFO: [Synth 8-6157] synthesizing module 'gtwizard_ultrascale_v1_7_14_gthe4_common' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_0/gtwizard_ultrascale_v1_7_gthe4_common.v:55]
+INFO: [Synth 8-6157] synthesizing module 'GTHE4_COMMON' [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:44340]
+INFO: [Synth 8-6155] done synthesizing module 'GTHE4_COMMON' (0#1) [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:44340]
+INFO: [Synth 8-6155] done synthesizing module 'gtwizard_ultrascale_v1_7_14_gthe4_common' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_0/gtwizard_ultrascale_v1_7_gthe4_common.v:55]
+INFO: [Synth 8-6155] done synthesizing module 'xxv_ethernet_0_gt_gthe4_common_wrapper' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_0/xxv_ethernet_0_gt_gthe4_common_wrapper.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'xxv_ethernet_0_common_wrapper' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_common_wrapper.v:61]
+INFO: [Synth 8-6157] synthesizing module 'BUFG_GT' [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:1258]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG_GT' (0#1) [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:1258]
+INFO: [Synth 8-6157] synthesizing module 'xxv_ethernet_0_ultrascale_tx_userclk' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_ultrascale_tx_userclk.v:71]
+INFO: [Synth 8-6155] done synthesizing module 'xxv_ethernet_0_ultrascale_tx_userclk' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_ultrascale_tx_userclk.v:71]
+INFO: [Synth 8-6157] synthesizing module 'xxv_ethernet_0_ultrascale_rx_userclk' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_ultrascale_rx_userclk.v:70]
+INFO: [Synth 8-6155] done synthesizing module 'xxv_ethernet_0_ultrascale_rx_userclk' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_ultrascale_rx_userclk.v:70]
+INFO: [Synth 8-6157] synthesizing module 'xxv_ethernet_0_gt' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/synth/xxv_ethernet_0_gt.v:53]
+INFO: [Synth 8-6157] synthesizing module 'xxv_ethernet_0_gt_gtwizard_top' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/synth/xxv_ethernet_0_gt_gtwizard_top.v:175]
+INFO: [Synth 8-6157] synthesizing module 'xxv_ethernet_0_gt_gtwizard_gthe4' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/synth/xxv_ethernet_0_gt_gtwizard_gthe4.v:143]
+INFO: [Synth 8-6157] synthesizing module 'xxv_ethernet_0_gt_gthe4_channel_wrapper' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/synth/xxv_ethernet_0_gt_gthe4_channel_wrapper.v:56]
+INFO: [Synth 8-6157] synthesizing module 'gtwizard_ultrascale_v1_7_14_gthe4_channel' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/synth/gtwizard_ultrascale_v1_7_gthe4_channel.v:55]
+INFO: [Synth 8-6157] synthesizing module 'GTHE4_CHANNEL' [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:43148]
+INFO: [Synth 8-6155] done synthesizing module 'GTHE4_CHANNEL' (0#1) [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:43148]
+INFO: [Synth 8-6155] done synthesizing module 'gtwizard_ultrascale_v1_7_14_gthe4_channel' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/synth/gtwizard_ultrascale_v1_7_gthe4_channel.v:55]
+INFO: [Synth 8-6155] done synthesizing module 'xxv_ethernet_0_gt_gthe4_channel_wrapper' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/synth/xxv_ethernet_0_gt_gthe4_channel_wrapper.v:56]
+INFO: [Synth 8-6157] synthesizing module 'gtwizard_ultrascale_v1_7_14_gthe4_delay_powergood' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/hdl/gtwizard_ultrascale_v1_7_gthe4_delay_powergood.v:55]
+INFO: [Synth 8-226] default block is never used [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/hdl/gtwizard_ultrascale_v1_7_gthe4_delay_powergood.v:138]
+INFO: [Synth 8-6155] done synthesizing module 'gtwizard_ultrascale_v1_7_14_gthe4_delay_powergood' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/hdl/gtwizard_ultrascale_v1_7_gthe4_delay_powergood.v:55]
+INFO: [Synth 8-6157] synthesizing module 'gtwizard_ultrascale_v1_7_14_bit_synchronizer' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/hdl/gtwizard_ultrascale_v1_7_bit_sync.v:55]
+INFO: [Synth 8-6155] done synthesizing module 'gtwizard_ultrascale_v1_7_14_bit_synchronizer' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/hdl/gtwizard_ultrascale_v1_7_bit_sync.v:55]
+INFO: [Synth 8-6157] synthesizing module 'gtwizard_ultrascale_v1_7_14_gtwiz_reset' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/hdl/gtwizard_ultrascale_v1_7_gtwiz_reset.v:55]
+INFO: [Synth 8-6157] synthesizing module 'gtwizard_ultrascale_v1_7_14_reset_synchronizer' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/hdl/gtwizard_ultrascale_v1_7_reset_sync.v:55]
+INFO: [Synth 8-6155] done synthesizing module 'gtwizard_ultrascale_v1_7_14_reset_synchronizer' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/hdl/gtwizard_ultrascale_v1_7_reset_sync.v:55]
+INFO: [Synth 8-155] case statement is not full and has no default [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/hdl/gtwizard_ultrascale_v1_7_gtwiz_reset.v:164]
+INFO: [Synth 8-6157] synthesizing module 'gtwizard_ultrascale_v1_7_14_reset_inv_synchronizer' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/hdl/gtwizard_ultrascale_v1_7_reset_inv_sync.v:55]
+INFO: [Synth 8-6155] done synthesizing module 'gtwizard_ultrascale_v1_7_14_reset_inv_synchronizer' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/hdl/gtwizard_ultrascale_v1_7_reset_inv_sync.v:55]
+INFO: [Synth 8-6155] done synthesizing module 'gtwizard_ultrascale_v1_7_14_gtwiz_reset' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/hdl/gtwizard_ultrascale_v1_7_gtwiz_reset.v:55]
+INFO: [Synth 8-6155] done synthesizing module 'xxv_ethernet_0_gt_gtwizard_gthe4' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/synth/xxv_ethernet_0_gt_gtwizard_gthe4.v:143]
+INFO: [Synth 8-6155] done synthesizing module 'xxv_ethernet_0_gt_gtwizard_top' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/synth/xxv_ethernet_0_gt_gtwizard_top.v:175]
+INFO: [Synth 8-6155] done synthesizing module 'xxv_ethernet_0_gt' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/synth/xxv_ethernet_0_gt.v:53]
+INFO: [Synth 8-6157] synthesizing module 'xxv_ethernet_0_cdc_sync' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_wrapper.v:962]
+INFO: [Synth 8-6155] done synthesizing module 'xxv_ethernet_0_cdc_sync' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_wrapper.v:962]
+INFO: [Synth 8-6157] synthesizing module 'xxv_ethernet_0_retiming_sync' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_wrapper.v:1028]
+INFO: [Synth 8-6155] done synthesizing module 'xxv_ethernet_0_retiming_sync' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_wrapper.v:1028]
+INFO: [Synth 8-6157] synthesizing module 'xxv_ethernet_0_retiming_sync__parameterized0' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_wrapper.v:1028]
+INFO: [Synth 8-6155] done synthesizing module 'xxv_ethernet_0_retiming_sync__parameterized0' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_wrapper.v:1028]
+INFO: [Synth 8-6157] synthesizing module 'xxv_ethernet_0_retiming_sync__parameterized1' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_wrapper.v:1028]
+INFO: [Synth 8-6155] done synthesizing module 'xxv_ethernet_0_retiming_sync__parameterized1' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_wrapper.v:1028]
+INFO: [Synth 8-6157] synthesizing module 'xxv_ethernet_0_top' [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_top.v:63]
+INFO: [Synth 8-6157] synthesizing module 'RAM64X1S' [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:124254]
+INFO: [Synth 8-6155] done synthesizing module 'RAM64X1S' (0#1) [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:124254]
+INFO: [Synth 8-6157] synthesizing module 'RAM32M' [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:123711]
+INFO: [Synth 8-6155] done synthesizing module 'RAM32M' (0#1) [D:/Xilinx/Vivado/2022.2/scripts/rt/data/unisim_comp.v:123711]
+INFO: [Synth 8-6155] done synthesizing module 'xxv_ethernet_0_top' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_top.v:63]
+INFO: [Synth 8-6155] done synthesizing module 'xxv_ethernet_0_wrapper' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_wrapper.v:63]
+INFO: [Synth 8-6155] done synthesizing module 'xxv_ethernet_0' (0#1) [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_0.v:63]
+WARNING: [Synth 8-6014] Unused sequential element start_count_5K_reg was removed.  [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_top.v:468]
+WARNING: [Synth 8-6014] Unused sequential element rx_clk_count_reg was removed.  [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_top.v:469]
+WARNING: [Synth 8-6014] Unused sequential element rx_clk_noctrlcode_count_reg was removed.  [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_top.v:498]
+WARNING: [Synth 8-6014] Unused sequential element stat_rx_valid_ctrl_code_5K_reg was removed.  [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_top.v:513]
+WARNING: [Synth 8-3848] Net ctl_ptp_transpclk_mode in module/entity xxv_ethernet_0_top does not have driver. [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_top.v:314]
+WARNING: [Synth 8-3848] Net tx_period_ns in module/entity xxv_ethernet_0_top does not have driver. [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_top.v:237]
+WARNING: [Synth 8-3848] Net rx_period_ns in module/entity xxv_ethernet_0_top does not have driver. [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/xxv_ethernet_v4_1_1/xxv_ethernet_0_top.v:238]
+WARNING: [Synth 8-7129] Port rx_sop in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_rx_axis_adapter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_rlane_fifo_RAM_C2_P1_W214_D8 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port is_pause in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_rx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port is_user_pause in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_rx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_sop in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_fcs_64_full is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_ignore_fcs in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_rx_64b66b_decoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stat_rx_line_rate in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_rx_core_destriper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port albuf_alignmarker in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_rx_core_destriper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port serdes_headervalidin in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_rx_core_lane is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_ptp_tag_fifo_RAM_C1_P1_W16_D16_FL is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_max_packet_len[14] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_max_packet_len[13] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_max_packet_len[12] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_max_packet_len[11] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_max_packet_len[10] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_max_packet_len[9] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_max_packet_len[8] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_max_packet_len[7] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_max_packet_len[6] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_max_packet_len[5] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_max_packet_len[4] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_max_packet_len[3] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_max_packet_len[2] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_max_packet_len[1] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_max_packet_len[0] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_min_packet_len[7] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_min_packet_len[6] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_min_packet_len[5] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_min_packet_len[4] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_min_packet_len[3] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_min_packet_len[2] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_min_packet_len[1] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ctl_rx_min_packet_len[0] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fcsstompedin in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port length_field[15] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port length_field[14] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port length_field[13] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port length_field[12] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port length_field[11] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port length_field[10] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port length_field[9] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port length_field[8] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port length_field[7] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port length_field[6] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port length_field[5] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port length_field[4] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port length_field[3] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port length_field[2] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port length_field[1] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port length_field[0] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port inrange_packet in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port is_pause in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port is_user_pause in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_stats is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sopin[0] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_64b66b_encoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_parity_checker is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_serdes_refclk in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_core_lane is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_serdes_refclk_reset in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_core_lane is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ena0in in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_core_lane is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_gearbox_seq_e1[5] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_core_lane is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_gearbox_seq_e1[4] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_core_lane is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_gearbox_seq_e1[3] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_core_lane is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_gearbox_seq_e1[2] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_core_lane is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_gearbox_seq_e1[1] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_core_lane is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_gearbox_seq_e1[0] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_core_lane is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[63] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[62] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[61] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[60] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[59] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[58] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[57] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[56] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[55] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[54] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[53] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[52] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[51] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[50] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[49] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[48] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[47] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[46] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[45] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[44] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[43] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[42] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[41] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[40] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[39] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[38] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[37] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[36] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[35] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[34] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[33] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[32] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[31] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[30] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[29] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tx_period_ns[28] in module xxv_ethernet_v4_1_1_mac_baser_axis_nopause_hsec_cores is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 2332.848 ; gain = 870.211
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 2332.848 ; gain = 870.211
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 2332.848 ; gain = 870.211
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.382 . Memory (MB): peak = 2332.848 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 41 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/synth/xxv_ethernet_0_ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/synth/xxv_ethernet_0_ooc.xdc] for cell 'inst'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/synth/xxv_ethernet_0_gt.xdc] for cell 'inst/i_xxv_ethernet_0_gt/inst'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/synth/xxv_ethernet_0_gt.xdc] for cell 'inst/i_xxv_ethernet_0_gt/inst'
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/ip_0/synth/xxv_ethernet_0_gt.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/xxv_ethernet_0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/xxv_ethernet_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/synth/xxv_ethernet_0_board.xdc] for cell 'inst'
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/synth/xxv_ethernet_0_board.xdc] for cell 'inst'
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/synth/xxv_ethernet_0.xdc] for cell 'inst'
+WARNING: [Constraints 18-619] A clock with name 'gt_refclk_p[0]' already exists, overwriting the previous clock with the same name. [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/synth/xxv_ethernet_0.xdc:65]
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/synth/xxv_ethernet_0.xdc] for cell 'inst'
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.gen/sources_1/ip/xxv_ethernet_0/synth/xxv_ethernet_0.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/xxv_ethernet_0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/xxv_ethernet_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+WARNING: [Timing 38-277] The instance 'inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[1].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST' has RXOUTCLKSEL pins that are not constant, so the corresponding mux will select the input(s) having the worst case (highest frequency) clock(s) for automatic derivation of generated clocks
+WARNING: [Timing 38-277] The instance 'inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[1].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST' has TXOUTCLKSEL pins that are not constant, so the corresponding mux will select the input(s) having the worst case (highest frequency) clock(s) for automatic derivation of generated clocks
+WARNING: [Timing 38-277] The instance 'inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[1].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST' has RXOUTCLKSEL pins that are not constant, so the corresponding mux will select the input(s) having the worst case (highest frequency) clock(s) for automatic derivation of generated clocks
+WARNING: [Timing 38-277] The instance 'inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[1].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST' has TXOUTCLKSEL pins that are not constant, so the corresponding mux will select the input(s) having the worst case (highest frequency) clock(s) for automatic derivation of generated clocks
+INFO: [Timing 38-2] Deriving generated clocks
+Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.runs/xxv_ethernet_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.runs/xxv_ethernet_0_synth_1/dont_touch.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.runs/xxv_ethernet_0_synth_1/dont_touch.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/xxv_ethernet_0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/xxv_ethernet_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2385.402 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 41 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 39 instances
+  RAM64X1S => RAM64X1S (RAMS64E): 2 instances
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.215 . Memory (MB): peak = 2385.820 ; gain = 0.418
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:46 ; elapsed = 00:00:49 . Memory (MB): peak = 2385.820 ; gain = 923.184
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xck26-sfvc784-2LV-c
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:46 ; elapsed = 00:00:49 . Memory (MB): peak = 2385.820 ; gain = 923.184
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for inst/i_xxv_ethernet_0_gt/inst. (constraint file  {d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.runs/xxv_ethernet_0_synth_1/dont_touch.xdc}, line 13).
+Applied set_property KEEP_HIERARCHY = SOFT for inst. (constraint file  {d:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.runs/xxv_ethernet_0_synth_1/dont_touch.xdc}, line 17).
+Applied set_property KEEP_HIERARCHY = SOFT for inst/i_xxv_ethernet_0_gt. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:46 ; elapsed = 00:00:49 . Memory (MB): peak = 2385.820 ; gain = 923.184
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'sm_reset_all_reg' in module 'gtwizard_ultrascale_v1_7_14_gtwiz_reset'
+INFO: [Synth 8-802] inferred FSM for state register 'sm_reset_tx_reg' in module 'gtwizard_ultrascale_v1_7_14_gtwiz_reset'
+INFO: [Synth 8-802] inferred FSM for state register 'sm_reset_rx_reg' in module 'gtwizard_ultrascale_v1_7_14_gtwiz_reset'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_xgmii_scrambler'
+INFO: [Synth 8-802] inferred FSM for state register 'rx_decoder_state_d3_reg' in module 'xxv_ethernet_v4_1_1_mac_baser_axis_nopause_rx_64b66b_decoder'
+INFO: [Synth 8-4490] FSM extraction disabled for register 'rlane_fifo_waddr_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'rlane_fifo_raddr_reg' through user attribute
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+      ST_RESET_TX_BRANCH |                              000 |                              000
+         ST_RESET_TX_PLL |                              001 |                              001
+    ST_RESET_TX_DATAPATH |                              010 |                              010
+   ST_RESET_TX_WAIT_LOCK |                              011 |                              011
+ST_RESET_TX_WAIT_USERRDY |                              100 |                              100
+ST_RESET_TX_WAIT_RESETDONE |                              101 |                              101
+        ST_RESET_TX_IDLE |                              110 |                              110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'sm_reset_tx_reg' using encoding 'sequential' in module 'gtwizard_ultrascale_v1_7_14_gtwiz_reset'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+      ST_RESET_RX_BRANCH |                              000 |                              000
+         ST_RESET_RX_PLL |                              001 |                              001
+    ST_RESET_RX_DATAPATH |                              010 |                              010
+   ST_RESET_RX_WAIT_LOCK |                              011 |                              011
+    ST_RESET_RX_WAIT_CDR |                              100 |                              100
+ST_RESET_RX_WAIT_USERRDY |                              101 |                              101
+ST_RESET_RX_WAIT_RESETDONE |                              110 |                              110
+        ST_RESET_RX_IDLE |                              111 |                              111
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'sm_reset_rx_reg' using encoding 'sequential' in module 'gtwizard_ultrascale_v1_7_14_gtwiz_reset'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+     ST_RESET_ALL_BRANCH |                              000 |                              001
+     ST_RESET_ALL_TX_PLL |                              001 |                              010
+ST_RESET_ALL_TX_PLL_WAIT |                              010 |                              011
+      ST_RESET_ALL_RX_DP |                              011 |                              100
+     ST_RESET_ALL_RX_PLL |                              100 |                              101
+    ST_RESET_ALL_RX_WAIT |                              101 |                              110
+                  iSTATE |                              110 |                              111
+       ST_RESET_ALL_INIT |                              111 |                              000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'sm_reset_all_reg' using encoding 'sequential' in module 'gtwizard_ultrascale_v1_7_14_gtwiz_reset'
+INFO: [Synth 8-6904] The RAM "xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_lbus_adapter:/tx_1588_fifo_r_reg" of size (depth=40 x width=2) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                               00 |                               11
+*
+                      S0 |                               01 |                               00
+                      S1 |                               10 |                               01
+                      S2 |                               11 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'xxv_ethernet_v4_1_1_mac_baser_axis_nopause_tx_xgmii_scrambler'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 RX_INIT |                               01 |                               00
+                    RX_E |                               00 |                               11
+                    RX_T |                               11 |                               10
+                    RX_D |                               10 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'rx_decoder_state_d3_reg' using encoding 'sequential' in module 'xxv_ethernet_v4_1_1_mac_baser_axis_nopause_rx_64b66b_decoder'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:54 ; elapsed = 00:00:57 . Memory (MB): peak = 2385.820 ; gain = 923.184
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1248 (col length:96)
+BRAMs: 288 (col length: RAMB18 96 RAMB36 48)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+INFO: [Synth 8-6904] The RAM "inst/\i_xxv_ethernet_0_top_0/i_xxv_ethernet_0_CORE /\i_TX_TOP/i_TX_CORE/i_TX_CORE_STRIPER /i_TX_LBUS_ADAPTER/tx_1588_fifo_r_reg" of size (depth=40 x width=2) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+INFO: [Synth 8-6904] The RAM "inst/\i_xxv_ethernet_0_top_0/i_xxv_ethernet_0_CORE /\i_TX_TOP/i_TX_CORE/i_TX_CORE_STRIPER/i_TX_LBUS_ADAPTER /tx_1588_fifo_r_reg" of size (depth=40 x width=2) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:39 ; elapsed = 00:01:43 . Memory (MB): peak = 2385.820 ; gain = 923.184
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-565] redefining clock 'gt_refclk_p[0]'
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:55 ; elapsed = 00:02:01 . Memory (MB): peak = 2587.555 ; gain = 1124.918
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:57 ; elapsed = 00:02:04 . Memory (MB): peak = 2618.348 ; gain = 1155.711
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:02:03 ; elapsed = 00:02:09 . Memory (MB): peak = 2800.980 ; gain = 1338.344
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:10 ; elapsed = 00:02:16 . Memory (MB): peak = 2815.371 ; gain = 1352.734
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:10 ; elapsed = 00:02:16 . Memory (MB): peak = 2815.371 ; gain = 1352.734
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:11 ; elapsed = 00:02:18 . Memory (MB): peak = 2815.371 ; gain = 1352.734
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:11 ; elapsed = 00:02:18 . Memory (MB): peak = 2815.371 ; gain = 1352.734
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:12 ; elapsed = 00:02:18 . Memory (MB): peak = 2815.371 ; gain = 1352.734
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:12 ; elapsed = 00:02:18 . Memory (MB): peak = 2815.371 ; gain = 1352.734
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------------+------+
+|      |Cell          |Count |
++------+--------------+------+
+|1     |BUFG_GT       |     5|
+|2     |CARRY8        |    34|
+|3     |GTHE4_CHANNEL |     1|
+|4     |GTHE4_COMMON  |     1|
+|5     |IBUFDS_GTE4   |     1|
+|6     |LUT1          |   121|
+|7     |LUT2          |   650|
+|8     |LUT3          |   479|
+|9     |LUT4          |   778|
+|10    |LUT5          |   879|
+|11    |LUT6          |  2665|
+|12    |MUXF7         |    62|
+|13    |RAM32M        |    22|
+|14    |RAM64M        |     1|
+|15    |RAM64X1S      |     2|
+|16    |SRL16E        |   163|
+|17    |FDCE          |    18|
+|18    |FDPE          |    64|
+|19    |FDRE          |  4617|
+|20    |FDSE          |   175|
++------+--------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:12 ; elapsed = 00:02:19 . Memory (MB): peak = 2815.371 ; gain = 1352.734
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 633 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:34 ; elapsed = 00:02:05 . Memory (MB): peak = 2815.371 ; gain = 1299.762
+Synthesis Optimization Complete : Time (s): cpu = 00:02:12 ; elapsed = 00:02:19 . Memory (MB): peak = 2815.371 ; gain = 1352.734
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.174 . Memory (MB): peak = 2823.398 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 121 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-441] Inserted BUFG_GT_SYNC inst/BUFG_GT_SYNC for BUFG_GT inst/refclk_bufg_gt_i
+INFO: [Opt 31-441] Inserted BUFG_GT_SYNC inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[1].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/BUFG_GT_SYNC for BUFG_GT inst/i_core_gtwiz_userclk_rx_inst_0/gen_gtwiz_userclk_rx_main.bufg_gt_usrclk2_inst
+INFO: [Opt 31-441] Inserted BUFG_GT_SYNC inst/i_xxv_ethernet_0_gt/inst/gen_gtwizard_gthe4_top.xxv_ethernet_0_gt_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[1].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/BUFG_GT_SYNC_1 for BUFG_GT inst/i_core_gtwiz_userclk_tx_inst_0/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk2_inst
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 2841.289 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 25 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 22 instances
+  RAM64M => RAM64M (RAMD64E(x4)): 1 instance 
+  RAM64X1S => RAM64X1S (RAMS64E): 2 instances
+
+Synth Design complete, checksum: 4c654d9
+INFO: [Common 17-83] Releasing license: Synthesis
+201 Infos, 199 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+INFO: [Common 17-600] The following parameters have non-default value.
+tcl.statsThreshold
+INFO: [Common 17-1381] The checkpoint 'd:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.runs/xxv_ethernet_0_synth_1/xxv_ethernet_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP xxv_ethernet_0, cache-ID = caeeb943261a5b0b
+INFO: [Coretcl 2-1174] Renamed 90 cell refs.
+INFO: [Common 17-1381] The checkpoint 'd:/FPGA/Vivaldo Project/INTERFACE/eCPRI/01_10G_Ethernet_IP/xxv_ethernet_0_ex/xxv_ethernet_0_ex.runs/xxv_ethernet_0_synth_1/xxv_ethernet_0.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file xxv_ethernet_0_utilization_synth.rpt -pb xxv_ethernet_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 10 16:27:49 2026...

@@ -1,0 +1,1681 @@
+{
+    "ltx_root": {
+        "version": 4,
+        "minor": 0,
+        "ltx_data": [
+            {
+                "name": "EDA_PROBESET",
+                "active": true,
+                "debug_cores": [
+                    {
+                        "type": "XSDB_V3",
+                        "name": "dbg_hub",
+                        "spec": "labtools_xsdbm_v3",
+                        "clk_input_freq_hz": "100000000"
+                    },
+                    {
+                        "type": "VIO_V2",
+                        "name": "vio_0",
+                        "spec": "labtools_vio_v3",
+                        "ipName": "vio",
+                        "core_location": {
+                            "user_chain": 1,
+                            "slave_index": 0,
+                            "bscan_switch_index": 0
+                        },
+                        "uuid": "3E84853640725514988EF94A9A327D34",
+                        "pins": [
+                            {
+                                "name": "probe_in0",
+                                "id": 0,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "rx_gt_locked_led_0",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_in1",
+                                "id": 1,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 1,
+                                "nets": [
+                                    {
+                                        "name": "rx_block_lock_led_0",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_in2",
+                                "id": 2,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 4,
+                                "portIndex": 2,
+                                "nets": [
+                                    {
+                                        "name": "completion_status",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "completion_status[4]"
+                                            },
+                                            {
+                                                "name": "completion_status[3]"
+                                            },
+                                            {
+                                                "name": "completion_status[2]"
+                                            },
+                                            {
+                                                "name": "completion_status[1]"
+                                            },
+                                            {
+                                                "name": "completion_status[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_in3",
+                                "id": 3,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 3,
+                                "nets": [
+                                    {
+                                        "name": "gtpowergood_out_0",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_out0",
+                                "id": 4,
+                                "type": "DATA",
+                                "direction": "OUT",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "sys_reset",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_out1",
+                                "id": 5,
+                                "type": "DATA",
+                                "direction": "OUT",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 1,
+                                "nets": [
+                                    {
+                                        "name": "restart_tx_rx_0",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_out2",
+                                "id": 6,
+                                "type": "DATA",
+                                "direction": "OUT",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 2,
+                                "nets": [
+                                    {
+                                        "name": "send_continous_pkts_0",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_out3",
+                                "id": 7,
+                                "type": "DATA",
+                                "direction": "OUT",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 3,
+                                "nets": [
+                                    {
+                                        "name": "start_in",
+                                        "isBus": false
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "ILA_V3",
+                        "name": "full_ecpri_i/system_ila_0/inst/ila_lib",
+                        "spec": "labtools_ila_v6",
+                        "ipName": "ila",
+                        "core_location": {
+                            "user_chain": 1,
+                            "slave_index": 1,
+                            "bscan_switch_index": 0
+                        },
+                        "uuid": "8EBDB13E842D5935BC4F77FE82E8CD67",
+                        "pins": [
+                            {
+                                "name": "probe0",
+                                "id": 8,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 63,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_0/inst/probe0_1",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[63]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[62]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[61]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[60]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[59]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[58]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[57]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[56]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[55]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[54]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[53]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[52]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[51]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[50]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[49]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[48]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[47]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[46]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[45]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[44]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[43]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[42]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[41]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[40]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[39]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[38]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[37]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[36]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[35]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[34]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[33]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[32]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[31]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[30]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[29]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[28]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[27]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[26]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[25]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[24]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[23]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[22]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[21]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[20]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[19]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[18]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[17]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[16]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[15]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[14]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[13]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[12]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[11]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[10]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[9]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[8]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[7]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[6]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[5]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[4]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[3]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[2]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[1]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe0_1[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe1",
+                                "id": 9,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 7,
+                                "portIndex": 1,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_0/inst/probe1_1",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe1_1[7]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe1_1[6]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe1_1[5]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe1_1[4]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe1_1[3]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe1_1[2]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe1_1[1]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_0/inst/probe1_1[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe2",
+                                "id": 10,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 2,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_0/inst/probe2_1",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe3",
+                                "id": 11,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 3,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_0/inst/probe3_1",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe4",
+                                "id": 12,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 4,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_0/inst/probe4_1",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe5",
+                                "id": 13,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 5,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_0/inst/probe5_1",
+                                        "isBus": false,
+                                        "parentNetId": 81
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe6",
+                                "id": 14,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 6,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_0/inst/probe6_1",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe7",
+                                "id": 15,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 7,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_0/inst/probe7_1",
+                                        "isBus": false
+                                    }
+                                ]
+                            }
+                        ],
+                        "native_ports": [
+                            {
+                                "name": "probe0",
+                                "connectedBus": "m_tdata_tx",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe0",
+                                        "physical_pin": {
+                                            "id": 8,
+                                            "name": "probe0",
+                                            "leftBit": 0,
+                                            "width": 64
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe1",
+                                "connectedBus": "m_tkeep_tx",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe1",
+                                        "physical_pin": {
+                                            "id": 9,
+                                            "name": "probe1",
+                                            "leftBit": 0,
+                                            "width": 8
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe2",
+                                "connectedBus": "m_tlast_tx",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe2",
+                                        "physical_pin": {
+                                            "id": 10,
+                                            "name": "probe2",
+                                            "leftBit": 0,
+                                            "width": 1
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe3",
+                                "connectedBus": "m_tvalid_tx",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe3",
+                                        "physical_pin": {
+                                            "id": 11,
+                                            "name": "probe3",
+                                            "leftBit": 0,
+                                            "width": 1
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe4",
+                                "connectedBus": "m_tready_tx",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe4",
+                                        "physical_pin": {
+                                            "id": 12,
+                                            "name": "probe4",
+                                            "leftBit": 0,
+                                            "width": 1
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe5",
+                                "connectedBus": "rst_n_tx",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe5",
+                                        "physical_pin": {
+                                            "id": 13,
+                                            "name": "probe5",
+                                            "leftBit": 0,
+                                            "width": 1
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe6",
+                                "connectedBus": "ecpri_packet_generat_0_n_74",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe6",
+                                        "physical_pin": {
+                                            "id": 14,
+                                            "name": "probe6",
+                                            "leftBit": 0,
+                                            "width": 1
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe7",
+                                "connectedBus": "start",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe7",
+                                        "physical_pin": {
+                                            "id": 15,
+                                            "name": "probe7",
+                                            "leftBit": 0,
+                                            "width": 1
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "ILA_V3",
+                        "name": "full_ecpri_i/system_ila_1/inst/ila_lib",
+                        "spec": "labtools_ila_v6",
+                        "ipName": "ila",
+                        "core_location": {
+                            "user_chain": 1,
+                            "slave_index": 2,
+                            "bscan_switch_index": 0
+                        },
+                        "uuid": "6295FFBC2B325B6C98CEF96A13290559",
+                        "pins": [
+                            {
+                                "name": "probe0",
+                                "id": 16,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_1/inst/probe0_1",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe1",
+                                "id": 17,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 31,
+                                "portIndex": 1,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_1/inst/probe1_1",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[31]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[30]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[29]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[28]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[27]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[26]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[25]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[24]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[23]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[22]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[21]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[20]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[19]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[18]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[17]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[16]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[15]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[14]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[13]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[12]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[11]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[10]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[9]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[8]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[7]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[6]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[5]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[4]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[3]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[2]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[1]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe1_1[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe2",
+                                "id": 18,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 31,
+                                "portIndex": 2,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_1/inst/probe2_1",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[31]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[30]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[29]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[28]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[27]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[26]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[25]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[24]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[23]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[22]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[21]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[20]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[19]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[18]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[17]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[16]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[15]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[14]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[13]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[12]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[11]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[10]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[9]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[8]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[7]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[6]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[5]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[4]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[3]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[2]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[1]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe2_1[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe3",
+                                "id": 19,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 3,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_1/inst/probe3_1",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe4",
+                                "id": 20,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 31,
+                                "portIndex": 4,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_1/inst/probe4_1",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[31]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[30]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[29]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[28]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[27]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[26]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[25]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[24]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[23]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[22]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[21]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[20]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[19]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[18]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[17]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[16]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[15]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[14]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[13]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[12]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[11]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[10]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[9]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[8]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[7]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[6]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[5]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[4]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[3]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[2]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[1]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe4_1[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe5",
+                                "id": 21,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 31,
+                                "portIndex": 5,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_1/inst/probe5_1",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[31]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[30]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[29]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[28]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[27]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[26]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[25]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[24]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[23]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[22]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[21]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[20]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[19]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[18]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[17]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[16]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[15]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[14]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[13]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[12]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[11]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[10]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[9]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[8]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[7]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[6]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[5]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[4]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[3]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[2]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[1]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe5_1[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe6",
+                                "id": 22,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 63,
+                                "portIndex": 6,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_1/inst/probe6_1",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[63]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[62]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[61]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[60]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[59]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[58]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[57]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[56]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[55]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[54]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[53]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[52]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[51]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[50]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[49]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[48]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[47]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[46]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[45]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[44]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[43]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[42]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[41]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[40]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[39]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[38]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[37]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[36]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[35]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[34]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[33]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[32]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[31]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[30]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[29]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[28]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[27]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[26]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[25]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[24]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[23]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[22]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[21]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[20]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[19]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[18]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[17]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[16]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[15]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[14]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[13]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[12]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[11]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[10]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[9]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[8]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[7]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[6]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[5]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[4]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[3]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[2]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[1]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe6_1[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe7",
+                                "id": 23,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 7,
+                                "portIndex": 7,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_1/inst/probe7_1",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe7_1[7]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe7_1[6]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe7_1[5]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe7_1[4]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe7_1[3]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe7_1[2]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe7_1[1]"
+                                            },
+                                            {
+                                                "name": "full_ecpri_i/system_ila_1/inst/probe7_1[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe8",
+                                "id": 24,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 8,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_1/inst/probe8_1",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe9",
+                                "id": 25,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 9,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_1/inst/probe9_1",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe10",
+                                "id": 26,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 10,
+                                "nets": [
+                                    {
+                                        "name": "full_ecpri_i/system_ila_1/inst/probe10_1",
+                                        "isBus": false
+                                    }
+                                ]
+                            }
+                        ],
+                        "native_ports": [
+                            {
+                                "name": "probe0",
+                                "connectedBus": "iq_data_checker_0_iq_ready",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe0",
+                                        "physical_pin": {
+                                            "id": 16,
+                                            "name": "probe0",
+                                            "leftBit": 0,
+                                            "width": 1
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe10",
+                                "connectedBus": "ethernet_decapsulati_0_n_0",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe10",
+                                        "physical_pin": {
+                                            "id": 26,
+                                            "name": "probe10",
+                                            "leftBit": 0,
+                                            "width": 1
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe1",
+                                "connectedBus": "iq_data_checker_0_n_23",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe1",
+                                        "physical_pin": {
+                                            "id": 17,
+                                            "name": "probe1",
+                                            "leftBit": 0,
+                                            "width": 32
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe2",
+                                "connectedBus": "iq_data_checker_0_n_55",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe2",
+                                        "physical_pin": {
+                                            "id": 18,
+                                            "name": "probe2",
+                                            "leftBit": 0,
+                                            "width": 32
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe3",
+                                "connectedBus": "ecpri_packet_parser_0_n_98",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe3",
+                                        "physical_pin": {
+                                            "id": 19,
+                                            "name": "probe3",
+                                            "leftBit": 0,
+                                            "width": 1
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe4",
+                                "connectedBus": "ecpri_packet_parser_0_n_121",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe4",
+                                        "physical_pin": {
+                                            "id": 20,
+                                            "name": "probe4",
+                                            "leftBit": 0,
+                                            "width": 32
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe5",
+                                "connectedBus": "ecpri_packet_parser_0_n_153",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe5",
+                                        "physical_pin": {
+                                            "id": 21,
+                                            "name": "probe5",
+                                            "leftBit": 0,
+                                            "width": 32
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe6",
+                                "connectedBus": "s_tdata_rx",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe6",
+                                        "physical_pin": {
+                                            "id": 22,
+                                            "name": "probe6",
+                                            "leftBit": 0,
+                                            "width": 64
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe7",
+                                "connectedBus": "s_tkeep_rx",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe7",
+                                        "physical_pin": {
+                                            "id": 23,
+                                            "name": "probe7",
+                                            "leftBit": 0,
+                                            "width": 8
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe8",
+                                "connectedBus": "s_tlast_rx",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe8",
+                                        "physical_pin": {
+                                            "id": 24,
+                                            "name": "probe8",
+                                            "leftBit": 0,
+                                            "width": 1
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe9",
+                                "connectedBus": "s_tvalid_rx",
+                                "protocol": "PROBE",
+                                "port_maps": [
+                                    {
+                                        "logical_port": "probe9",
+                                        "physical_pin": {
+                                            "id": 25,
+                                            "name": "probe9",
+                                            "leftBit": 0,
+                                            "width": 1
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "parent_nets": [
+                    {
+                        "id": 81,
+                        "name": "DUT/inst/i_xxv_ethernet_0_core_cdc_sync_gt_tx_resetdone_0/s_out_d4",
+                        "state_reg": [
+                            {
+                                "name": "full_ecpri_i/ethernet_encapsulati_0/inst/FSM_sequential_state_reg[0]",
+                                "states": [
+                                    {
+                                        "name": "HEADER_1",
+                                        "val": "01"
+                                    },
+                                    {
+                                        "name": "PAYLOAD",
+                                        "val": "10"
+                                    },
+                                    {
+                                        "name": "TAIL",
+                                        "val": "11"
+                                    },
+                                    {
+                                        "name": "HEADER_0",
+                                        "val": "00"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

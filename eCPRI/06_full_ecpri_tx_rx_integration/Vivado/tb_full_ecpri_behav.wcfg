@@ -11,9 +11,9 @@
       </db_ref>
    </db_ref_list>
    <zoom_setting>
-      <ZoomStartTime time="999,997 ps"></ZoomStartTime>
-      <ZoomEndTime time="1,000,008 ps"></ZoomEndTime>
-      <Cursor1Time time="999,998 ps"></Cursor1Time>
+      <ZoomStartTime time="192.830 ns"></ZoomStartTime>
+      <ZoomEndTime time="295.231 ns"></ZoomEndTime>
+      <Cursor1Time time="214.230 ns"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
       <NameColumnWidth column_width="348"></NameColumnWidth>
@@ -39,6 +39,7 @@
    <wvobject fp_name="/tb_full_ecpri/sample_count" type="array">
       <obj_property name="ElementShortName">sample_count[31:0]</obj_property>
       <obj_property name="ObjectShortName">sample_count[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
    </wvobject>
    <wvobject fp_name="/tb_full_ecpri/i" type="array">
       <obj_property name="ElementShortName">i[31:0]</obj_property>
