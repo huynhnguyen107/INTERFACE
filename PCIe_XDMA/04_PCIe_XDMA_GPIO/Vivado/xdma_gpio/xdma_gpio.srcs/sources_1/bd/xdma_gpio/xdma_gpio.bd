@@ -1,0 +1,365 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0xF0F85E7665E80BDB",
+      "device": "xcku5p-ffvb676-2-i",
+      "gen_directory": "../../../../xdma_gpio.gen/sources_1/bd/xdma_gpio",
+      "name": "xdma_gpio",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2022.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "xdma_0": "",
+      "axi_gpio_0": "",
+      "util_ds_buf_0": "",
+      "xlconstant_0": "",
+      "axis_data_fifo_0": "",
+      "system_ila_0": ""
+    },
+    "ports": {
+      "pcie_refclk_p": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "xdma_gpio_pcie_refclk_p",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "pcie_refclk_n": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "xdma_gpio_pcie_refclk_n",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "pcie_perst_n": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
+      },
+      "pci_exp_rxp": {
+        "direction": "I",
+        "left": "3",
+        "right": "0"
+      },
+      "pci_exp_rxn": {
+        "direction": "I",
+        "left": "3",
+        "right": "0"
+      },
+      "pci_exp_txp": {
+        "direction": "O",
+        "left": "3",
+        "right": "0"
+      },
+      "pci_exp_txn": {
+        "direction": "O",
+        "left": "3",
+        "right": "0"
+      }
+    },
+    "components": {
+      "xdma_0": {
+        "vlnv": "xilinx.com:ip:xdma:4.1",
+        "xci_name": "xdma_gpio_xdma_0_0",
+        "xci_path": "ip\\xdma_gpio_xdma_0_0\\xdma_gpio_xdma_0_0.xci",
+        "inst_hier_path": "xdma_0",
+        "parameters": {
+          "axil_master_64bit_en": {
+            "value": "true"
+          },
+          "axilite_master_en": {
+            "value": "true"
+          },
+          "axilite_master_scale": {
+            "value": "Kilobytes"
+          },
+          "axilite_master_size": {
+            "value": "64"
+          },
+          "cfg_mgmt_if": {
+            "value": "false"
+          },
+          "mode_selection": {
+            "value": "Basic"
+          },
+          "pf0_msi_enabled": {
+            "value": "true"
+          },
+          "pl_link_cap_max_link_speed": {
+            "value": "8.0_GT/s"
+          },
+          "pl_link_cap_max_link_width": {
+            "value": "X4"
+          },
+          "xdma_axi_intf_mm": {
+            "value": "AXI_Stream"
+          }
+        },
+        "interface_ports": {
+          "M_AXI_LITE": {
+            "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+            "mode": "Master",
+            "address_space_ref": "M_AXI_LITE",
+            "base_address": {
+              "minimum": "0x00000000",
+              "maximum": "0xFFFFFFFF",
+              "width": "32"
+            }
+          }
+        },
+        "addressing": {
+          "address_spaces": {
+            "M_AXI_LITE": {
+              "range": "4G",
+              "width": "32"
+            }
+          }
+        }
+      },
+      "axi_gpio_0": {
+        "vlnv": "xilinx.com:ip:axi_gpio:2.0",
+        "xci_name": "xdma_gpio_axi_gpio_0_0",
+        "xci_path": "ip\\xdma_gpio_axi_gpio_0_0\\xdma_gpio_axi_gpio_0_0.xci",
+        "inst_hier_path": "axi_gpio_0",
+        "parameters": {
+          "C_ALL_INPUTS_2": {
+            "value": "1"
+          },
+          "C_ALL_OUTPUTS": {
+            "value": "1"
+          },
+          "C_IS_DUAL": {
+            "value": "1"
+          }
+        }
+      },
+      "util_ds_buf_0": {
+        "vlnv": "xilinx.com:ip:util_ds_buf:2.2",
+        "xci_name": "xdma_gpio_util_ds_buf_0_0",
+        "xci_path": "ip\\xdma_gpio_util_ds_buf_0_0\\xdma_gpio_util_ds_buf_0_0.xci",
+        "inst_hier_path": "util_ds_buf_0",
+        "parameters": {
+          "C_BUF_TYPE": {
+            "value": "IBUFDSGTE"
+          }
+        }
+      },
+      "xlconstant_0": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "xdma_gpio_xlconstant_0_0",
+        "xci_path": "ip\\xdma_gpio_xlconstant_0_0\\xdma_gpio_xlconstant_0_0.xci",
+        "inst_hier_path": "xlconstant_0",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0"
+          }
+        }
+      },
+      "axis_data_fifo_0": {
+        "vlnv": "xilinx.com:ip:axis_data_fifo:2.0",
+        "xci_name": "xdma_gpio_axis_data_fifo_0_0",
+        "xci_path": "ip\\xdma_gpio_axis_data_fifo_0_0\\xdma_gpio_axis_data_fifo_0_0.xci",
+        "inst_hier_path": "axis_data_fifo_0"
+      },
+      "system_ila_0": {
+        "vlnv": "xilinx.com:ip:system_ila:1.1",
+        "xci_name": "xdma_gpio_system_ila_0_0",
+        "xci_path": "ip\\xdma_gpio_system_ila_0_0\\xdma_gpio_system_ila_0_0.xci",
+        "inst_hier_path": "system_ila_0",
+        "parameters": {
+          "C_MON_TYPE": {
+            "value": "MIX"
+          },
+          "C_NUM_OF_PROBES": {
+            "value": "3"
+          },
+          "C_SLOT_0_INTF_TYPE": {
+            "value": "xilinx.com:interface:axis_rtl:1.0"
+          }
+        },
+        "interface_ports": {
+          "SLOT_0_AXIS": {
+            "mode": "Monitor",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0"
+          }
+        }
+      }
+    },
+    "interface_nets": {
+      "axis_data_fifo_0_M_AXIS": {
+        "interface_ports": [
+          "axis_data_fifo_0/M_AXIS",
+          "xdma_0/S_AXIS_C2H_0",
+          "system_ila_0/SLOT_0_AXIS"
+        ]
+      },
+      "xdma_0_M_AXIS_H2C_0": {
+        "interface_ports": [
+          "axis_data_fifo_0/S_AXIS",
+          "xdma_0/M_AXIS_H2C_0"
+        ]
+      },
+      "xdma_0_M_AXI_LITE": {
+        "interface_ports": [
+          "axi_gpio_0/S_AXI",
+          "xdma_0/M_AXI_LITE"
+        ]
+      }
+    },
+    "nets": {
+      "axi_gpio_0_gpio_io_o": {
+        "ports": [
+          "axi_gpio_0/gpio_io_o",
+          "axi_gpio_0/gpio2_io_i",
+          "system_ila_0/probe0"
+        ]
+      },
+      "pci_exp_rxn_1": {
+        "ports": [
+          "pci_exp_rxn",
+          "xdma_0/pci_exp_rxn"
+        ]
+      },
+      "pci_exp_rxp_1": {
+        "ports": [
+          "pci_exp_rxp",
+          "xdma_0/pci_exp_rxp"
+        ]
+      },
+      "pcie_perst_n_1": {
+        "ports": [
+          "pcie_perst_n",
+          "xdma_0/sys_rst_n",
+          "system_ila_0/probe2"
+        ]
+      },
+      "pcie_refclk_n_1": {
+        "ports": [
+          "pcie_refclk_n",
+          "util_ds_buf_0/IBUF_DS_N"
+        ]
+      },
+      "pcie_refclk_p_1": {
+        "ports": [
+          "pcie_refclk_p",
+          "util_ds_buf_0/IBUF_DS_P"
+        ]
+      },
+      "util_ds_buf_0_IBUF_DS_ODIV2": {
+        "ports": [
+          "util_ds_buf_0/IBUF_DS_ODIV2",
+          "xdma_0/sys_clk"
+        ]
+      },
+      "util_ds_buf_0_IBUF_OUT": {
+        "ports": [
+          "util_ds_buf_0/IBUF_OUT",
+          "xdma_0/sys_clk_gt"
+        ]
+      },
+      "xdma_0_axi_aclk": {
+        "ports": [
+          "xdma_0/axi_aclk",
+          "axi_gpio_0/s_axi_aclk",
+          "axis_data_fifo_0/s_axis_aclk",
+          "system_ila_0/clk"
+        ]
+      },
+      "xdma_0_axi_aresetn": {
+        "ports": [
+          "xdma_0/axi_aresetn",
+          "axi_gpio_0/s_axi_aresetn",
+          "axis_data_fifo_0/s_axis_aresetn",
+          "system_ila_0/resetn"
+        ]
+      },
+      "xdma_0_pci_exp_txn": {
+        "ports": [
+          "xdma_0/pci_exp_txn",
+          "pci_exp_txn"
+        ]
+      },
+      "xdma_0_pci_exp_txp": {
+        "ports": [
+          "xdma_0/pci_exp_txp",
+          "pci_exp_txp"
+        ]
+      },
+      "xdma_0_user_lnk_up": {
+        "ports": [
+          "xdma_0/user_lnk_up",
+          "system_ila_0/probe1"
+        ]
+      },
+      "xlconstant_0_dout": {
+        "ports": [
+          "xlconstant_0/dout",
+          "xdma_0/usr_irq_req"
+        ]
+      }
+    },
+    "addressing": {
+      "/xdma_0": {
+        "address_spaces": {
+          "M_AXI_LITE": {
+            "segments": {
+              "SEG_axi_gpio_0_Reg": {
+                "address_block": "/axi_gpio_0/S_AXI/Reg",
+                "offset": "0x00000000",
+                "range": "64K"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

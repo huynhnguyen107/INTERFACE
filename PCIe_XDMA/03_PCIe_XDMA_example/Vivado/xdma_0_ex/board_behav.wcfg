@@ -1,0 +1,576 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="board_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="\$unit_xdma_0_dma_bram_wrap_sv_3754456228 " />
+            <top_module name="board" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="162,763.345999 ns"></ZoomStartTime>
+      <ZoomEndTime time="162,783.826000 ns"></ZoomEndTime>
+      <Cursor1Time time="162,776.405999 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="348"></NameColumnWidth>
+      <ValueColumnWidth column_width="164"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="138" />
+   <wvobject fp_name="/board/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/sys_rst_n" type="logic">
+      <obj_property name="ElementShortName">sys_rst_n</obj_property>
+      <obj_property name="ObjectShortName">sys_rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/ep_sys_clk" type="logic">
+      <obj_property name="ElementShortName">ep_sys_clk</obj_property>
+      <obj_property name="ObjectShortName">ep_sys_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/rp_sys_clk" type="logic">
+      <obj_property name="ElementShortName">rp_sys_clk</obj_property>
+      <obj_property name="ObjectShortName">rp_sys_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/ep_sys_clk_p" type="logic">
+      <obj_property name="ElementShortName">ep_sys_clk_p</obj_property>
+      <obj_property name="ObjectShortName">ep_sys_clk_p</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/ep_sys_clk_n" type="logic">
+      <obj_property name="ElementShortName">ep_sys_clk_n</obj_property>
+      <obj_property name="ObjectShortName">ep_sys_clk_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/rp_sys_clk_p" type="logic">
+      <obj_property name="ElementShortName">rp_sys_clk_p</obj_property>
+      <obj_property name="ObjectShortName">rp_sys_clk_p</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/rp_sys_clk_n" type="logic">
+      <obj_property name="ElementShortName">rp_sys_clk_n</obj_property>
+      <obj_property name="ObjectShortName">rp_sys_clk_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/ep_pci_exp_txn" type="array">
+      <obj_property name="ElementShortName">ep_pci_exp_txn[3:0]</obj_property>
+      <obj_property name="ObjectShortName">ep_pci_exp_txn[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/ep_pci_exp_txp" type="array">
+      <obj_property name="ElementShortName">ep_pci_exp_txp[3:0]</obj_property>
+      <obj_property name="ObjectShortName">ep_pci_exp_txp[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/rp_pci_exp_txn" type="array">
+      <obj_property name="ElementShortName">rp_pci_exp_txn[3:0]</obj_property>
+      <obj_property name="ObjectShortName">rp_pci_exp_txn[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/rp_pci_exp_txp" type="array">
+      <obj_property name="ElementShortName">rp_pci_exp_txp[3:0]</obj_property>
+      <obj_property name="ObjectShortName">rp_pci_exp_txp[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/rp_txn" type="array">
+      <obj_property name="ElementShortName">rp_txn[11:0]</obj_property>
+      <obj_property name="ObjectShortName">rp_txn[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/rp_txp" type="array">
+      <obj_property name="ElementShortName">rp_txp[11:0]</obj_property>
+      <obj_property name="ObjectShortName">rp_txp[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/REF_CLK_FREQ" type="array">
+      <obj_property name="ElementShortName">REF_CLK_FREQ[31:0]</obj_property>
+      <obj_property name="ObjectShortName">REF_CLK_FREQ[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/C_DATA_WIDTH" type="array">
+      <obj_property name="ElementShortName">C_DATA_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">C_DATA_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/DRP_CLK_FREQ" type="array">
+      <obj_property name="ElementShortName">DRP_CLK_FREQ[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DRP_CLK_FREQ[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/DRP_CLK_HALF_CYCLE" type="array">
+      <obj_property name="ElementShortName">DRP_CLK_HALF_CYCLE[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DRP_CLK_HALF_CYCLE[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/REF_CLK_HALF_CYCLE" type="array">
+      <obj_property name="ElementShortName">REF_CLK_HALF_CYCLE[31:0]</obj_property>
+      <obj_property name="ObjectShortName">REF_CLK_HALF_CYCLE[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/PF0_DEV_CAP_MAX_PAYLOAD_SIZE" type="array">
+      <obj_property name="ElementShortName">PF0_DEV_CAP_MAX_PAYLOAD_SIZE[2:0]</obj_property>
+      <obj_property name="ObjectShortName">PF0_DEV_CAP_MAX_PAYLOAD_SIZE[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/LINK_WIDTH" type="array">
+      <obj_property name="ElementShortName">LINK_WIDTH[4:0]</obj_property>
+      <obj_property name="ObjectShortName">LINK_WIDTH[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/LINK_SPEED" type="array">
+      <obj_property name="ElementShortName">LINK_SPEED[2:0]</obj_property>
+      <obj_property name="ObjectShortName">LINK_SPEED[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EXT_PIPE_SIM" type="array">
+      <obj_property name="ElementShortName">EXT_PIPE_SIM[39:0]</obj_property>
+      <obj_property name="ObjectShortName">EXT_PIPE_SIM[39:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/ON" type="array">
+      <obj_property name="ElementShortName">ON[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ON[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/OFF" type="array">
+      <obj_property name="ElementShortName">OFF[31:0]</obj_property>
+      <obj_property name="ObjectShortName">OFF[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/UNIQUE" type="array">
+      <obj_property name="ElementShortName">UNIQUE[31:0]</obj_property>
+      <obj_property name="ObjectShortName">UNIQUE[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/UNIQUE0" type="array">
+      <obj_property name="ElementShortName">UNIQUE0[31:0]</obj_property>
+      <obj_property name="ObjectShortName">UNIQUE0[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/PRIORITY" type="array">
+      <obj_property name="ElementShortName">PRIORITY[31:0]</obj_property>
+      <obj_property name="ObjectShortName">PRIORITY[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/pci_exp_txp" type="array">
+      <obj_property name="ElementShortName">pci_exp_txp[3:0]</obj_property>
+      <obj_property name="ObjectShortName">pci_exp_txp[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/pci_exp_txn" type="array">
+      <obj_property name="ElementShortName">pci_exp_txn[3:0]</obj_property>
+      <obj_property name="ObjectShortName">pci_exp_txn[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/pci_exp_rxp" type="array">
+      <obj_property name="ElementShortName">pci_exp_rxp[3:0]</obj_property>
+      <obj_property name="ObjectShortName">pci_exp_rxp[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/pci_exp_rxn" type="array">
+      <obj_property name="ElementShortName">pci_exp_rxn[3:0]</obj_property>
+      <obj_property name="ObjectShortName">pci_exp_rxn[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/sys_clk_p" type="logic">
+      <obj_property name="ElementShortName">sys_clk_p</obj_property>
+      <obj_property name="ObjectShortName">sys_clk_p</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/sys_clk_n" type="logic">
+      <obj_property name="ElementShortName">sys_clk_n</obj_property>
+      <obj_property name="ObjectShortName">sys_clk_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/sys_rst_n" type="logic">
+      <obj_property name="ElementShortName">sys_rst_n</obj_property>
+      <obj_property name="ObjectShortName">sys_rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/user_lnk_up" type="logic">
+      <obj_property name="ElementShortName">user_lnk_up</obj_property>
+      <obj_property name="ObjectShortName">user_lnk_up</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/user_clk" type="logic">
+      <obj_property name="ElementShortName">user_clk</obj_property>
+      <obj_property name="ObjectShortName">user_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/user_resetn" type="logic">
+      <obj_property name="ElementShortName">user_resetn</obj_property>
+      <obj_property name="ObjectShortName">user_resetn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/avy_sys_rst_n_c" type="logic">
+      <obj_property name="ElementShortName">avy_sys_rst_n_c</obj_property>
+      <obj_property name="ObjectShortName">avy_sys_rst_n_c</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/avy_cfg_hot_reset_out" type="logic">
+      <obj_property name="ElementShortName">avy_cfg_hot_reset_out</obj_property>
+      <obj_property name="ObjectShortName">avy_cfg_hot_reset_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/avy_sys_rst_n_g" type="logic">
+      <obj_property name="ElementShortName">avy_sys_rst_n_g</obj_property>
+      <obj_property name="ObjectShortName">avy_sys_rst_n_g</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/avy_cfg_hot_reset_out_g" type="logic">
+      <obj_property name="ElementShortName">avy_cfg_hot_reset_out_g</obj_property>
+      <obj_property name="ObjectShortName">avy_cfg_hot_reset_out_g</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/sys_clk" type="logic">
+      <obj_property name="ElementShortName">sys_clk</obj_property>
+      <obj_property name="ObjectShortName">sys_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/sys_clk_gt" type="logic">
+      <obj_property name="ElementShortName">sys_clk_gt</obj_property>
+      <obj_property name="ObjectShortName">sys_clk_gt</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/sys_rst_n_c" type="logic">
+      <obj_property name="ElementShortName">sys_rst_n_c</obj_property>
+      <obj_property name="ObjectShortName">sys_rst_n_c</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/user_clk_heartbeat" type="array">
+      <obj_property name="ElementShortName">user_clk_heartbeat[25:0]</obj_property>
+      <obj_property name="ObjectShortName">user_clk_heartbeat[25:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/usr_irq_function_number" type="array">
+      <obj_property name="ElementShortName">usr_irq_function_number[1:0]</obj_property>
+      <obj_property name="ObjectShortName">usr_irq_function_number[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/usr_irq_req" type="array">
+      <obj_property name="ElementShortName">usr_irq_req[0:0]</obj_property>
+      <obj_property name="ObjectShortName">usr_irq_req[0:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/usr_irq_ack" type="array">
+      <obj_property name="ElementShortName">usr_irq_ack[0:0]</obj_property>
+      <obj_property name="ObjectShortName">usr_irq_ack[0:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_awaddr" type="array">
+      <obj_property name="ElementShortName">m_axi_awaddr[63:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_awaddr[63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_awid" type="array">
+      <obj_property name="ElementShortName">m_axi_awid[3:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_awid[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_awprot" type="array">
+      <obj_property name="ElementShortName">m_axi_awprot[2:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_awprot[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_awburst" type="array">
+      <obj_property name="ElementShortName">m_axi_awburst[1:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_awburst[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_awsize" type="array">
+      <obj_property name="ElementShortName">m_axi_awsize[2:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_awsize[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_awcache" type="array">
+      <obj_property name="ElementShortName">m_axi_awcache[3:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_awcache[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_awlen" type="array">
+      <obj_property name="ElementShortName">m_axi_awlen[7:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_awlen[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_awlock" type="logic">
+      <obj_property name="ElementShortName">m_axi_awlock</obj_property>
+      <obj_property name="ObjectShortName">m_axi_awlock</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_awvalid" type="logic">
+      <obj_property name="ElementShortName">m_axi_awvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axi_awvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_awready" type="logic">
+      <obj_property name="ElementShortName">m_axi_awready</obj_property>
+      <obj_property name="ObjectShortName">m_axi_awready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_wdata" type="array">
+      <obj_property name="ElementShortName">m_axi_wdata[127:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_wdata[127:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_wstrb" type="array">
+      <obj_property name="ElementShortName">m_axi_wstrb[15:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_wstrb[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_wlast" type="logic">
+      <obj_property name="ElementShortName">m_axi_wlast</obj_property>
+      <obj_property name="ObjectShortName">m_axi_wlast</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_wvalid" type="logic">
+      <obj_property name="ElementShortName">m_axi_wvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axi_wvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_wready" type="logic">
+      <obj_property name="ElementShortName">m_axi_wready</obj_property>
+      <obj_property name="ObjectShortName">m_axi_wready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_bvalid" type="logic">
+      <obj_property name="ElementShortName">m_axi_bvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axi_bvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_bready" type="logic">
+      <obj_property name="ElementShortName">m_axi_bready</obj_property>
+      <obj_property name="ObjectShortName">m_axi_bready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_bid" type="array">
+      <obj_property name="ElementShortName">m_axi_bid[3:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_bid[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_bresp" type="array">
+      <obj_property name="ElementShortName">m_axi_bresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_bresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_arid" type="array">
+      <obj_property name="ElementShortName">m_axi_arid[3:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_arid[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_araddr" type="array">
+      <obj_property name="ElementShortName">m_axi_araddr[63:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_araddr[63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_arlen" type="array">
+      <obj_property name="ElementShortName">m_axi_arlen[7:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_arlen[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_arsize" type="array">
+      <obj_property name="ElementShortName">m_axi_arsize[2:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_arsize[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_arburst" type="array">
+      <obj_property name="ElementShortName">m_axi_arburst[1:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_arburst[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_arprot" type="array">
+      <obj_property name="ElementShortName">m_axi_arprot[2:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_arprot[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_arvalid" type="logic">
+      <obj_property name="ElementShortName">m_axi_arvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axi_arvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_arready" type="logic">
+      <obj_property name="ElementShortName">m_axi_arready</obj_property>
+      <obj_property name="ObjectShortName">m_axi_arready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_arlock" type="logic">
+      <obj_property name="ElementShortName">m_axi_arlock</obj_property>
+      <obj_property name="ObjectShortName">m_axi_arlock</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_arcache" type="array">
+      <obj_property name="ElementShortName">m_axi_arcache[3:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_arcache[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_rid" type="array">
+      <obj_property name="ElementShortName">m_axi_rid[3:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_rid[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_rdata" type="array">
+      <obj_property name="ElementShortName">m_axi_rdata[127:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_rdata[127:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_rresp" type="array">
+      <obj_property name="ElementShortName">m_axi_rresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axi_rresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_rvalid" type="logic">
+      <obj_property name="ElementShortName">m_axi_rvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axi_rvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axi_rready" type="logic">
+      <obj_property name="ElementShortName">m_axi_rready</obj_property>
+      <obj_property name="ObjectShortName">m_axi_rready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_awaddr" type="array">
+      <obj_property name="ElementShortName">m_axil_awaddr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axil_awaddr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_awprot" type="array">
+      <obj_property name="ElementShortName">m_axil_awprot[2:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axil_awprot[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_awvalid" type="logic">
+      <obj_property name="ElementShortName">m_axil_awvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axil_awvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_awready" type="logic">
+      <obj_property name="ElementShortName">m_axil_awready</obj_property>
+      <obj_property name="ObjectShortName">m_axil_awready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_wdata" type="array">
+      <obj_property name="ElementShortName">m_axil_wdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axil_wdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_wstrb" type="array">
+      <obj_property name="ElementShortName">m_axil_wstrb[3:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axil_wstrb[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_wvalid" type="logic">
+      <obj_property name="ElementShortName">m_axil_wvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axil_wvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_wready" type="logic">
+      <obj_property name="ElementShortName">m_axil_wready</obj_property>
+      <obj_property name="ObjectShortName">m_axil_wready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_bvalid" type="logic">
+      <obj_property name="ElementShortName">m_axil_bvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axil_bvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_bready" type="logic">
+      <obj_property name="ElementShortName">m_axil_bready</obj_property>
+      <obj_property name="ObjectShortName">m_axil_bready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_araddr" type="array">
+      <obj_property name="ElementShortName">m_axil_araddr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axil_araddr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_arprot" type="array">
+      <obj_property name="ElementShortName">m_axil_arprot[2:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axil_arprot[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_arvalid" type="logic">
+      <obj_property name="ElementShortName">m_axil_arvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axil_arvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_arready" type="logic">
+      <obj_property name="ElementShortName">m_axil_arready</obj_property>
+      <obj_property name="ObjectShortName">m_axil_arready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_rdata" type="array">
+      <obj_property name="ElementShortName">m_axil_rdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axil_rdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_rresp" type="array">
+      <obj_property name="ElementShortName">m_axil_rresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axil_rresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_rvalid" type="logic">
+      <obj_property name="ElementShortName">m_axil_rvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axil_rvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_rready" type="logic">
+      <obj_property name="ElementShortName">m_axil_rready</obj_property>
+      <obj_property name="ObjectShortName">m_axil_rready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axil_bresp" type="array">
+      <obj_property name="ElementShortName">m_axil_bresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axil_bresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/msi_vector_width" type="array">
+      <obj_property name="ElementShortName">msi_vector_width[2:0]</obj_property>
+      <obj_property name="ObjectShortName">msi_vector_width[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/msi_enable" type="logic">
+      <obj_property name="ElementShortName">msi_enable</obj_property>
+      <obj_property name="ObjectShortName">msi_enable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axis_h2c_tdata_0" type="array">
+      <obj_property name="ElementShortName">m_axis_h2c_tdata_0[127:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axis_h2c_tdata_0[127:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axis_h2c_tlast_0" type="logic">
+      <obj_property name="ElementShortName">m_axis_h2c_tlast_0</obj_property>
+      <obj_property name="ObjectShortName">m_axis_h2c_tlast_0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axis_h2c_tvalid_0" type="logic">
+      <obj_property name="ElementShortName">m_axis_h2c_tvalid_0</obj_property>
+      <obj_property name="ObjectShortName">m_axis_h2c_tvalid_0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axis_h2c_tready_0" type="logic">
+      <obj_property name="ElementShortName">m_axis_h2c_tready_0</obj_property>
+      <obj_property name="ObjectShortName">m_axis_h2c_tready_0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/m_axis_h2c_tkeep_0" type="array">
+      <obj_property name="ElementShortName">m_axis_h2c_tkeep_0[15:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axis_h2c_tkeep_0[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/s_axis_c2h_tdata_0" type="array">
+      <obj_property name="ElementShortName">s_axis_c2h_tdata_0[127:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axis_c2h_tdata_0[127:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/s_axis_c2h_tlast_0" type="logic">
+      <obj_property name="ElementShortName">s_axis_c2h_tlast_0</obj_property>
+      <obj_property name="ObjectShortName">s_axis_c2h_tlast_0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/s_axis_c2h_tvalid_0" type="logic">
+      <obj_property name="ElementShortName">s_axis_c2h_tvalid_0</obj_property>
+      <obj_property name="ObjectShortName">s_axis_c2h_tvalid_0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/s_axis_c2h_tready_0" type="logic">
+      <obj_property name="ElementShortName">s_axis_c2h_tready_0</obj_property>
+      <obj_property name="ObjectShortName">s_axis_c2h_tready_0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/s_axis_c2h_tkeep_0" type="array">
+      <obj_property name="ElementShortName">s_axis_c2h_tkeep_0[15:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axis_c2h_tkeep_0[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/leds" type="array">
+      <obj_property name="ElementShortName">leds[3:0]</obj_property>
+      <obj_property name="ObjectShortName">leds[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/free_run_clock" type="logic">
+      <obj_property name="ElementShortName">free_run_clock</obj_property>
+      <obj_property name="ObjectShortName">free_run_clock</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/cfg_ltssm_state" type="array">
+      <obj_property name="ElementShortName">cfg_ltssm_state[5:0]</obj_property>
+      <obj_property name="ObjectShortName">cfg_ltssm_state[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/soft_reset_n" type="logic">
+      <obj_property name="ElementShortName">soft_reset_n</obj_property>
+      <obj_property name="ObjectShortName">soft_reset_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/PL_LINK_CAP_MAX_LINK_WIDTH" type="array">
+      <obj_property name="ElementShortName">PL_LINK_CAP_MAX_LINK_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">PL_LINK_CAP_MAX_LINK_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/PL_SIM_FAST_LINK_TRAINING" type="array">
+      <obj_property name="ElementShortName">PL_SIM_FAST_LINK_TRAINING[39:0]</obj_property>
+      <obj_property name="ObjectShortName">PL_SIM_FAST_LINK_TRAINING[39:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/PL_LINK_CAP_MAX_LINK_SPEED" type="array">
+      <obj_property name="ElementShortName">PL_LINK_CAP_MAX_LINK_SPEED[31:0]</obj_property>
+      <obj_property name="ObjectShortName">PL_LINK_CAP_MAX_LINK_SPEED[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/C_DATA_WIDTH" type="array">
+      <obj_property name="ElementShortName">C_DATA_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">C_DATA_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/EXT_PIPE_SIM" type="array">
+      <obj_property name="ElementShortName">EXT_PIPE_SIM[39:0]</obj_property>
+      <obj_property name="ObjectShortName">EXT_PIPE_SIM[39:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/C_ROOT_PORT" type="array">
+      <obj_property name="ElementShortName">C_ROOT_PORT[39:0]</obj_property>
+      <obj_property name="ObjectShortName">C_ROOT_PORT[39:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/C_DEVICE_NUMBER" type="array">
+      <obj_property name="ElementShortName">C_DEVICE_NUMBER[31:0]</obj_property>
+      <obj_property name="ObjectShortName">C_DEVICE_NUMBER[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/AXIS_CCIX_RX_TDATA_WIDTH" type="array">
+      <obj_property name="ElementShortName">AXIS_CCIX_RX_TDATA_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">AXIS_CCIX_RX_TDATA_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/AXIS_CCIX_TX_TDATA_WIDTH" type="array">
+      <obj_property name="ElementShortName">AXIS_CCIX_TX_TDATA_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">AXIS_CCIX_TX_TDATA_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/AXIS_CCIX_RX_TUSER_WIDTH" type="array">
+      <obj_property name="ElementShortName">AXIS_CCIX_RX_TUSER_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">AXIS_CCIX_RX_TUSER_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/AXIS_CCIX_TX_TUSER_WIDTH" type="array">
+      <obj_property name="ElementShortName">AXIS_CCIX_TX_TUSER_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">AXIS_CCIX_TX_TUSER_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/USER_CLK_FREQ" type="array">
+      <obj_property name="ElementShortName">USER_CLK_FREQ[31:0]</obj_property>
+      <obj_property name="ObjectShortName">USER_CLK_FREQ[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/TCQ" type="array">
+      <obj_property name="ElementShortName">TCQ[31:0]</obj_property>
+      <obj_property name="ObjectShortName">TCQ[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/C_S_AXI_ID_WIDTH" type="array">
+      <obj_property name="ElementShortName">C_S_AXI_ID_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">C_S_AXI_ID_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/C_M_AXI_ID_WIDTH" type="array">
+      <obj_property name="ElementShortName">C_M_AXI_ID_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">C_M_AXI_ID_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/C_S_AXI_DATA_WIDTH" type="array">
+      <obj_property name="ElementShortName">C_S_AXI_DATA_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">C_S_AXI_DATA_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/C_M_AXI_DATA_WIDTH" type="array">
+      <obj_property name="ElementShortName">C_M_AXI_DATA_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">C_M_AXI_DATA_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/C_S_AXI_ADDR_WIDTH" type="array">
+      <obj_property name="ElementShortName">C_S_AXI_ADDR_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">C_S_AXI_ADDR_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/C_M_AXI_ADDR_WIDTH" type="array">
+      <obj_property name="ElementShortName">C_M_AXI_ADDR_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">C_M_AXI_ADDR_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/board/EP/C_NUM_USR_IRQ" type="array">
+      <obj_property name="ElementShortName">C_NUM_USR_IRQ[31:0]</obj_property>
+      <obj_property name="ObjectShortName">C_NUM_USR_IRQ[31:0]</obj_property>
+   </wvobject>
+</wave_config>

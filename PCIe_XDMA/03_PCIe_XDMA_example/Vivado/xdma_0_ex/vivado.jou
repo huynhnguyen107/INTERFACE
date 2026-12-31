@@ -1,0 +1,28 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Wed Dec 30 15:59:31 2026
+# Process ID: 27488
+# Current directory: d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex
+# Command line: vivado.exe -notrace -source d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/ku5p_example/ku5p_example.gen/sources_1/ip/xdma_0/xdma_0_ex.tcl
+# Log file: d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/vivado.log
+# Journal file: d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex\vivado.jou
+# Running On: LAPTOP-CHCSI1R5, OS: Windows, CPU Frequency: 3194 MHz, CPU Physical cores: 16, Host memory: 21319 MB
+#-----------------------------------------------------------
+start_gui
+source {d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/ku5p_example/ku5p_example.gen/sources_1/ip/xdma_0/xdma_0_ex.tcl} -notrace
+update_compile_order -fileset sources_1
+update_compile_order -fileset sim_1
+launch_simulation
+source board.tcl
+run 50000 ns
+current_wave_config {Untitled 1}
+add_wave {{/board/EP/pci_exp_txp}} {{/board/EP/pci_exp_txn}} {{/board/EP/pci_exp_rxp}} {{/board/EP/pci_exp_rxn}} {{/board/EP/sys_clk_p}} {{/board/EP/sys_clk_n}} {{/board/EP/sys_rst_n}} {{/board/EP/user_lnk_up}} {{/board/EP/user_clk}} {{/board/EP/user_resetn}} {{/board/EP/avy_sys_rst_n_c}} {{/board/EP/avy_cfg_hot_reset_out}} {{/board/EP/avy_sys_rst_n_g}} {{/board/EP/avy_cfg_hot_reset_out_g}} {{/board/EP/sys_clk}} {{/board/EP/sys_clk_gt}} {{/board/EP/sys_rst_n_c}} {{/board/EP/user_clk_heartbeat}} {{/board/EP/usr_irq_function_number}} {{/board/EP/usr_irq_req}} {{/board/EP/usr_irq_ack}} {{/board/EP/m_axi_awaddr}} {{/board/EP/m_axi_awid}} {{/board/EP/m_axi_awprot}} {{/board/EP/m_axi_awburst}} {{/board/EP/m_axi_awsize}} {{/board/EP/m_axi_awcache}} {{/board/EP/m_axi_awlen}} {{/board/EP/m_axi_awlock}} {{/board/EP/m_axi_awvalid}} {{/board/EP/m_axi_awready}} {{/board/EP/m_axi_wdata}} {{/board/EP/m_axi_wstrb}} {{/board/EP/m_axi_wlast}} {{/board/EP/m_axi_wvalid}} {{/board/EP/m_axi_wready}} {{/board/EP/m_axi_bvalid}} {{/board/EP/m_axi_bready}} {{/board/EP/m_axi_bid}} {{/board/EP/m_axi_bresp}} {{/board/EP/m_axi_arid}} {{/board/EP/m_axi_araddr}} {{/board/EP/m_axi_arlen}} {{/board/EP/m_axi_arsize}} {{/board/EP/m_axi_arburst}} {{/board/EP/m_axi_arprot}} {{/board/EP/m_axi_arvalid}} {{/board/EP/m_axi_arready}} {{/board/EP/m_axi_arlock}} {{/board/EP/m_axi_arcache}} {{/board/EP/m_axi_rid}} {{/board/EP/m_axi_rdata}} {{/board/EP/m_axi_rresp}} {{/board/EP/m_axi_rvalid}} {{/board/EP/m_axi_rready}} {{/board/EP/m_axil_awaddr}} {{/board/EP/m_axil_awprot}} {{/board/EP/m_axil_awvalid}} {{/board/EP/m_axil_awready}} {{/board/EP/m_axil_wdata}} {{/board/EP/m_axil_wstrb}} {{/board/EP/m_axil_wvalid}} {{/board/EP/m_axil_wready}} {{/board/EP/m_axil_bvalid}} {{/board/EP/m_axil_bready}} {{/board/EP/m_axil_araddr}} {{/board/EP/m_axil_arprot}} {{/board/EP/m_axil_arvalid}} {{/board/EP/m_axil_arready}} {{/board/EP/m_axil_rdata}} {{/board/EP/m_axil_rresp}} {{/board/EP/m_axil_rvalid}} {{/board/EP/m_axil_rready}} {{/board/EP/m_axil_bresp}} {{/board/EP/msi_vector_width}} {{/board/EP/msi_enable}} {{/board/EP/m_axis_h2c_tdata_0}} {{/board/EP/m_axis_h2c_tlast_0}} {{/board/EP/m_axis_h2c_tvalid_0}} {{/board/EP/m_axis_h2c_tready_0}} {{/board/EP/m_axis_h2c_tkeep_0}} {{/board/EP/s_axis_c2h_tdata_0}} {{/board/EP/s_axis_c2h_tlast_0}} {{/board/EP/s_axis_c2h_tvalid_0}} {{/board/EP/s_axis_c2h_tready_0}} {{/board/EP/s_axis_c2h_tkeep_0}} {{/board/EP/leds}} {{/board/EP/free_run_clock}} {{/board/EP/cfg_ltssm_state}} {{/board/EP/soft_reset_n}} {{/board/EP/PL_LINK_CAP_MAX_LINK_WIDTH}} {{/board/EP/PL_SIM_FAST_LINK_TRAINING}} {{/board/EP/PL_LINK_CAP_MAX_LINK_SPEED}} {{/board/EP/C_DATA_WIDTH}} {{/board/EP/EXT_PIPE_SIM}} {{/board/EP/C_ROOT_PORT}} {{/board/EP/C_DEVICE_NUMBER}} {{/board/EP/AXIS_CCIX_RX_TDATA_WIDTH}} {{/board/EP/AXIS_CCIX_TX_TDATA_WIDTH}} {{/board/EP/AXIS_CCIX_RX_TUSER_WIDTH}} {{/board/EP/AXIS_CCIX_TX_TUSER_WIDTH}} {{/board/EP/USER_CLK_FREQ}} {{/board/EP/TCQ}} {{/board/EP/C_S_AXI_ID_WIDTH}} {{/board/EP/C_M_AXI_ID_WIDTH}} {{/board/EP/C_S_AXI_DATA_WIDTH}} {{/board/EP/C_M_AXI_DATA_WIDTH}} {{/board/EP/C_S_AXI_ADDR_WIDTH}} {{/board/EP/C_M_AXI_ADDR_WIDTH}} {{/board/EP/C_NUM_USR_IRQ}} 
+relaunch_sim
+run 50000 ns
+current_time
+run 200 us
+run all
+save_wave_config {d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/board_behav.wcfg}
+close_sim

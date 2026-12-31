@@ -1,0 +1,1235 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Wed Dec 30 15:59:31 2026
+# Process ID: 27488
+# Current directory: d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex
+# Command line: vivado.exe -notrace -source d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/ku5p_example/ku5p_example.gen/sources_1/ip/xdma_0/xdma_0_ex.tcl
+# Log file: d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/vivado.log
+# Journal file: d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex\vivado.jou
+# Running On: LAPTOP-CHCSI1R5, OS: Windows, CPU Frequency: 3194 MHz, CPU Physical cores: 16, Host memory: 21319 MB
+#-----------------------------------------------------------
+start_gui
+source {d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/ku5p_example/ku5p_example.gen/sources_1/ip/xdma_0/xdma_0_ex.tcl} -notrace
+INFO: [open_example_project] Creating new example project...
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:ac701:part0:1.4 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/ac701/1.4/board.xml as part xc7a200tfbg676-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kc705:part0:1.6 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kc705/1.6/board.xml as part xc7k325tffg900-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.6 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.6/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.7 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.7/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu1500:part0:1.2 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu1500/1.2/board.xml as part xcku115-flvb2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:sp701:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/sp701/1.0/board.xml as part xc7s100fgga676-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:sp701:part0:1.1 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/sp701/1.1/board.xml as part xc7s100fgga676-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vc707:part0:1.4 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vc707/1.4/board.xml as part xc7vx485tffg1761-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vc709:part0:1.8 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vc709/1.8/board.xml as part xc7vx690tffg1761-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:2.2 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/2.2/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.0/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.1 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/3.1/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190_newl/production/1.0/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.6 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu108/1.6/board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.7 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu108/1.7/board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu110:part0:1.4 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu110/1.4/board.xml as part xcvu190-flgc2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.0/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.3 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.3/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.4 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.4/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu128:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu128/production/1.0/board.xml as part xcvu37p-fsvh2892-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu129:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu129/production/1.0/board.xml as part xcvu29p-fsga2577-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu1525:part0:1.3 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu1525/1.3/board.xml as part xcvu9p-fsgd2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vermeo_t1_rfsoc:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vermeo_t1_rfsoc/1.0/board.xml as part xczu21dr-ffvd1156-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:2.2 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/2.2/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/3.0/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.1 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/3.1/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_newl:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180_newl/production/1.0/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/production/1.0/board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.2 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es_revb:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120_revb/es/1.0/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180_es:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/es/1.0/board.xml as part xcvp1802-lsvc4072-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zc702:part0:1.4 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zc702/1.4/board.xml as part xc7z020clg484-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zc706:part0:1.4 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zc706/1.4/board.xml as part xc7z045ffg900-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.2 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu111/1.2/board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.3 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu111/1.3/board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.4 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu111/1.4/board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu1275:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu1275/1.0/board.xml as part xczu29dr-ffvf1760-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu1285:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu1285/1.0/board.xml as part xczu39dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208/production/2.0/board.xml as part xczu48dr-fsvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216/production/2.0/board.xml as part xczu49dr-ffvf1760-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/2.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2022.2/data/ip'.
+INFO: [open_example_project] Importing original IP ...
+INFO: [open_example_project] Generating the example project IP ...
+INFO: [IP_Flow 19-1706] Not generating 'Instantiation Template' target for IP 'xdma_0'. Target already exists and is up to date.
+INFO: [IP_Flow 19-1706] Not generating 'Synthesis' target for IP 'xdma_0'. Target already exists and is up to date.
+INFO: [IP_Flow 19-1706] Not generating 'Simulation' target for IP 'xdma_0'. Target already exists and is up to date.
+INFO: [IP_Flow 19-1706] Not generating 'Implementation' target for IP 'xdma_0'. Target already exists and is up to date.
+INFO: [open_example_project] Adding example synthesis HDL files ...
+INFO: [open_example_project] Adding example XDC files ...
+INFO: [open_example_project] Adding simulation HDL files ...
+INFO: [open_example_project] Adding simulation miscellaneous files ...
+INFO: [open_example_project] Sourcing example extension scripts ...
+INFO: [open_example_project] Sourcing extension script: gen_ex_cores.tcl
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'blk_mem_gen_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'blk_mem_gen_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'blk_mem_gen_0'...
+INFO: [IP_Flow 19-1686] Generating 'Miscellaneous' target for IP 'blk_mem_gen_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'blk_mem_gen_0'...
+INFO: [open_example_project] Rebuilding top IP...
+INFO: [exportsim-Tcl-40] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-72] Using boost library from 'D:/Xilinx/Vivado/2022.2/tps/boost_1_72_0'
+INFO: [exportsim-Tcl-8] Generating simulation products for BD/IPs (if any)...
+INFO: [exportsim-Tcl-35] Exporting simulation files for "XSIM" (Xilinx Vivado Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/Xilinx/Vivado/2022.2/data/xsim'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/xsim/board.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "MODELSIM" (Mentor Graphics ModelSim Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.cache/compile_simlib/modelsim'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/modelsim/board.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "QUESTA" (Mentor Graphics Questa Advanced Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.cache/compile_simlib/questa'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/questa/board.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "XCELIUM" (Cadence Xcelium Parallel Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.cache/compile_simlib/xcelium'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/xcelium/board.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "VCS" (Synopsys Verilog Compiler Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.cache/compile_simlib/vcs'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/vcs/board.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "RIVIERA" (Aldec Riviera-PRO Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.cache/compile_simlib/riviera'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/riviera/board.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "ACTIVEHDL" (Aldec Active-HDL Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.cache/compile_simlib/activehdl'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/activehdl/board.sh'
+INFO: [exportsim-Tcl-40] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-72] Using boost library from 'D:/Xilinx/Vivado/2022.2/tps/boost_1_72_0'
+INFO: [exportsim-Tcl-8] Generating simulation products for BD/IPs (if any)...
+INFO: [exportsim-Tcl-35] Exporting simulation files for "XSIM" (Xilinx Vivado Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/Xilinx/Vivado/2022.2/data/xsim'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/xsim/board.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "MODELSIM" (Mentor Graphics ModelSim Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.cache/compile_simlib/modelsim'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/modelsim/board.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "QUESTA" (Mentor Graphics Questa Advanced Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.cache/compile_simlib/questa'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/questa/board.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "XCELIUM" (Cadence Xcelium Parallel Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.cache/compile_simlib/xcelium'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/xcelium/board.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "VCS" (Synopsys Verilog Compiler Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.cache/compile_simlib/vcs'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/vcs/board.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "RIVIERA" (Aldec Riviera-PRO Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.cache/compile_simlib/riviera'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/riviera/board.sh'
+INFO: [exportsim-Tcl-35] Exporting simulation files for "ACTIVEHDL" (Aldec Active-HDL Simulator)...
+INFO: [exportsim-Tcl-29] Pre-compiled simulation library path: 'D:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.cache/compile_simlib/activehdl'
+INFO: [exportsim-Tcl-29] Script generated: 'D:/FPGA/Vivaldo/activehdl/board.sh'
+INFO: [open_example_project] Open Example Project completed
+update_compile_order -fileset sources_1
+update_compile_order -fileset sim_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'board'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+WARNING: [Vivado 12-13277] Compiled library path does not exist: ''
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'd:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-13660] Precompiled IP simulation library mode is enabled (default). The design IP libraries will be referenced from the compiled library path. Please note that if the precompiled version of the library is not found from the path or the IP is in locked state, then the library source files for these IPs will be compiled locally as part of the compile order.
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Xilinx/Vivado/2022.2/tps/boost_1_72_0'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/Xilinx/Vivado/2022.2/data/xsim/xsim.ini' copied to run dir:'d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'board' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'd:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L uvm -L xdma_v4_1_20 -L xilinx_vip -prj board_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/blk_mem_gen_0/sim/blk_mem_gen_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module blk_mem_gen_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/ip_0/sim/gtwizard_ultrascale_v1_7_gtye4_channel.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module gtwizard_ultrascale_v1_7_14_gtye4_channel
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/ip_0/sim/xdma_0_pcie4_ip_gt_gtye4_channel_wrapper.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_gt_gtye4_channel_wrapper
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/ip_0/sim/gtwizard_ultrascale_v1_7_gtye4_common.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module gtwizard_ultrascale_v1_7_14_gtye4_common
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/ip_0/sim/xdma_0_pcie4_ip_gt_gtye4_common_wrapper.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_gt_gtye4_common_wrapper
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/ip_0/sim/xdma_0_pcie4_ip_gt_gtwizard_gtye4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_gt_gtwizard_gtye4
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/ip_0/sim/xdma_0_pcie4_ip_gt_gtwizard_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_gt_gtwizard_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/ip_0/sim/xdma_0_pcie4_ip_gt.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_gt
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_gtwizard_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_gtwizard_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_phy_ff_chain.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_phy_ff_chain
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_phy_pipeline.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_phy_pipeline
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_bram_16k_int.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_bram_16k_int
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_bram_16k.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_bram_16k
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_bram_32k.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_bram_32k
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_bram_4k_int.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_bram_4k_int
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_bram_msix.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_bram_msix
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_bram_rep_int.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_bram_rep_int
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_bram_rep.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_bram_rep
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_bram_tph.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_bram_tph
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_bram.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_bram
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_gt_gt_channel.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_gt_gt_channel
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_gt_gt_common.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_gt_gt_common
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_gt_phy_clk.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_gt_phy_clk
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_gt_phy_rst.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_gt_phy_rst
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_gt_phy_rxeq.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_gt_phy_rxeq
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_gt_phy_txeq.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_gt_phy_txeq
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_sync_cell.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_sync_cell
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_sync.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_sync
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_gt_cdr_ctrl_on_eidle.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_gt_cdr_ctrl_on_eidle
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_gt_receiver_detect_rxterm.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_gt_receiver_detect_rxterm
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_gt_phy_wrapper.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_gt_phy_wrapper
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_init_ctrl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_init_ctrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_pl_eq.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_pl_eq
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_vf_decode.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_vf_decode
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_phy_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_phy_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_seqnum_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_seqnum_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_sys_clk_gen_ps.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_sys_clk_gen_ps
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/source/xdma_0_pcie4_ip_pcie4_uscale_core_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip_pcie4_uscale_core_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_0/sim/xdma_0_pcie4_ip.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_pcie4_ip
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_1/sim/xdma_v4_1_20_blk_mem_64_reg_be.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_v4_1_20_blk_mem_64_reg_be
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/ip_2/sim/xdma_v4_1_20_blk_mem_64_noreg_be.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_v4_1_20_blk_mem_64_noreg_be
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/xdma_v4_1/hdl/verilog/xdma_0_dma_bram_wrap.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_v4_1_20_dma_bram_wrap
+INFO: [VRFC 10-311] analyzing module xdma_v4_1_20_dma_fifo_64x512_wrap
+INFO: [VRFC 10-311] analyzing module xdma_v4_1_20_mem_simple_dport_bram
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/xdma_v4_1/hdl/verilog/xdma_0_dma_bram_wrap_1024.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_v4_1_20_dma_bram_wrap_1024
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/xdma_v4_1/hdl/verilog/xdma_0_dma_bram_wrap_2048.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_v4_1_20_dma_bram_wrap_2048
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/xdma_v4_1/hdl/verilog/xdma_0_core_top.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0_core_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/sim/xdma_0.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/pcie_4_0_rp.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pcie_4_0_rp
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/sys_clk_gen.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sys_clk_gen
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/sys_clk_gen_ds.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sys_clk_gen_ds
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/usp_pci_exp_usrapp_cfg.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pci_exp_usrapp_cfg
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/usp_pci_exp_usrapp_com.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pci_exp_usrapp_com
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/usp_pci_exp_usrapp_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pci_exp_usrapp_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/usp_pci_exp_usrapp_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pci_exp_usrapp_tx
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xdma_app.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xdma_app
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xilinx_pcie4_uscale_rp
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xp4_usp_smsw_model_core_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_model_core_top
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_phy_top
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_gt_phy_wrapper
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_gt_cdr_ctrl_on_eidle
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_gt_gt_channel
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_gt_gt_common
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_gt_phy_clk
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_gt_phy_rst
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_gt_phy_rxeq
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_gt_phy_txeq
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_gt_receiver_detect_rxterm
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_sync_cell
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_sync
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_sys_clk_gen_ps
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_pipe
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_init_ctrl
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_phy_ff_chain
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_phy_pipeline
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_pl_eq
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_seqnum_fifo
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_vf_decode
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_bram
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_bram_16k_int
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_bram_16k
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_bram_32k
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_bram_4k_int
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_bram_msix
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_bram_rep_int
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_bram_rep
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_bram_tph
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_512b_intfc
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_512b_intfc_int
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_512b_async_fifo
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_512b_cc_intfc
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_512b_cc_output_mux
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_512b_cq_intfc
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_512b_cq_output_mux
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_512b_rc_intfc
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_512b_rc_output_mux
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_512b_rq_intfc
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_512b_rq_output_mux
+INFO: [VRFC 10-311] analyzing module xp4_usp_smsw_512b_sync_fifo
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_dma_pcie_ep.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xilinx_dma_pcie_ep
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/board.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module board
+INFO: [VRFC 10-2263] Analyzing Verilog file "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [USF-XSim-69] 'compile' step finished in '10' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'd:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L blk_mem_gen_v8_4_5 -L gtwizard_ultrascale_v1_7_14 -L xdma_v4_1_20 -L uvm -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot board_behav xil_defaultlib.board xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L blk_mem_gen_v8_4_5 -L gtwizard_ultrascale_v1_7_14 -L xdma_v4_1_20 -L uvm -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot board_behav xil_defaultlib.board xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 7 differs from formal bit length 6 for port 'rbar_bar_size_sd' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/sim/xdma_0.sv:1552]
+WARNING: [VRFC 10-3091] actual bit length 9 differs from formal bit length 8 for port 'rbar_function_number_sd' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/sim/xdma_0.sv:1553]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 252 for port 'cfg_vf_flr_done' [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:45910]
+WARNING: [VRFC 10-3091] actual bit length 256 differs from formal bit length 64 for port 'cfg_interrupt_msix_address' [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:46301]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 1 for port 'm_axis_rq_tready' [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:44481]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 4 for port 'CFG_MSIEN_IN' [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:44788]
+WARNING: [VRFC 10-3091] actual bit length 256 differs from formal bit length 4 for port 'cfg_flr_done' [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:44843]
+WARNING: [VRFC 10-3091] actual bit length 2 differs from formal bit length 1 for port 'axi_rrq_rdy' [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:43380]
+WARNING: [VRFC 10-3091] actual bit length 2 differs from formal bit length 1 for port 'axi_rrq_vld' [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:43381]
+WARNING: [VRFC 10-3091] actual bit length 242 differs from formal bit length 121 for port 'axi_rrq_req' [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:43382]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 2 for port 'cfg_interrupt_msi_select' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/xdma_v4_1/hdl/verilog/xdma_0_core_top.sv:5123]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 16 for port 'pci_exp_txn' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/board.v:234]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 16 for port 'pci_exp_txp' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/board.v:235]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 16 for port 'pci_exp_rxn' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/board.v:236]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 16 for port 'pci_exp_rxp' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/board.v:237]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 4 for port 's_axis_rq_tready' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:365]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 4 for port 's_axis_cc_tready' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:388]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 10 for port 'cfg_ext_register_number' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:483]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 8 for port 'cfg_ext_function_number' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:484]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 32 for port 'cfg_ext_write_data' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:485]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 4 for port 'cfg_ext_write_byte_enable' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:486]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 32 for port 'cfg_ext_read_data' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:487]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 2 for port 'cfg_interrupt_msi_select' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:504]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 2 for port 'cfg_interrupt_msi_pending_status_function_num' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:514]
+WARNING: [VRFC 10-3091] actual bit length 22 differs from formal bit length 1 for port 'm_axis_cq_tready' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/pcie_4_0_rp.v:1437]
+WARNING: [VRFC 10-3091] actual bit length 22 differs from formal bit length 1 for port 'm_axis_rc_tready' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/pcie_4_0_rp.v:1440]
+WARNING: [VRFC 10-3091] actual bit length 81 differs from formal bit length 83 for port 's_axis_cc_tuser' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:579]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 2 for port 'pcie_tfc_nph_av' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:588]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 2 for port 'pcie_tfc_npd_av' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:589]
+WARNING: [VRFC 10-5021] port 'cfg_fc_vc_sel' is not connected on this instance [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/sim/xdma_0.sv:215]
+WARNING: [VRFC 10-5021] port 'pl_eq_reset_eieos_count' is not connected on this instance [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:306]
+WARNING: [VRFC 10-5021] port 'cfg_max_read_req' is not connected on this instance [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:531]
+WARNING: [VRFC 10-5021] port 'conf_mcap_request_by_conf' is not connected on this instance [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/pcie_4_0_rp.v:828]
+WARNING: [VRFC 10-3705] select index 1 into 'h2c_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42352]
+WARNING: [VRFC 10-3705] select index 1 into 'h2c_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42353]
+WARNING: [VRFC 10-3705] select index 1 into 'h2c_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42354]
+WARNING: [VRFC 10-3705] select index 1 into 'h2c_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42355]
+WARNING: [VRFC 10-3705] select index 1 into 'h2c_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42356]
+WARNING: [VRFC 10-3705] select index 1 into 'h2c_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42357]
+WARNING: [VRFC 10-3705] select index 1 into 'h2c_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42359]
+WARNING: [VRFC 10-3705] select index 2 into 'h2c_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42361]
+WARNING: [VRFC 10-3705] select index 2 into 'h2c_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42362]
+WARNING: [VRFC 10-3705] select index 2 into 'h2c_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42363]
+WARNING: [VRFC 10-3705] select index 2 into 'h2c_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42364]
+WARNING: [VRFC 10-3705] select index 2 into 'h2c_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42365]
+WARNING: [VRFC 10-3705] select index 2 into 'h2c_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42366]
+WARNING: [VRFC 10-3705] select index 2 into 'h2c_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42368]
+WARNING: [VRFC 10-3705] select index 3 into 'h2c_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42370]
+WARNING: [VRFC 10-3705] select index 3 into 'h2c_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42371]
+WARNING: [VRFC 10-3705] select index 3 into 'h2c_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42372]
+WARNING: [VRFC 10-3705] select index 3 into 'h2c_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42373]
+WARNING: [VRFC 10-3705] select index 3 into 'h2c_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42374]
+WARNING: [VRFC 10-3705] select index 3 into 'h2c_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42375]
+WARNING: [VRFC 10-3705] select index 3 into 'h2c_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42377]
+WARNING: [VRFC 10-3705] select index 1 into 'c2h_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42388]
+WARNING: [VRFC 10-3705] select index 1 into 'c2h_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42389]
+WARNING: [VRFC 10-3705] select index 1 into 'c2h_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42390]
+WARNING: [VRFC 10-3705] select index 1 into 'c2h_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42391]
+WARNING: [VRFC 10-3705] select index 1 into 'c2h_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42392]
+WARNING: [VRFC 10-3705] select index 1 into 'c2h_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42393]
+WARNING: [VRFC 10-3705] select index 1 into 'c2h_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42395]
+WARNING: [VRFC 10-3705] select index 2 into 'c2h_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42397]
+WARNING: [VRFC 10-3705] select index 2 into 'c2h_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42398]
+WARNING: [VRFC 10-3705] select index 2 into 'c2h_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42399]
+WARNING: [VRFC 10-3705] select index 2 into 'c2h_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42400]
+WARNING: [VRFC 10-3705] select index 2 into 'c2h_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42401]
+WARNING: [VRFC 10-3705] select index 2 into 'c2h_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42402]
+WARNING: [VRFC 10-3705] select index 2 into 'c2h_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42404]
+WARNING: [VRFC 10-3705] select index 3 into 'c2h_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42406]
+WARNING: [VRFC 10-3705] select index 3 into 'c2h_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42407]
+WARNING: [VRFC 10-3705] select index 3 into 'c2h_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42408]
+WARNING: [VRFC 10-3705] select index 3 into 'c2h_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42409]
+WARNING: [VRFC 10-3705] select index 3 into 'c2h_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42410]
+WARNING: [VRFC 10-3705] select index 3 into 'c2h_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42411]
+WARNING: [VRFC 10-3705] select index 3 into 'c2h_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42413]
+WARNING: [VRFC 10-3705] select index 119 into 's_axis_cq_tuser' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:28456]
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4328] File: d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/usp_pci_exp_usrapp_tx.v Line: 3390 : Sensitivity on input argument "timeout" of task "TSK_SIMULATION_TIMEOUT" may never get triggered.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1fs
+Compiling package xil_defaultlib.$unit_xdma_0_dma_bram_wrap_sv_37...
+Compiling package xdma_v4_1_20.$unit_xdma_v4_1_vl_rfs_sv
+Compiling module xil_defaultlib.sys_clk_gen
+Compiling module xil_defaultlib.sys_clk_gen_ds(halfcycle=5000)
+Compiling module unisims_ver.IBUFDS_GTE4
+Compiling module unisims_ver.IBUF
+Compiling module xil_defaultlib.dma_pcie_axis_rq_if(DATA_WIDTH=1...
+Compiling module xil_defaultlib.dma_pcie_axis_cc_if(DATA_WIDTH=1...
+Compiling module xil_defaultlib.dma_pcie_axis_rc_if(DATA_WIDTH=1...
+Compiling module xil_defaultlib.dma_pcie_axis_cq_if(DATA_WIDTH=1...
+Compiling module xil_defaultlib.dma_pcie_misc_output_if
+Compiling module xil_defaultlib.dma_pcie_misc_input_if
+Compiling module xil_defaultlib.dma_pcie_gic_if
+Compiling module xil_defaultlib.dma_pcie_fabric_output_if
+Compiling module xil_defaultlib.dma_pcie_fabric_input_if
+Compiling module xil_defaultlib.dma_pcie_mi_4Bx2048_4Bwe_ram_if
+Compiling module xil_defaultlib.dma_pcie_mi_16Bx2048_4Bwe_ram_if
+Compiling module xil_defaultlib.dma_pcie_mi_2Bx2048_ram_if
+Compiling module xil_defaultlib.dma_pcie_mi_8Bx2048_4Bwe_ram_if
+Compiling module xil_defaultlib.dma_pcie_mi_dsc_cpli_if
+Compiling module xil_defaultlib.dma_pcie_mi_dsc_cpld_if
+Compiling module xil_defaultlib.dma_pcie_dsc_in_if
+Compiling module xil_defaultlib.dma_pcie_dsc_out_if
+Compiling module xil_defaultlib.dma_pcie_mi_64Bx256_32Bwe_ram_if
+Compiling module xil_defaultlib.dma_pcie_mi_64Bx512_32Bwe_ram_if
+Compiling module xil_defaultlib.dma_pcie_mi_64Bx2048_32Bwe_ram_i...
+Compiling module xil_defaultlib.dma_pcie_mi_64Bx1024_32Bwe_ram_i...
+Compiling module xdma_v4_1_20.xdma_v4_1_20_GenericFIFOHead(BUF...
+Compiling module xdma_v4_1_20.xdma_v4_1_20_GenericFIFOHead(BUF...
+Compiling module xdma_v4_1_20.xdma_v4_1_20_GenericFIFOHead(BUF...
+Compiling module xdma_v4_1_20.xdma_v4_1_20_GenericFIFO(BUF_DAT...
+Compiling module xdma_v4_1_20.xdma_v4_1_20_GenericFIFO(BUF_DAT...
+Compiling module xdma_v4_1_20.xdma_v4_1_20_GenericFIFOAsync(BU...
+Compiling module xdma_v4_1_20.xdma_v4_1_20_GenericFIFOHead(BUF...
+Compiling module xdma_v4_1_20.xdma_v4_1_20_GenericFIFO(BUF_DAT...
+Compiling module xdma_v4_1_20.xdma_v4_1_20_GenericFIFO(BUF_DAT...
+Compiling module xdma_v4_1_20.xdma_v4_1_20_GenericFIFOAsync(BU...
+Compiling module xdma_v4_1_20.xdma_v4_1_20_GenericFIFOAsync(BU...
+Compiling module xdma_v4_1_20.xdma_v4_1_20_GenericFIFO(BUF_DAT...
+Compiling module xdma_v4_1_20.xdma_v4_1_20_GenericFIFOHead2(BU...
+Compiling module xdma_v4_1_20.xdma_v4_1_20_GenericFIFO(BUF_DAT...
+Compiling module xpm.xpm_cdc_single(SRC_INPUT_REG=0)
+Compiling module xpm.xpm_memory_base(MEMORY_TYPE=1,ME...
+Compiling module xpm.xpm_memory_sdpram(MEMORY_SIZE=36...
+Compiling module xpm.xpm_memory_base(MEMORY_TYPE=1,ME...
+Compiling module xpm.xpm_memory_sdpram(MEMORY_SIZE=36...
+Compiling module xpm.xpm_memory_base(MEMORY_TYPE=1,ME...
+Compiling module xpm.xpm_memory_sdpram(MEMORY_SIZE=73...
+Compiling module unisims_ver.PCIE40E4(AXISTEN_IF_CC_ALIGNMENT...
+Compiling module unisims_ver.RAMB36E2(EN_ECC_READ="TRUE",EN_E...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_bram_rep_int_def...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_bram_rep(TO_RAM_...
+Compiling module unisims_ver.RAMB36E2(READ_WIDTH_A=72,RSTREG_...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_bram_16k_int_def...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_bram_16k(TO_RAM_...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_bram_32k(TO_RAM_...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_bram_msix(TO_RAM...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_bram_tph(TO_RAM_...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_bram(AXISTEN_IF_...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_init_ctrl(CRM_CO...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_vf_decode
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_pl_eq(IMPL_TARGE...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_pipe(IMPL_TARGET...
+Compiling module unisims_ver.BUFG_GT
+Compiling module unisims_ver.BUFG_GT_SYNC
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_phy_ff_chain(PIP...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_phy_ff_chain(PIP...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_phy_ff_chain(PIP...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_phy_ff_chain(PIP...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_phy_ff_chain(PIP...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_phy_ff_chain(PIP...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_phy_ff_chain(PIP...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_phy_ff_chain(PIP...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_phy_pipeline(PIP...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_gt_phy_clk(PHY_M...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_sync_cell
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_sync(WIDTH=4)
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_sync_default
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_gt_phy_rst(PHY_L...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_sync(WIDTH=2)
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_sync(WIDTH=6)
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_gt_phy_txeq
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_sync(WIDTH=3)
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_gt_phy_rxeq(PHY_...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_gt_receiver_dete...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_gt_cdr_ctrl_on_e...
+Compiling module unisims_ver.GTYE4_COMMON(BIAS_CFG0=16'b01100...
+Compiling module xil_defaultlib.gtwizard_ultrascale_v1_7_14_gtye...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_gt_gtye4_common_...
+Compiling module unisims_ver.GTYE4_CHANNEL(ADAPT_CFG0=16'b0,A...
+Compiling module xil_defaultlib.gtwizard_ultrascale_v1_7_14_gtye...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_gt_gtye4_channel...
+Compiling module gtwizard_ultrascale_v1_7_14.gtwizard_ultrascale_v1_7_14_rese...
+Compiling module gtwizard_ultrascale_v1_7_14.gtwizard_ultrascale_v1_7_14_bit_...
+Compiling module gtwizard_ultrascale_v1_7_14.gtwizard_ultrascale_v1_7_14_gtye...
+Compiling module gtwizard_ultrascale_v1_7_14.gtwizard_ultrascale_v1_7_14_gtye...
+Compiling module gtwizard_ultrascale_v1_7_14.gtwizard_ultrascale_v1_7_14_gtye...
+Compiling module gtwizard_ultrascale_v1_7_14.gtwizard_ultrascale_v1_7_14_gte4...
+Compiling module gtwizard_ultrascale_v1_7_14.gtwizard_ultrascale_v1_7_14_gtye...
+Compiling module gtwizard_ultrascale_v1_7_14.gtwizard_ultrascale_v1_7_14_gtye...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_gt_gtwizard_gtye...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_gt_gtwizard_top(...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_gt
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_gtwizard_top(PHY...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_gt_phy_wrapper(P...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_phy_top(FPGA_FAM...
+Compiling module xpm.xpm_cdc_async_rst(DEST_SYNC_FF=2...
+Compiling module xpm.xpm_cdc_async_rst(DEST_SYNC_FF=2...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip_pcie4_uscale_cor...
+Compiling module xil_defaultlib.xdma_0_pcie4_ip
+Compiling module xil_defaultlib.xdma_0_core_top(PL_UPSTREAM_FACI...
+Compiling module xil_defaultlib.xdma_0
+Compiling module blk_mem_gen_v8_4_5.beh_vlog_ff_clr_v8_4
+Compiling module blk_mem_gen_v8_4_5.beh_vlog_ff_pre_v8_4
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b010101...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b010001...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b010101...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b111101...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b100010...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b010101...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b010111...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b011111...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b011101...
+Compiling module blk_mem_gen_v8_4_5.write_netlist_v8_4_default
+Compiling module blk_mem_gen_v8_4_5.blk_mem_axi_write_wrapper_beh_v8...
+Compiling module blk_mem_gen_v8_4_5.beh_vlog_ff_ce_clr_v8_4
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b01011)
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b01000)
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b0100)
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b111011...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b010001...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b010000...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b011111...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b01)
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b0111)
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b010000...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b010001...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b011101...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b111111...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b010101...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b111100...
+Compiling module blk_mem_gen_v8_4_5.beh_vlog_muxf7_v8_4
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b010101...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b011100...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b011111...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b010001...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b010001...
+Compiling module blk_mem_gen_v8_4_5.STATE_LOGIC_v8_4(INIT=64'b011100...
+Compiling module blk_mem_gen_v8_4_5.read_netlist_v8_4(C_ADDRB_WIDTH=...
+Compiling module blk_mem_gen_v8_4_5.blk_mem_axi_read_wrapper_beh_v8_...
+Compiling module blk_mem_gen_v8_4_5.blk_mem_gen_v8_4_5_output_stage(...
+Compiling module blk_mem_gen_v8_4_5.blk_mem_gen_v8_4_5_output_stage(...
+Compiling module blk_mem_gen_v8_4_5.blk_mem_gen_v8_4_5_softecc_outpu...
+Compiling module blk_mem_gen_v8_4_5.blk_mem_gen_v8_4_5_mem_module(C_...
+Compiling module blk_mem_gen_v8_4_5.blk_mem_gen_v8_4_5(C_FAMILY="kin...
+Compiling module xil_defaultlib.blk_mem_gen_0
+Compiling module xil_defaultlib.xdma_app_default
+Compiling module xil_defaultlib.xilinx_dma_pcie_ep_default
+Compiling module unisims_ver.PCIE40E4(ARI_CAP_ENABLE="TRUE",A...
+Compiling module xil_defaultlib.xp4_usp_smsw_bram_rep_int_defaul...
+Compiling module xil_defaultlib.xp4_usp_smsw_bram_rep_default
+Compiling module xil_defaultlib.xp4_usp_smsw_bram_16k_int_defaul...
+Compiling module xil_defaultlib.xp4_usp_smsw_bram_16k_default
+Compiling module xil_defaultlib.xp4_usp_smsw_bram_32k_default
+Compiling module xil_defaultlib.xp4_usp_smsw_bram_msix_default
+Compiling module xil_defaultlib.xp4_usp_smsw_bram_tph_default
+Compiling module xil_defaultlib.xp4_usp_smsw_bram_default
+Compiling module xil_defaultlib.xp4_usp_smsw_init_ctrl(PL_UPSTRE...
+Compiling module xil_defaultlib.xp4_usp_smsw_vf_decode(ARI_CAP_E...
+Compiling module xil_defaultlib.xp4_usp_smsw_pl_eq(IMPL_TARGET="...
+Compiling module xil_defaultlib.xp4_usp_smsw_512b_sync_fifo(IMPL...
+Compiling module xil_defaultlib.xp4_usp_smsw_512b_cq_output_mux(...
+Compiling module xil_defaultlib.xp4_usp_smsw_512b_cq_intfc(IMPL_...
+Compiling module xil_defaultlib.xp4_usp_smsw_512b_async_fifo(IMP...
+Compiling module xil_defaultlib.xp4_usp_smsw_512b_cc_output_mux(...
+Compiling module xil_defaultlib.xp4_usp_smsw_512b_cc_intfc(IMPL_...
+Compiling module xil_defaultlib.xp4_usp_smsw_512b_async_fifo(IMP...
+Compiling module xil_defaultlib.xp4_usp_smsw_512b_rq_output_mux(...
+Compiling module xil_defaultlib.xp4_usp_smsw_512b_rq_intfc(IMPL_...
+Compiling module xil_defaultlib.xp4_usp_smsw_512b_sync_fifo(IMPL...
+Compiling module xil_defaultlib.xp4_usp_smsw_512b_rc_output_mux(...
+Compiling module xil_defaultlib.xp4_usp_smsw_512b_rc_intfc(IMPL_...
+Compiling module xil_defaultlib.xp4_usp_smsw_512b_intfc_int(IMPL...
+Compiling module xil_defaultlib.xp4_usp_smsw_512b_intfc(IMPL_TAR...
+Compiling module xil_defaultlib.xp4_usp_smsw_pipe(IMPL_TARGET="H...
+Compiling module xil_defaultlib.xp4_usp_smsw_phy_ff_chain(PIPELI...
+Compiling module xil_defaultlib.xp4_usp_smsw_phy_ff_chain(PIPELI...
+Compiling module xil_defaultlib.xp4_usp_smsw_phy_ff_chain(PIPELI...
+Compiling module xil_defaultlib.xp4_usp_smsw_phy_ff_chain(PIPELI...
+Compiling module xil_defaultlib.xp4_usp_smsw_phy_ff_chain(PIPELI...
+Compiling module xil_defaultlib.xp4_usp_smsw_phy_ff_chain(PIPELI...
+Compiling module xil_defaultlib.xp4_usp_smsw_phy_ff_chain(PIPELI...
+Compiling module xil_defaultlib.xp4_usp_smsw_phy_ff_chain(PIPELI...
+Compiling module xil_defaultlib.xp4_usp_smsw_phy_pipeline(PIPELI...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_phy_clk(PHY_MAX_...
+Compiling module xil_defaultlib.xp4_usp_smsw_sync_cell
+Compiling module xil_defaultlib.xp4_usp_smsw_sync(WIDTH=16)
+Compiling module xil_defaultlib.xp4_usp_smsw_sync(WIDTH=4)
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_phy_rst(PHY_MAX_...
+Compiling module xil_defaultlib.xp4_usp_smsw_sync(WIDTH=2)
+Compiling module xil_defaultlib.xp4_usp_smsw_sync(WIDTH=6)
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_phy_txeq
+Compiling module xil_defaultlib.xp4_usp_smsw_sync(WIDTH=3)
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_phy_rxeq(PHY_SIM...
+Compiling module xil_defaultlib.xp4_usp_smsw_sync_default
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_receiver_detect_...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_cdr_ctrl_on_eidl...
+Compiling module unisims_ver.GTYE4_CHANNEL(ALIGN_COMMA_ENABLE...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_gt_channel(PHY_S...
+Compiling module unisims_ver.GTYE4_COMMON(BIAS_CFG2=16'b01100...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_gt_common(PHY_SI...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_gt_channel(PHY_S...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_gt_channel(PHY_S...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_gt_channel(PHY_S...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_gt_channel(PHY_S...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_gt_channel(PHY_S...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_gt_channel(PHY_S...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_gt_channel(PHY_S...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_gt_channel(PHY_S...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_gt_channel(PHY_S...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_gt_channel(PHY_S...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_gt_channel(PHY_S...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_gt_channel(PHY_S...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_gt_channel(PHY_S...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_gt_channel(PHY_S...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_gt_channel(PHY_S...
+Compiling module xil_defaultlib.xp4_usp_smsw_gt_phy_wrapper(PHY_...
+Compiling module xil_defaultlib.xp4_usp_smsw_phy_top(FPGA_FAMILY...
+Compiling module xil_defaultlib.xp4_usp_smsw_model_core_top(AXIS...
+Compiling module xil_defaultlib.pcie_4_0_rp_default
+Compiling module xil_defaultlib.pci_exp_usrapp_rx(C_DATA_WIDTH=5...
+Compiling module xil_defaultlib.pci_exp_usrapp_tx(DEV_CAP_MAX_PA...
+Compiling module xil_defaultlib.pci_exp_usrapp_cfg
+Compiling module xil_defaultlib.pci_exp_usrapp_com
+Compiling module xil_defaultlib.xilinx_pcie4_uscale_rp(PF0_DEV_C...
+Compiling module xil_defaultlib.board
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot board_behav
+run_program: Time (s): cpu = 00:00:48 ; elapsed = 00:16:52 . Memory (MB): peak = 1248.176 ; gain = 20.230
+INFO: [USF-XSim-69] 'elaborate' step finished in '1012' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'd:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "board_behav -key {Behavioral:sim_1:Functional:board} -tclbatch {board.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 fs
+source board.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Block Memory Generator module board.EP.xdma_app_i.blk_mem_axiLM_inst.inst.\axi_mem_module.blk_mem_gen_v8_4_5_inst  is using a behavioral model for simulation which will not precisely model memory collision behavior.
+[                   0] : System Reset Is Asserted...
+WARNING: 0ns : none of the conditions were true for unique case from File:/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:34013
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT0_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_h2c_bram.H2C_DAT0_FIFO/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT0_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT0_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_h2c_bram.H2C_DAT0_FIFO/xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT0_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT1_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_h2c_bram.H2C_DAT1_FIFO/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT1_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT1_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_h2c_bram.H2C_DAT1_FIFO/xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT1_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT2_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_h2c_bram.H2C_DAT2_FIFO/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT2_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT2_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_h2c_bram.H2C_DAT2_FIFO/xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT2_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT3_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_h2c_bram.H2C_DAT3_FIFO/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT3_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT3_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_h2c_bram.H2C_DAT3_FIFO/xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT3_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT0_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_c2h_bram.C2H_DAT0_FIFO/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT0_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT0_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_c2h_bram.C2H_DAT0_FIFO/xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT0_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT1_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_c2h_bram.C2H_DAT1_FIFO/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT1_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT1_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_c2h_bram.C2H_DAT1_FIFO/xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT1_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT2_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_c2h_bram.C2H_DAT2_FIFO/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT2_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT2_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_c2h_bram.C2H_DAT2_FIFO/xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT2_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT3_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_c2h_bram.C2H_DAT3_FIFO/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT3_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT3_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_c2h_bram.C2H_DAT3_FIFO/xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT3_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\mas_bridge_ram_write_512.MASTER_WRITE_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/mas_bridge_ram_write_512.MASTER_WRITE_FIFO/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_2225  Scope: board.EP.xdma_0_i.inst.ram_top.\mas_bridge_ram_write_512.MASTER_WRITE_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.MASTER_READ_BRAM.\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/MASTER_READ_BRAM/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_2246  Scope: board.EP.xdma_0_i.inst.ram_top.MASTER_READ_BRAM.\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'board_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:01:00 ; elapsed = 00:17:11 . Memory (MB): peak = 1311.711 ; gain = 83.766
+run 50000 ns
+[          4995000000] : System Reset Is De-asserted...
+INFO: [Common 17-41] Interrupt caught. Command should exit soon.
+run: Time (s): cpu = 00:01:03 ; elapsed = 00:06:02 . Memory (MB): peak = 1311.711 ; gain = 0.000
+INFO: [Common 17-344] 'run' was cancelled
+current_wave_config {Untitled 1}
+Untitled 1
+add_wave {{/board/EP/pci_exp_txp}} {{/board/EP/pci_exp_txn}} {{/board/EP/pci_exp_rxp}} {{/board/EP/pci_exp_rxn}} {{/board/EP/sys_clk_p}} {{/board/EP/sys_clk_n}} {{/board/EP/sys_rst_n}} {{/board/EP/user_lnk_up}} {{/board/EP/user_clk}} {{/board/EP/user_resetn}} {{/board/EP/avy_sys_rst_n_c}} {{/board/EP/avy_cfg_hot_reset_out}} {{/board/EP/avy_sys_rst_n_g}} {{/board/EP/avy_cfg_hot_reset_out_g}} {{/board/EP/sys_clk}} {{/board/EP/sys_clk_gt}} {{/board/EP/sys_rst_n_c}} {{/board/EP/user_clk_heartbeat}} {{/board/EP/usr_irq_function_number}} {{/board/EP/usr_irq_req}} {{/board/EP/usr_irq_ack}} {{/board/EP/m_axi_awaddr}} {{/board/EP/m_axi_awid}} {{/board/EP/m_axi_awprot}} {{/board/EP/m_axi_awburst}} {{/board/EP/m_axi_awsize}} {{/board/EP/m_axi_awcache}} {{/board/EP/m_axi_awlen}} {{/board/EP/m_axi_awlock}} {{/board/EP/m_axi_awvalid}} {{/board/EP/m_axi_awready}} {{/board/EP/m_axi_wdata}} {{/board/EP/m_axi_wstrb}} {{/board/EP/m_axi_wlast}} {{/board/EP/m_axi_wvalid}} {{/board/EP/m_axi_wready}} {{/board/EP/m_axi_bvalid}} {{/board/EP/m_axi_bready}} {{/board/EP/m_axi_bid}} {{/board/EP/m_axi_bresp}} {{/board/EP/m_axi_arid}} {{/board/EP/m_axi_araddr}} {{/board/EP/m_axi_arlen}} {{/board/EP/m_axi_arsize}} {{/board/EP/m_axi_arburst}} {{/board/EP/m_axi_arprot}} {{/board/EP/m_axi_arvalid}} {{/board/EP/m_axi_arready}} {{/board/EP/m_axi_arlock}} {{/board/EP/m_axi_arcache}} {{/board/EP/m_axi_rid}} {{/board/EP/m_axi_rdata}} {{/board/EP/m_axi_rresp}} {{/board/EP/m_axi_rvalid}} {{/board/EP/m_axi_rready}} {{/board/EP/m_axil_awaddr}} {{/board/EP/m_axil_awprot}} {{/board/EP/m_axil_awvalid}} {{/board/EP/m_axil_awready}} {{/board/EP/m_axil_wdata}} {{/board/EP/m_axil_wstrb}} {{/board/EP/m_axil_wvalid}} {{/board/EP/m_axil_wready}} {{/board/EP/m_axil_bvalid}} {{/board/EP/m_axil_bready}} {{/board/EP/m_axil_araddr}} {{/board/EP/m_axil_arprot}} {{/board/EP/m_axil_arvalid}} {{/board/EP/m_axil_arready}} {{/board/EP/m_axil_rdata}} {{/board/EP/m_axil_rresp}} {{/board/EP/m_axil_rvalid}} {{/board/EP/m_axil_rready}} {{/board/EP/m_axil_bresp}} {{/board/EP/msi_vector_width}} {{/board/EP/msi_enable}} {{/board/EP/m_axis_h2c_tdata_0}} {{/board/EP/m_axis_h2c_tlast_0}} {{/board/EP/m_axis_h2c_tvalid_0}} {{/board/EP/m_axis_h2c_tready_0}} {{/board/EP/m_axis_h2c_tkeep_0}} {{/board/EP/s_axis_c2h_tdata_0}} {{/board/EP/s_axis_c2h_tlast_0}} {{/board/EP/s_axis_c2h_tvalid_0}} {{/board/EP/s_axis_c2h_tready_0}} {{/board/EP/s_axis_c2h_tkeep_0}} {{/board/EP/leds}} {{/board/EP/free_run_clock}} {{/board/EP/cfg_ltssm_state}} {{/board/EP/soft_reset_n}} {{/board/EP/PL_LINK_CAP_MAX_LINK_WIDTH}} {{/board/EP/PL_SIM_FAST_LINK_TRAINING}} {{/board/EP/PL_LINK_CAP_MAX_LINK_SPEED}} {{/board/EP/C_DATA_WIDTH}} {{/board/EP/EXT_PIPE_SIM}} {{/board/EP/C_ROOT_PORT}} {{/board/EP/C_DEVICE_NUMBER}} {{/board/EP/AXIS_CCIX_RX_TDATA_WIDTH}} {{/board/EP/AXIS_CCIX_TX_TDATA_WIDTH}} {{/board/EP/AXIS_CCIX_RX_TUSER_WIDTH}} {{/board/EP/AXIS_CCIX_TX_TUSER_WIDTH}} {{/board/EP/USER_CLK_FREQ}} {{/board/EP/TCQ}} {{/board/EP/C_S_AXI_ID_WIDTH}} {{/board/EP/C_M_AXI_ID_WIDTH}} {{/board/EP/C_S_AXI_DATA_WIDTH}} {{/board/EP/C_M_AXI_DATA_WIDTH}} {{/board/EP/C_S_AXI_ADDR_WIDTH}} {{/board/EP/C_M_AXI_ADDR_WIDTH}} {{/board/EP/C_NUM_USR_IRQ}} 
+relaunch_sim
+INFO: xsimkernel Simulation Memory Usage: 1174936 KB (Peak: 1174936 KB), Simulation CPU Usage: 365061 ms
+Command: launch_simulation -step compile -simset sim_1 -mode behavioral
+INFO: [Vivado 12-12493] Simulation top is 'board'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+WARNING: [Vivado 12-13277] Compiled library path does not exist: ''
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'd:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-13660] Precompiled IP simulation library mode is enabled (default). The design IP libraries will be referenced from the compiled library path. Please note that if the precompiled version of the library is not found from the path or the IP is in locked state, then the library source files for these IPs will be compiled locally as part of the compile order.
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Xilinx/Vivado/2022.2/tps/boost_1_72_0'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/Xilinx/Vivado/2022.2/data/xsim/xsim.ini' copied to run dir:'d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'board' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'd:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L uvm -L xdma_v4_1_20 -L xilinx_vip -prj board_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+Command: launch_simulation -step elaborate -simset sim_1 -mode behavioral
+INFO: [Vivado 12-12493] Simulation top is 'board'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+WARNING: [Vivado 12-13277] Compiled library path does not exist: ''
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'd:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-13660] Precompiled IP simulation library mode is enabled (default). The design IP libraries will be referenced from the compiled library path. Please note that if the precompiled version of the library is not found from the path or the IP is in locked state, then the library source files for these IPs will be compiled locally as part of the compile order.
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'd:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L blk_mem_gen_v8_4_5 -L gtwizard_ultrascale_v1_7_14 -L xdma_v4_1_20 -L uvm -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot board_behav xil_defaultlib.board xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L blk_mem_gen_v8_4_5 -L gtwizard_ultrascale_v1_7_14 -L xdma_v4_1_20 -L uvm -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot board_behav xil_defaultlib.board xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 7 differs from formal bit length 6 for port 'rbar_bar_size_sd' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/sim/xdma_0.sv:1552]
+WARNING: [VRFC 10-3091] actual bit length 9 differs from formal bit length 8 for port 'rbar_function_number_sd' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/sim/xdma_0.sv:1553]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 252 for port 'cfg_vf_flr_done' [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:45910]
+WARNING: [VRFC 10-3091] actual bit length 256 differs from formal bit length 64 for port 'cfg_interrupt_msix_address' [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:46301]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 1 for port 'm_axis_rq_tready' [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:44481]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 4 for port 'CFG_MSIEN_IN' [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:44788]
+WARNING: [VRFC 10-3091] actual bit length 256 differs from formal bit length 4 for port 'cfg_flr_done' [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:44843]
+WARNING: [VRFC 10-3091] actual bit length 2 differs from formal bit length 1 for port 'axi_rrq_rdy' [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:43380]
+WARNING: [VRFC 10-3091] actual bit length 2 differs from formal bit length 1 for port 'axi_rrq_vld' [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:43381]
+WARNING: [VRFC 10-3091] actual bit length 242 differs from formal bit length 121 for port 'axi_rrq_req' [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:43382]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 2 for port 'cfg_interrupt_msi_select' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/xdma_v4_1/hdl/verilog/xdma_0_core_top.sv:5123]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 16 for port 'pci_exp_txn' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/board.v:234]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 16 for port 'pci_exp_txp' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/board.v:235]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 16 for port 'pci_exp_rxn' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/board.v:236]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 16 for port 'pci_exp_rxp' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/board.v:237]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 4 for port 's_axis_rq_tready' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:365]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 4 for port 's_axis_cc_tready' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:388]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 10 for port 'cfg_ext_register_number' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:483]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 8 for port 'cfg_ext_function_number' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:484]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 32 for port 'cfg_ext_write_data' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:485]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 4 for port 'cfg_ext_write_byte_enable' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:486]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 32 for port 'cfg_ext_read_data' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:487]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 2 for port 'cfg_interrupt_msi_select' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:504]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 2 for port 'cfg_interrupt_msi_pending_status_function_num' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:514]
+WARNING: [VRFC 10-3091] actual bit length 22 differs from formal bit length 1 for port 'm_axis_cq_tready' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/pcie_4_0_rp.v:1437]
+WARNING: [VRFC 10-3091] actual bit length 22 differs from formal bit length 1 for port 'm_axis_rc_tready' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/pcie_4_0_rp.v:1440]
+WARNING: [VRFC 10-3091] actual bit length 81 differs from formal bit length 83 for port 's_axis_cc_tuser' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:579]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 2 for port 'pcie_tfc_nph_av' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:588]
+WARNING: [VRFC 10-3091] actual bit length 4 differs from formal bit length 2 for port 'pcie_tfc_npd_av' [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:589]
+WARNING: [VRFC 10-5021] port 'cfg_fc_vc_sel' is not connected on this instance [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/xdma_0_ex.gen/sources_1/ip/xdma_0/sim/xdma_0.sv:215]
+WARNING: [VRFC 10-5021] port 'pl_eq_reset_eieos_count' is not connected on this instance [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:306]
+WARNING: [VRFC 10-5021] port 'cfg_max_read_req' is not connected on this instance [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/xilinx_pcie_uscale_rp.v:531]
+WARNING: [VRFC 10-5021] port 'conf_mcap_request_by_conf' is not connected on this instance [d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/pcie_4_0_rp.v:828]
+WARNING: [VRFC 10-3705] select index 1 into 'h2c_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42352]
+WARNING: [VRFC 10-3705] select index 1 into 'h2c_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42353]
+WARNING: [VRFC 10-3705] select index 1 into 'h2c_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42354]
+WARNING: [VRFC 10-3705] select index 1 into 'h2c_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42355]
+WARNING: [VRFC 10-3705] select index 1 into 'h2c_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42356]
+WARNING: [VRFC 10-3705] select index 1 into 'h2c_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42357]
+WARNING: [VRFC 10-3705] select index 1 into 'h2c_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42359]
+WARNING: [VRFC 10-3705] select index 2 into 'h2c_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42361]
+WARNING: [VRFC 10-3705] select index 2 into 'h2c_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42362]
+WARNING: [VRFC 10-3705] select index 2 into 'h2c_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42363]
+WARNING: [VRFC 10-3705] select index 2 into 'h2c_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42364]
+WARNING: [VRFC 10-3705] select index 2 into 'h2c_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42365]
+WARNING: [VRFC 10-3705] select index 2 into 'h2c_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42366]
+WARNING: [VRFC 10-3705] select index 2 into 'h2c_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42368]
+WARNING: [VRFC 10-3705] select index 3 into 'h2c_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42370]
+WARNING: [VRFC 10-3705] select index 3 into 'h2c_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42371]
+WARNING: [VRFC 10-3705] select index 3 into 'h2c_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42372]
+WARNING: [VRFC 10-3705] select index 3 into 'h2c_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42373]
+WARNING: [VRFC 10-3705] select index 3 into 'h2c_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42374]
+WARNING: [VRFC 10-3705] select index 3 into 'h2c_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42375]
+WARNING: [VRFC 10-3705] select index 3 into 'h2c_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42377]
+WARNING: [VRFC 10-3705] select index 1 into 'c2h_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42388]
+WARNING: [VRFC 10-3705] select index 1 into 'c2h_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42389]
+WARNING: [VRFC 10-3705] select index 1 into 'c2h_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42390]
+WARNING: [VRFC 10-3705] select index 1 into 'c2h_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42391]
+WARNING: [VRFC 10-3705] select index 1 into 'c2h_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42392]
+WARNING: [VRFC 10-3705] select index 1 into 'c2h_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42393]
+WARNING: [VRFC 10-3705] select index 1 into 'c2h_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42395]
+WARNING: [VRFC 10-3705] select index 2 into 'c2h_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42397]
+WARNING: [VRFC 10-3705] select index 2 into 'c2h_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42398]
+WARNING: [VRFC 10-3705] select index 2 into 'c2h_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42399]
+WARNING: [VRFC 10-3705] select index 2 into 'c2h_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42400]
+WARNING: [VRFC 10-3705] select index 2 into 'c2h_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42401]
+WARNING: [VRFC 10-3705] select index 2 into 'c2h_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42402]
+WARNING: [VRFC 10-3705] select index 2 into 'c2h_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42404]
+WARNING: [VRFC 10-3705] select index 3 into 'c2h_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42406]
+WARNING: [VRFC 10-3705] select index 3 into 'c2h_dat_bram_in' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42407]
+WARNING: [VRFC 10-3705] select index 3 into 'c2h_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42408]
+WARNING: [VRFC 10-3705] select index 3 into 'c2h_dat_bram_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42409]
+WARNING: [VRFC 10-3705] select index 3 into 'c2h_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42410]
+WARNING: [VRFC 10-3705] select index 3 into 'c2h_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42411]
+WARNING: [VRFC 10-3705] select index 3 into 'c2h_dat_bram_cmd_out' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:42413]
+WARNING: [VRFC 10-3705] select index 119 into 's_axis_cq_tuser' is out of bounds [/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:28456]
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+run_program: Time (s): cpu = 00:00:18 ; elapsed = 00:06:38 . Memory (MB): peak = 1311.711 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '399' seconds
+launch_simulation: Time (s): cpu = 00:00:18 ; elapsed = 00:06:39 . Memory (MB): peak = 1311.711 ; gain = 0.000
+Time resolution is 1 fs
+Block Memory Generator module board.EP.xdma_app_i.blk_mem_axiLM_inst.inst.\axi_mem_module.blk_mem_gen_v8_4_5_inst  is using a behavioral model for simulation which will not precisely model memory collision behavior.
+[                   0] : System Reset Is Asserted...
+WARNING: 0ns : none of the conditions were true for unique case from File:/wrk/ci/prod/2022.2/sw/continuous/3508/packages/customer/vivado/data/ip/xilinx/xdma_v4_1/hdl/xdma_v4_1_vl_rfs.sv:34013
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT0_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_h2c_bram.H2C_DAT0_FIFO/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT0_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT0_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_h2c_bram.H2C_DAT0_FIFO/xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT0_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT1_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_h2c_bram.H2C_DAT1_FIFO/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT1_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT1_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_h2c_bram.H2C_DAT1_FIFO/xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT1_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT2_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_h2c_bram.H2C_DAT2_FIFO/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT2_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT2_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_h2c_bram.H2C_DAT2_FIFO/xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT2_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT3_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_h2c_bram.H2C_DAT3_FIFO/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT3_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT3_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_h2c_bram.H2C_DAT3_FIFO/xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_h2c_bram.H2C_DAT3_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT0_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_c2h_bram.C2H_DAT0_FIFO/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT0_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT0_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_c2h_bram.C2H_DAT0_FIFO/xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT0_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT1_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_c2h_bram.C2H_DAT1_FIFO/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT1_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT1_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_c2h_bram.C2H_DAT1_FIFO/xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT1_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT2_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_c2h_bram.C2H_DAT2_FIFO/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT2_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT2_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_c2h_bram.C2H_DAT2_FIFO/xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT2_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT3_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_c2h_bram.C2H_DAT3_FIFO/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT3_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT3_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/gen_c2h_bram.C2H_DAT3_FIFO/xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_1909  Scope: board.EP.xdma_0_i.inst.ram_top.\gen_c2h_bram.C2H_DAT3_FIFO .\xpm_memory_sdpram_inst_loop[1].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.\mas_bridge_ram_write_512.MASTER_WRITE_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/mas_bridge_ram_write_512.MASTER_WRITE_FIFO/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_2225  Scope: board.EP.xdma_0_i.inst.ram_top.\mas_bridge_ram_write_512.MASTER_WRITE_FIFO .\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+Info: [XPM_MEMORY 20-2] MEMORY_INIT_FILE (none), MEMORY_INIT_PARAM together specify no memory initialization. Initial memory contents will be all 0's. board.EP.xdma_0_i.inst.ram_top.MASTER_READ_BRAM.\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  0
+Time: 1 ps  Iteration: 0  Process: /board/EP/xdma_0_i/inst/ram_top/MASTER_READ_BRAM/xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst/xpm_memory_base_inst/Initial299_2246  Scope: board.EP.xdma_0_i.inst.ram_top.MASTER_READ_BRAM.\xpm_memory_sdpram_inst_loop[0].xpm_memory_sdpram_inst .xpm_memory_base_inst.config_drc  File: D:/Xilinx/Vivado/2022.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 495
+relaunch_sim: Time (s): cpu = 00:00:20 ; elapsed = 00:06:50 . Memory (MB): peak = 1311.711 ; gain = 0.000
+run 50000 ns
+[          4995000000] : System Reset Is De-asserted...
+run: Time (s): cpu = 00:01:06 ; elapsed = 00:06:43 . Memory (MB): peak = 1328.309 ; gain = 6.277
+current_time
+51 us
+run 200 us
+[        118572579999] : Transaction Reset Is De-asserted...
+[        118576479999] : Writing Cfg Addr [0x00000001]
+[        118600479999] : Reading Cfg Addr [0x0000001e]
+[        118620479999] : Writing Cfg Addr [0x0000001e]
+[        119444479999] : Transaction Link Is Up...
+[        119452479999] : TSK_PARSE_FRAME on Transmit
+[        120076479999] : TSK_PARSE_FRAME on Receive
+[        121452479999] :    Check Max Link Speed = 8.0GT/s - PASSED
+[        121452479999] :    Check Negotiated Link Width = 5'h04 - PASSED
+[        121460479999] : TSK_PARSE_FRAME on Transmit
+[        122076479999] : TSK_PARSE_FRAME on Receive
+[        123460479999] :    Check Device/Vendor ID - PASSED
+[        123468479999] : TSK_PARSE_FRAME on Transmit
+[        124084479999] : TSK_PARSE_FRAME on Receive
+[        125468479999] :    Check CMPS ID - PASSED
+[        125468479999] :    SYSTEM CHECK PASSED
+[        125468479999] : Inspecting Core Configuration Space...
+[        125476479999] : TSK_PARSE_FRAME on Transmit
+[        125884479999] : TSK_PARSE_FRAME on Transmit
+[        126100479999] : TSK_PARSE_FRAME on Receive
+[        126496479999] : TSK_PARSE_FRAME on Receive
+[        127892479999] : TSK_PARSE_FRAME on Transmit
+[        128300479999] : TSK_PARSE_FRAME on Transmit
+[        128520479999] : TSK_PARSE_FRAME on Receive
+[        128924479999] : TSK_PARSE_FRAME on Receive
+[        130308479999] : TSK_PARSE_FRAME on Transmit
+[        130716479999] : TSK_PARSE_FRAME on Transmit
+[        130932479999] : TSK_PARSE_FRAME on Receive
+[        131332479999] : TSK_PARSE_FRAME on Receive
+[        132724479999] : TSK_PARSE_FRAME on Transmit
+[        133132479999] : TSK_PARSE_FRAME on Transmit
+[        133344479999] : TSK_PARSE_FRAME on Receive
+[        133752479999] : TSK_PARSE_FRAME on Receive
+[        135140479999] : TSK_PARSE_FRAME on Transmit
+[        135548479999] : TSK_PARSE_FRAME on Transmit
+[        135768479999] : TSK_PARSE_FRAME on Receive
+[        136172479999] : TSK_PARSE_FRAME on Receive
+[        137556479999] : TSK_PARSE_FRAME on Transmit
+[        137964479999] : TSK_PARSE_FRAME on Transmit
+[        138180479999] : TSK_PARSE_FRAME on Receive
+[        138580479999] : TSK_PARSE_FRAME on Receive
+[        139972479999] : TSK_PARSE_FRAME on Transmit
+[        140380479999] : TSK_PARSE_FRAME on Transmit
+[        140592479999] : TSK_PARSE_FRAME on Receive
+[        141000479999] : TSK_PARSE_FRAME on Receive
+[        142380479999] PCI EXPRESS BAR MEMORY/IO MAPPING PROCESS BEGUN...
+[        142380479999] Testbench is enabling MEM64 BAR 0
+[        142380479999] Testbench is enabling MEM64 BAR 2
+	BAR 0: VALUE = 00000000 RANGE = ffff0004 TYPE =  MEM64 MAPPED
+	BAR 1: VALUE = 00000001 RANGE = ffffffff TYPE =      DISABLED
+	BAR 2: VALUE = 00010000 RANGE = ffff0004 TYPE =  MEM64 MAPPED
+	BAR 3: VALUE = 00000001 RANGE = ffffffff TYPE =      DISABLED
+	BAR 4: VALUE = 00000000 RANGE = 00000000 TYPE =      DISABLED
+	BAR 5: VALUE = 00000000 RANGE = 00000000 TYPE =      DISABLED
+	EROM : VALUE = 00000000 RANGE = 00000000 TYPE =      DISABLED
+[        142380479999] : Setting Core Configuration Space...
+[        142388479999] : TSK_PARSE_FRAME on Transmit
+[        142796479999] : TSK_PARSE_FRAME on Transmit
+[        143016479999] : TSK_PARSE_FRAME on Receive
+[        143204479999] : TSK_PARSE_FRAME on Transmit
+[        143420479999] : TSK_PARSE_FRAME on Receive
+[        143612479999] : TSK_PARSE_FRAME on Transmit
+[        143828479999] : TSK_PARSE_FRAME on Receive
+[        144020479999] : TSK_PARSE_FRAME on Transmit
+[        144232479999] : TSK_PARSE_FRAME on Receive
+INFO: [Common 17-41] Interrupt caught. Command should exit soon.
+run: Time (s): cpu = 00:01:11 ; elapsed = 00:21:24 . Memory (MB): peak = 1337.309 ; gain = 9.000
+INFO: [Common 17-344] 'run' was cancelled
+run all
+[        144428479999] : TSK_PARSE_FRAME on Transmit
+[        144836479999] : TSK_PARSE_FRAME on Transmit
+[        144980479999] : TSK_PARSE_FRAME on Receive
+[        145052479999] : TSK_PARSE_FRAME on Receive
+[        145244479999] : TSK_PARSE_FRAME on Transmit
+[        145460479999] : TSK_PARSE_FRAME on Receive
+[        145652479999] : TSK_PARSE_FRAME on Transmit
+[        145868479999] : TSK_PARSE_FRAME on Receive
+[        146980479999] : TSK_PARSE_FRAME on Receive
+[        149652479999] : Mem64 Read Req @address 00000000
+[        149660479999] : TSK_PARSE_FRAME on Transmit
+[        150352479999] : TSK_PARSE_FRAME on Receive
+[        151700479999] : Data read 00000000 from Address 0x0000
+ XDMA BAR : BAR           0 is NOT XDMA BAR
+
+[        151740479999] : Mem64 Read Req @address 00010000
+[        151748479999] : TSK_PARSE_FRAME on Transmit
+[        152480479999] : TSK_PARSE_FRAME on Receive
+[        153788479999] : Data read 1fc08006 from Address 0x0000
+ XDMA BAR found : BAR           2 is XDMA BAR
+
+[        153788479999] : Mem64 Read Req @address 00010000
+[        153796479999] : TSK_PARSE_FRAME on Transmit
+[        154528479999] : TSK_PARSE_FRAME on Receive
+[        155828479999] : Data read 1fc08006 from Address 00000000
+*** Running XDMA AXI-Stream test {dma_stream0}......
+ **** XDMA AXI-ST *** 
+
+ **** read Address at BAR0  = 00000000
+
+ **** read Address at BAR1  = 00000001
+
+ **** TASK DATA H2C ***
+
+ **** Initilize Descriptor data ***
+
+ **** Descriptor data *** data = 13, addr=         256
+
+ **** Descriptor data *** data = 00, addr=         257
+
+ **** Descriptor data *** data = 4b, addr=         258
+
+ **** Descriptor data *** data = ad, addr=         259
+
+ **** Descriptor data *** data = 10, addr=         260
+
+ **** Descriptor data *** data = 00, addr=         261
+
+ **** Descriptor data *** data = 00, addr=         262
+
+ **** Descriptor data *** data = 00, addr=         263
+
+ **** Descriptor data *** data = 00, addr=         264
+
+ **** Descriptor data *** data = 04, addr=         265
+
+ **** Descriptor data *** data = 00, addr=         266
+
+ **** Descriptor data *** data = 00, addr=         267
+
+ **** Descriptor data *** data = 00, addr=         268
+
+ **** Descriptor data *** data = 00, addr=         269
+
+ **** Descriptor data *** data = 00, addr=         270
+
+ **** Descriptor data *** data = 00, addr=         271
+
+ **** Descriptor data *** data = 00, addr=         272
+
+ **** Descriptor data *** data = 00, addr=         273
+
+ **** Descriptor data *** data = 00, addr=         274
+
+ **** Descriptor data *** data = 00, addr=         275
+
+ **** Descriptor data *** data = 00, addr=         276
+
+ **** Descriptor data *** data = 00, addr=         277
+
+ **** Descriptor data *** data = 00, addr=         278
+
+ **** Descriptor data *** data = 00, addr=         279
+
+ **** Descriptor data *** data = 00, addr=         280
+
+ **** Descriptor data *** data = 00, addr=         281
+
+ **** Descriptor data *** data = 00, addr=         282
+
+ **** Descriptor data *** data = 00, addr=         283
+
+ **** Descriptor data *** data = 00, addr=         284
+
+ **** Descriptor data *** data = 00, addr=         285
+
+ **** Descriptor data *** data = 00, addr=         286
+
+ **** Descriptor data *** data = 00, addr=         287
+
+ **** TASK DATA C2H ***
+
+ **** Initilize Descriptor data ***
+
+ **** Descriptor data *** data = 13, addr=         768
+
+ **** Descriptor data *** data = 00, addr=         769
+
+ **** Descriptor data *** data = 4b, addr=         770
+
+ **** Descriptor data *** data = ad, addr=         771
+
+ **** Descriptor data *** data = 10, addr=         772
+
+ **** Descriptor data *** data = 00, addr=         773
+
+ **** Descriptor data *** data = 00, addr=         774
+
+ **** Descriptor data *** data = 00, addr=         775
+
+ **** Descriptor data *** data = 00, addr=         776
+
+ **** Descriptor data *** data = 00, addr=         777
+
+ **** Descriptor data *** data = 00, addr=         778
+
+ **** Descriptor data *** data = 00, addr=         779
+
+ **** Descriptor data *** data = 00, addr=         780
+
+ **** Descriptor data *** data = 00, addr=         781
+
+ **** Descriptor data *** data = 00, addr=         782
+
+ **** Descriptor data *** data = 00, addr=         783
+
+ **** Descriptor data *** data = 00, addr=         784
+
+ **** Descriptor data *** data = 08, addr=         785
+
+ **** Descriptor data *** data = 00, addr=         786
+
+ **** Descriptor data *** data = 00, addr=         787
+
+ **** Descriptor data *** data = 00, addr=         788
+
+ **** Descriptor data *** data = 00, addr=         789
+
+ **** Descriptor data *** data = 00, addr=         790
+
+ **** Descriptor data *** data = 00, addr=         791
+
+ **** Descriptor data *** data = 00, addr=         792
+
+ **** Descriptor data *** data = 00, addr=         793
+
+ **** Descriptor data *** data = 00, addr=         794
+
+ **** Descriptor data *** data = 00, addr=         795
+
+ **** Descriptor data *** data = 00, addr=         796
+
+ **** Descriptor data *** data = 00, addr=         797
+
+ **** Descriptor data *** data = 00, addr=         798
+
+ **** Descriptor data *** data = 00, addr=         799
+
+[        155828703999] : Mem64 Read Req @address 00010000
+[        155836479999] : TSK_PARSE_FRAME on Transmit
+[        156568479999] : TSK_PARSE_FRAME on Receive
+[        157868479999] : Data read 1fc08006 from Address 00000000
+[        157868479999] : Sending Data write task at address 00004080 with data 00000100
+[        157868479999] : Mem64 Write Req @address 00014080
+[        157876479999] : TSK_PARSE_FRAME on Transmit
+[        158276479999] : Done register write!!
+[        158276479999] : Sending Data write task at address 00005080 with data 00000300
+[        158276479999] : Mem64 Write Req @address 00015080
+[        158284479999] : TSK_PARSE_FRAME on Transmit
+[        158684479999] : Done register write!!
+[        158684479999] : Sending Data write task at address 00000088 with data 00000000
+[        158684479999] : Mem64 Write Req @address 00010088
+[        158692479999] : TSK_PARSE_FRAME on Transmit
+[        159092479999] : Done register write!!
+[        159092479999] : Sending Data write task at address 0000008c with data 00000000
+[        159092479999] : Mem64 Write Req @address 0001008c
+[        159100479999] : TSK_PARSE_FRAME on Transmit
+[        159500479999] : Done register write!!
+[        159500479999] : Sending Data write task at address 00001088 with data 00000080
+[        159500479999] : Mem64 Write Req @address 00011088
+[        159508479999] : TSK_PARSE_FRAME on Transmit
+[        159908479999] : Done register write!!
+[        159908479999] : Sending Data write task at address 0000108c with data 00000000
+[        159908479999] : Mem64 Write Req @address 0001108c
+[        159916479999] : TSK_PARSE_FRAME on Transmit
+[        160316479999] : Done register write!!
+ **** Start DMA Stream for both H2C and C2H transfer ***
+
+[        160316479999] : Sending Data write task at address 00001004 with data 02fffe7f
+[        160316479999] : Mem64 Write Req @address 00011004
+[        160324479999] : TSK_PARSE_FRAME on Transmit
+[        160724479999] : Done register write!!
+[        160724479999] : Sending Data write task at address 00000004 with data 02fffe7f
+[        160724479999] : Mem64 Write Req @address 00010004
+------Compare C2H Data--------
+
+payload_bytes = 00000030, data_beat_count = 00000001
+
+[        160732479999] : TSK_PARSE_FRAME on Transmit
+[        161100479999] : TSK_PARSE_FRAME on Receive
+[        161100479999] : Memory Read Received! 
+req_compl_wd = 1, cq_be = 15, lower_addr = 300, cq_data = 00
+ ***** TSK_TX_COMPLETION_DATA ****** addr =  768., byte_count =  32, len =    8, comp_status = 0
+
+[        161108479999] : TSK_PARSE_FRAME on Transmit
+[        161132479999] : Done register write!!
+[        161500479999] : TSK_PARSE_FRAME on Receive
+[        161500479999] : Memory Read Received! 
+req_compl_wd = 1, cq_be = 15, lower_addr = 100, cq_data = 00
+ ***** TSK_TX_COMPLETION_DATA ****** addr =  256., byte_count =  32, len =    8, comp_status = 0
+
+[        161508479999] : TSK_PARSE_FRAME on Transmit
+[        162312479999] : TSK_PARSE_FRAME on Receive
+[        162312479999] : Memory Read Received! 
+req_compl_wd = 1, cq_be = 15, lower_addr = 400, cq_data = 00
+ ***** TSK_TX_COMPLETION_DATA ****** addr = 1024., byte_count =  16, len =    4, comp_status = 0
+
+[        162320479999] : TSK_PARSE_FRAME on Transmit
+-- C2H data at RP = 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000f0e0d0c0b0a09080706050403020100--
+
+-- Data Stored in TB = 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000f0e0d0c0b0a09080706050403020100--
+
+*** C2H Transfer Data MATCHES ***
+
+[        163166479999] : XDMA C2H Test Completed Successfully
+[        163166479999] : Mem64 Read Req @address 00011040
+[        163168479999] : TSK_PARSE_FRAME on Receive
+[        163172479999] : TSK_PARSE_FRAME on Transmit
+[        163172479999] : TSK_PARSE_FRAME on Receive
+[        163904479999] : TSK_PARSE_FRAME on Receive
+[        165204479999] : Data read 00000006 from Address 00001040
+**** C2H status = 00000006
+
+[        165204479999] : Mem64 Read Req @address 00010040
+[        165212479999] : TSK_PARSE_FRAME on Transmit
+[        165944479999] : TSK_PARSE_FRAME on Receive
+[        167244479999] : Data read 00000006 from Address 00000040
+**** H2C status = 00000006
+
+[        167244479999] : Mem64 Read Req @address 00010048
+[        167252479999] : TSK_PARSE_FRAME on Transmit
+[        167984479999] : TSK_PARSE_FRAME on Receive
+[        169284479999] : Data read 00000001 from Address 00000048
+**** H2C Decsriptor Count = 00000001
+
+[        169284479999] : Mem64 Read Req @address 00011048
+[        169292479999] : TSK_PARSE_FRAME on Transmit
+[        170020479999] : TSK_PARSE_FRAME on Receive
+[        171324479999] : Data read 00000001 from Address 00001048
+**** C2H Decsriptor Count = 00000001
+
+[        171324479999] : Mem64 Read Req @address 00011040
+[        171332479999] : TSK_PARSE_FRAME on Transmit
+[        172060479999] : TSK_PARSE_FRAME on Receive
+[        173364479999] : Data read 00000006 from Address 00001040
+[        173364479999] : Mem64 Read Req @address 00010040
+[        173372479999] : TSK_PARSE_FRAME on Transmit
+[        174100479999] : TSK_PARSE_FRAME on Receive
+[        175404479999] : Data read 00000006 from Address 00000040
+[        175404479999] : Sending Data write task at address 00001004 with data 00000000
+[        175404479999] : Mem64 Write Req @address 00011004
+[        175412479999] : TSK_PARSE_FRAME on Transmit
+[        175812479999] : Done register write!!
+[        175812479999] : Sending Data write task at address 00000004 with data 00000000
+[        175812479999] : Mem64 Write Req @address 00010004
+[        175820479999] : TSK_PARSE_FRAME on Transmit
+[        176220479999] : Done register write!!
+$finish called at time : 176220579999 fs : File "d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/imports/sample_tests.vh" Line 141
+run: Time (s): cpu = 00:00:41 ; elapsed = 00:06:20 . Memory (MB): peak = 1339.648 ; gain = 1.555
+not writing pins
+save_wave_config {d:/FPGA/Vivaldo Project/INTERFACE/PCIe_XDMA/03_PCIe_XDMA_example/Vivado/xdma_0_ex/board_behav.wcfg}
+close_sim
+INFO: xsimkernel Simulation Memory Usage: 1169596 KB (Peak: 1169596 KB), Simulation CPU Usage: 2058139 ms
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 31 15:59:11 2026...
