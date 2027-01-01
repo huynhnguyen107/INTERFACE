@@ -1,0 +1,42 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.09944",
+   "Default View_TopLeft":"-259,-190",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+#  -string -flagsOSRD
+preplace port port-id_pcie_refclk_p -pg 1 -lvl 0 -x -110 -y 250 -defaultsOSRD
+preplace port port-id_pcie_refclk_n -pg 1 -lvl 0 -x -110 -y 280 -defaultsOSRD
+preplace port port-id_pcie_perst_n -pg 1 -lvl 0 -x -110 -y 180 -defaultsOSRD
+preplace portBus pci_exp_rxp -pg 1 -lvl 0 -x -110 -y 0 -defaultsOSRD
+preplace portBus pci_exp_rxn -pg 1 -lvl 0 -x -110 -y 30 -defaultsOSRD
+preplace portBus pci_exp_txp -pg 1 -lvl 4 -x 1020 -y 0 -defaultsOSRD
+preplace portBus pci_exp_txn -pg 1 -lvl 4 -x 1020 -y 30 -defaultsOSRD
+preplace inst xdma_0 -pg 1 -lvl 2 -x 440 -y 240 -defaultsOSRD
+preplace inst axi_gpio_0 -pg 1 -lvl 3 -x 840 -y -60 -defaultsOSRD
+preplace inst util_ds_buf_0 -pg 1 -lvl 1 -x 80 -y 190 -defaultsOSRD
+preplace inst xlconstant_0 -pg 1 -lvl 1 -x 80 -y 310 -defaultsOSRD
+preplace inst axis_data_fifo_0 -pg 1 -lvl 3 -x 840 -y 370 -defaultsOSRD
+preplace inst system_ila_0 -pg 1 -lvl 3 -x 840 -y 160 -defaultsOSRD
+preplace netloc axi_gpio_0_gpio_io_o 1 2 2 680 40 980
+preplace netloc util_ds_buf_0_IBUF_OUT 1 1 1 240 180n
+preplace netloc util_ds_buf_0_IBUF_DS_ODIV2 1 1 1 230 200n
+preplace netloc pcie_refclk_p_1 1 0 1 -90J 190n
+preplace netloc pcie_refclk_n_1 1 0 1 -80J 210n
+preplace netloc pcie_perst_n_1 1 0 3 -90J 110 250J 50 650
+preplace netloc xdma_0_pci_exp_txn 1 2 2 620 30 NJ
+preplace netloc xdma_0_pci_exp_txp 1 2 2 660J 50 990
+preplace netloc pci_exp_rxn_1 1 0 3 NJ 30 NJ 30 590
+preplace netloc pci_exp_rxp_1 1 0 3 NJ 0 NJ 0 600
+preplace netloc xlconstant_0_dout 1 1 1 240 280n
+preplace netloc xdma_0_axi_aclk 1 2 1 640 -60n
+preplace netloc xdma_0_axi_aresetn 1 2 1 670 -40n
+preplace netloc xdma_0_user_lnk_up 1 2 1 680 190n
+preplace netloc xdma_0_M_AXI_LITE 1 2 1 610 -80n
+preplace netloc xdma_0_M_AXIS_H2C_0 1 2 1 610 140n
+preplace netloc axis_data_fifo_0_M_AXIS 1 1 3 260 60 630 270 980
+levelinfo -pg 1 -110 80 440 840 1020
+pagesize -pg 1 -db -bbox -sgen -260 -180 1170 850
+"
+}
+
